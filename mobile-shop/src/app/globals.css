@@ -1,0 +1,86 @@
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+  --color-ink-50: #f5f6fa;
+  --color-ink-100: #e8eaf2;
+  --color-ink-600: #3a3f58;
+  --color-ink-700: #262a40;
+  --color-ink-800: #171a2b;
+  --color-ink-900: #0d0f1c;
+  --color-brand-50: #f1efff;
+  --color-brand-100: #e2ddff;
+  --color-brand-400: #9b8cff;
+  --color-brand-500: #7c5cff;
+  --color-brand-600: #6438f0;
+  --color-brand-700: #4f28c7;
+  --color-accent-500: #ffb020;
+  --color-accent-600: #e59500;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: #f6f7fb;
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--color-brand-500);
+  color: #fff;
+}
+
+/* Thin scrollbar for horizontal category strips and admin tables */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.glass {
+  background: color-mix(in srgb, #ffffff 82%, transparent);
+  backdrop-filter: blur(14px);
+}
+
+.hero-gradient {
+  background:
+    radial-gradient(circle at 15% 15%, rgba(124, 92, 255, 0.55), transparent 55%),
+    radial-gradient(circle at 85% 30%, rgba(56, 189, 248, 0.35), transparent 50%),
+    linear-gradient(135deg, #0d0f1c 0%, #171a2b 45%, #24124a 100%);
+}
+
+.card-hover {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px -22px rgba(23, 26, 43, 0.45);
+  border-color: var(--color-brand-400);
+}
+
+@keyframes float-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-float-up {
+  animation: float-up 0.5s ease both;
+}
