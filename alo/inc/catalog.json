@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "galaxy-s25-ultra", "name": "گلکسی S25 اولترا", "nameEn": "Samsung Galaxy S25 Ultra", "brand": "سامسونگ", "category": "phone", "art": "s-ultra",
+    "summary": "پرچم‌دار بزرگ سامسونگ با قلم S Pen، قاب تیتانیومی و دوربین ۲۰۰ مگاپیکسلی.",
+    "price": 169000000, "oldPrice": 176500000, "stock": 6, "featured": true,
+    "colors": [{ "name": "آبی نقره‌ای", "hex": "#A9B7C6" }, { "name": "مشکی", "hex": "#33363B" }, { "name": "نقره‌ای روشن", "hex": "#DADBDA" }],
+    "storages": [{ "label": "۲۵۶ گیگابایت", "delta": 0 }, { "label": "۵۱۲ گیگابایت", "delta": 14500000 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۹ اینچ، ۱۲۰ هرتز" }, { "label": "پردازنده", "value": "Snapdragon 8 Elite" }, { "label": "رم", "value": "۱۲ گیگابایت" }, { "label": "دوربین اصلی", "value": "۲۰۰ مگاپیکسل" }, { "label": "باتری", "value": "۵۰۰۰ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۲۱۸ گرم" }]
+  },
+  {
+    "slug": "iphone-16", "name": "آیفون ۱۶", "nameEn": "Apple iPhone 16", "brand": "اپل", "category": "phone", "art": "ip-dual",
+    "summary": "خوش‌دست و سریع، با دکمه‌ی کنترل دوربین و رنگ‌هایی که واقعاً رنگ‌اند.",
+    "price": 118000000, "oldPrice": null, "stock": 9, "featured": true,
+    "colors": [{ "name": "لاجوردی", "hex": "#8E9FE6" }, { "name": "سبزآبی", "hex": "#AED3D1" }, { "name": "صورتی", "hex": "#F0A9D3" }, { "name": "سفید", "hex": "#F1F2F0" }, { "name": "مشکی", "hex": "#3A3C40" }],
+    "storages": [{ "label": "۱۲۸ گیگابایت", "delta": 0 }, { "label": "۲۵۶ گیگابایت", "delta": 13000000 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۱ اینچ، ۶۰ هرتز" }, { "label": "پردازنده", "value": "Apple A18" }, { "label": "رم", "value": "۸ گیگابایت" }, { "label": "دوربین اصلی", "value": "۴۸ مگاپیکسل" }, { "label": "باتری", "value": "۳۵۶۱ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۱۷۰ گرم" }]
+  },
+  {
+    "slug": "iphone-16-pro-max", "name": "آیفون ۱۶ پرو مکس", "nameEn": "Apple iPhone 16 Pro Max", "brand": "اپل", "category": "phone", "art": "ip-pro",
+    "summary": "بزرگ‌ترین نمایشگر نسل ۱۶، زوم ۵ برابری و باتری‌ای که تا شب کم نمی‌آورد.",
+    "price": 194000000, "oldPrice": null, "stock": 3, "featured": true,
+    "colors": [{ "name": "تیتانیوم صحرایی", "hex": "#C9AE95" }, { "name": "تیتانیوم طبیعی", "hex": "#B8B2A7" }, { "name": "تیتانیوم سفید", "hex": "#ECEBE7" }, { "name": "تیتانیوم مشکی", "hex": "#3B3B3D" }],
+    "storages": [{ "label": "۲۵۶ گیگابایت", "delta": 0 }, { "label": "۵۱۲ گیگابایت", "delta": 24000000 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۹ اینچ، ۱۲۰ هرتز" }, { "label": "پردازنده", "value": "Apple A18 Pro" }, { "label": "رم", "value": "۸ گیگابایت" }, { "label": "دوربین اصلی", "value": "۴۸ مگاپیکسل" }, { "label": "باتری", "value": "۴۶۸۵ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۲۲۷ گرم" }]
+  },
+  {
+    "slug": "poco-x7-pro", "name": "پوکو X7 پرو", "nameEn": "Xiaomi Poco X7 Pro", "brand": "شیائومی", "category": "phone", "art": "poco",
+    "summary": "برای بازی ساخته شده: پردازنده‌ی قوی، باتری ۶۰۰۰ و شارژ ۹۰ واتی.",
+    "price": 43500000, "oldPrice": 46900000, "stock": 14, "featured": true,
+    "colors": [{ "name": "زرد", "hex": "#F4C400" }, { "name": "سبز", "hex": "#9DB8A8" }, { "name": "مشکی", "hex": "#2D2F33" }],
+    "storages": [{ "label": "۲۵۶ گیگابایت", "delta": 0 }, { "label": "۵۱۲ گیگابایت", "delta": 5200000 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۶۷ اینچ، ۱۲۰ هرتز" }, { "label": "پردازنده", "value": "Dimensity 8400 Ultra" }, { "label": "رم", "value": "۱۲ گیگابایت" }, { "label": "دوربین اصلی", "value": "۵۰ مگاپیکسل" }, { "label": "باتری", "value": "۶۰۰۰ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۱۹۵ گرم" }]
+  },
+  {
+    "slug": "nothing-phone-3a", "name": "ناتینگ فون 3a", "nameEn": "Nothing Phone (3a)", "brand": "ناتینگ", "category": "phone", "art": "nothing",
+    "summary": "پشت شفاف با نوارهای نوری گلیف؛ گوشی‌ای که شبیه بقیه نیست.",
+    "price": 39800000, "oldPrice": null, "stock": 7, "featured": true,
+    "colors": [{ "name": "سفید", "hex": "#E9EAEA" }, { "name": "مشکی", "hex": "#2B2C2E" }, { "name": "آبی", "hex": "#6E93AE" }],
+    "storages": [{ "label": "۱۲۸ گیگابایت", "delta": 0 }, { "label": "۲۵۶ گیگابایت", "delta": 4100000 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۷۷ اینچ، ۱۲۰ هرتز" }, { "label": "پردازنده", "value": "Snapdragon 7s Gen 3" }, { "label": "رم", "value": "۸ گیگابایت" }, { "label": "دوربین اصلی", "value": "۵۰ مگاپیکسل" }, { "label": "باتری", "value": "۵۰۰۰ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۲۰۱ گرم" }]
+  },
+  {
+    "slug": "galaxy-a56", "name": "گلکسی A56", "nameEn": "Samsung Galaxy A56 5G", "brand": "سامسونگ", "category": "phone", "art": "a-pill",
+    "summary": "میان‌رده‌ی خوش‌ساخت با قاب فلزی، شارژ ۴۵ وات و به‌روزرسانی طولانی‌مدت.",
+    "price": 47900000, "oldPrice": 49900000, "stock": 18, "featured": true,
+    "colors": [{ "name": "زیتونی", "hex": "#8B9480" }, { "name": "صورتی", "hex": "#E7BDC1" }, { "name": "گرافیتی", "hex": "#46484D" }, { "name": "خاکستری روشن", "hex": "#D3D5D8" }],
+    "storages": [{ "label": "۱۲۸ گیگابایت", "delta": 0 }, { "label": "۲۵۶ گیگابایت", "delta": 4600000 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۷ اینچ، ۱۲۰ هرتز" }, { "label": "پردازنده", "value": "Exynos 1580" }, { "label": "رم", "value": "۸ گیگابایت" }, { "label": "دوربین اصلی", "value": "۵۰ مگاپیکسل" }, { "label": "باتری", "value": "۵۰۰۰ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۱۹۸ گرم" }]
+  },
+  {
+    "slug": "galaxy-s25", "name": "گلکسی S25", "nameEn": "Samsung Galaxy S25", "brand": "سامسونگ", "category": "phone", "art": "s-triple",
+    "summary": "پرچم‌داری که در جیب جا می‌شود؛ سبک، باریک و با همان پردازنده‌ی اولترا.",
+    "price": 98500000, "oldPrice": null, "stock": 8, "featured": false,
+    "colors": [{ "name": "آبی یخی", "hex": "#C4D7E6" }, { "name": "نعنایی", "hex": "#CFE3D4" }, { "name": "سرمه‌ای", "hex": "#2F3C55" }],
+    "storages": [{ "label": "۱۲۸ گیگابایت", "delta": 0 }, { "label": "۲۵۶ گیگابایت", "delta": 8200000 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۲ اینچ، ۱۲۰ هرتز" }, { "label": "پردازنده", "value": "Snapdragon 8 Elite" }, { "label": "رم", "value": "۱۲ گیگابایت" }, { "label": "دوربین اصلی", "value": "۵۰ مگاپیکسل" }, { "label": "باتری", "value": "۴۰۰۰ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۱۶۲ گرم" }]
+  },
+  {
+    "slug": "redmi-note-14-pro", "name": "ردمی نوت ۱۴ پرو", "nameEn": "Xiaomi Redmi Note 14 Pro 4G", "brand": "شیائومی", "category": "phone", "art": "redmi",
+    "summary": "دوربین ۲۰۰ مگاپیکسلی و باتری ۵۵۰۰ با قیمتی که هنوز منطقی است.",
+    "price": 32900000, "oldPrice": 34500000, "stock": 22, "featured": false,
+    "colors": [{ "name": "آبی اقیانوسی", "hex": "#5E86B8" }, { "name": "بنفش", "hex": "#B9A6D3" }, { "name": "مشکی", "hex": "#2F3136" }],
+    "storages": [{ "label": "۲۵۶ گیگابایت", "delta": 0 }, { "label": "۵۱۲ گیگابایت", "delta": 4900000 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۶۷ اینچ، ۱۲۰ هرتز" }, { "label": "پردازنده", "value": "Helio G100 Ultra" }, { "label": "رم", "value": "۸ گیگابایت" }, { "label": "دوربین اصلی", "value": "۲۰۰ مگاپیکسل" }, { "label": "باتری", "value": "۵۵۰۰ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۱۸۰ گرم" }]
+  },
+  {
+    "slug": "galaxy-a16", "name": "گلکسی A16", "nameEn": "Samsung Galaxy A16", "brand": "سامسونگ", "category": "phone", "art": "a-pill",
+    "summary": "گوشی روزمره‌ی بی‌دردسر با نمایشگر بزرگ آمولد و پشتیبانی نرم‌افزاری شش‌ساله.",
+    "price": 18900000, "oldPrice": null, "stock": 31, "featured": false,
+    "colors": [{ "name": "سبز روشن", "hex": "#C9DCD0" }, { "name": "مشکی", "hex": "#35383D" }, { "name": "خاکستری", "hex": "#BFC3C8" }],
+    "storages": [{ "label": "۱۲۸ گیگابایت", "delta": 0 }, { "label": "۲۵۶ گیگابایت", "delta": 2900000 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۷ اینچ، ۹۰ هرتز" }, { "label": "پردازنده", "value": "Helio G99" }, { "label": "رم", "value": "۴ گیگابایت" }, { "label": "دوربین اصلی", "value": "۵۰ مگاپیکسل" }, { "label": "باتری", "value": "۵۰۰۰ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۲۰۰ گرم" }]
+  },
+  {
+    "slug": "iphone-13", "name": "آیفون ۱۳", "nameEn": "Apple iPhone 13", "brand": "اپل", "category": "phone", "art": "ip-diag",
+    "summary": "راه مقرون‌به‌صرفه‌تر ورود به دنیای آیفون؛ هنوز سریع، هنوز خوش‌عکس.",
+    "price": 73500000, "oldPrice": 76000000, "stock": 5, "featured": false,
+    "colors": [{ "name": "آبی", "hex": "#2F5C7E" }, { "name": "صورتی", "hex": "#F3D6D0" }, { "name": "سبز", "hex": "#445245" }, { "name": "سفید", "hex": "#F4F2EE" }],
+    "storages": [{ "label": "۱۲۸ گیگابایت", "delta": 0 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۱ اینچ، ۶۰ هرتز" }, { "label": "پردازنده", "value": "Apple A15 Bionic" }, { "label": "رم", "value": "۴ گیگابایت" }, { "label": "دوربین اصلی", "value": "۱۲ مگاپیکسل" }, { "label": "باتری", "value": "۳۲۴۰ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۱۷۴ گرم" }]
+  },
+  {
+    "slug": "xiaomi-14t", "name": "شیائومی 14T", "nameEn": "Xiaomi 14T", "brand": "شیائومی", "category": "phone", "art": "square-quad",
+    "summary": "سه دوربین با لنز لایکا و نمایشگر ۱۴۴ هرتزی، پایین‌تر از قیمت پرچم‌دارها.",
+    "price": 58900000, "oldPrice": null, "stock": 0, "featured": false,
+    "colors": [{ "name": "خاکستری تیتان", "hex": "#8D8F92" }, { "name": "سبز لیمویی", "hex": "#C7D49A" }, { "name": "آبی", "hex": "#5F7FA3" }],
+    "storages": [{ "label": "۲۵۶ گیگابایت", "delta": 0 }, { "label": "۵۱۲ گیگابایت", "delta": 6100000 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۶۷ اینچ، ۱۴۴ هرتز" }, { "label": "پردازنده", "value": "Dimensity 8300 Ultra" }, { "label": "رم", "value": "۱۲ گیگابایت" }, { "label": "دوربین اصلی", "value": "۵۰ مگاپیکسل" }, { "label": "باتری", "value": "۵۰۰۰ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۱۹۵ گرم" }]
+  },
+  {
+    "slug": "honor-x9c", "name": "آنر X9c", "nameEn": "Honor X9c", "brand": "آنر", "category": "phone", "art": "ring",
+    "summary": "بدنه‌ی مقاوم در برابر سقوط و باتری ۶۶۰۰ برای کسانی که گوشی را زیاد زمین می‌اندازند.",
+    "price": 36700000, "oldPrice": null, "stock": 11, "featured": false,
+    "colors": [{ "name": "فیروزه‌ای", "hex": "#8CC5C0" }, { "name": "بنفش تیتان", "hex": "#8D80A3" }, { "name": "مشکی تیتان", "hex": "#36373A" }],
+    "storages": [{ "label": "۲۵۶ گیگابایت", "delta": 0 }],
+    "specs": [{ "label": "نمایشگر", "value": "۶٫۷۸ اینچ، ۱۲۰ هرتز" }, { "label": "پردازنده", "value": "Snapdragon 6 Gen 1" }, { "label": "رم", "value": "۱۲ گیگابایت" }, { "label": "دوربین اصلی", "value": "۱۰۸ مگاپیکسل" }, { "label": "باتری", "value": "۶۶۰۰ میلی‌آمپرساعت" }, { "label": "وزن", "value": "۱۸۹ گرم" }]
+  },
+  {
+    "slug": "samsung-25w-charger", "name": "شارژر ۲۵ وات سامسونگ", "nameEn": "Samsung 25W Power Adapter", "brand": "سامسونگ", "category": "accessory", "art": "charger",
+    "summary": "آداپتور USB-C با شارژ سریع برای بیشتر گوشی‌های سری A و S.",
+    "price": 1450000, "oldPrice": null, "stock": 40, "featured": false,
+    "colors": [{ "name": "سفید", "hex": "#F3F4F5" }, { "name": "مشکی", "hex": "#34363A" }], "storages": [],
+    "specs": [{ "label": "توان", "value": "۲۵ وات" }, { "label": "درگاه", "value": "USB-C" }]
+  },
+  {
+    "slug": "galaxy-buds-3", "name": "گلکسی بادز ۳", "nameEn": "Samsung Galaxy Buds3", "brand": "سامسونگ", "category": "accessory", "art": "buds",
+    "summary": "هدفون بی‌سیم با حذف نویز فعال و کیس شارژ جیبی.",
+    "price": 13900000, "oldPrice": 14800000, "stock": 12, "featured": false,
+    "colors": [{ "name": "سفید", "hex": "#F1F2F3" }, { "name": "نقره‌ای", "hex": "#A7ABB0" }], "storages": [],
+    "specs": [{ "label": "اتصال", "value": "Bluetooth 5.4" }, { "label": "حذف نویز", "value": "فعال" }]
+  },
+  {
+    "slug": "powerbank-20000", "name": "پاوربانک ۲۰ هزار شیائومی", "nameEn": "Xiaomi Power Bank 20000mAh", "brand": "شیائومی", "category": "accessory", "art": "powerbank",
+    "summary": "چند بار شارژ کامل گوشی، بدون نیاز به پریز؛ مناسب سفر.",
+    "price": 3650000, "oldPrice": null, "stock": 25, "featured": false,
+    "colors": [{ "name": "آبی تیره", "hex": "#33445E" }, { "name": "سفید", "hex": "#EFEFEF" }], "storages": [],
+    "specs": [{ "label": "ظرفیت", "value": "۲۰۰۰۰ میلی‌آمپرساعت" }, { "label": "درگاه خروجی", "value": "USB-A و USB-C" }]
+  },
+  {
+    "slug": "usb-c-cable", "name": "کابل شارژ USB-C یک‌متری", "nameEn": "USB-C to USB-C Cable 1m", "brand": "متفرقه", "category": "accessory", "art": "cable",
+    "summary": "روکش بافته‌شده و سرکابل تقویت‌شده؛ برای شارژ و انتقال داده.",
+    "price": 480000, "oldPrice": null, "stock": 90, "featured": false,
+    "colors": [{ "name": "زرد", "hex": "#F4C400" }, { "name": "مشکی", "hex": "#2E3035" }], "storages": [],
+    "specs": [{ "label": "طول", "value": "۱ متر" }, { "label": "درگاه", "value": "USB-C به USB-C" }]
+  }
+]
