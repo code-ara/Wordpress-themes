@@ -61,6 +61,10 @@ jobs:
             kind: static
             out: arad-boutique/deploy/out
             db: false
+          - shop: barghineh
+            kind: static
+            out: barghineh/deploy/out
+            db: false
     services:
       postgres:
         image: postgres:16

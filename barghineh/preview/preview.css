@@ -1,0 +1,38 @@
+.bq-preview-body { min-height: 100vh; }
+.bq-gh-banner { margin-top: 20px; padding: 14px 18px; border-radius: 14px; border: 1px solid #d9cba9; background: #fdf4dc; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.bq-gh-banner strong, .bq-gh-banner span { display: block; }
+.bq-gh-banner span { font-size: 13px; color: #475251; }
+.bq-gh-banner .bq-btn { white-space: nowrap; }
+.bq-top-links { display: flex; gap: 18px; font-weight: 700; }
+.bq-top-links a:hover { color: #f5a623; }
+.bq-section-head .bq-link { color: #c4361d; font-weight: 700; font-size: 13px; }
+.bq-cat.active { border-color: #0e2a2b; box-shadow: 0 0 0 2px #f5a623; }
+
+[hidden] { display: none !important; }
+
+/* Drawer */
+.bq-drawer-backdrop, .bq-modal-backdrop { position: fixed; inset: 0; z-index: 40; background: rgba(14, 27, 28, .6); }
+.bq-drawer { position: fixed; inset-block: 0; inset-inline-end: 0; z-index: 41; width: min(420px, 100%); background: #fff; transform: translateX(-110%); transition: transform .25s; display: flex; flex-direction: column; box-shadow: -10px 0 35px rgba(0,0,0,.14); }
+.bq-drawer.open { transform: translateX(0); }
+.bq-drawer-head, .bq-drawer-foot { padding: 16px 20px; border-bottom: 1px solid #dedbd2; }
+.bq-drawer-head { display: flex; justify-content: space-between; align-items: center; }
+.bq-drawer-head h2 { font-size: 18px; }
+.bq-drawer-body { flex: 1; overflow: auto; padding: 8px 18px; }
+.bq-drawer .bq-line { grid-template-columns: 64px 1fr; }
+.bq-drawer .bq-line > :last-child { grid-column: 2; }
+.bq-drawer-foot { border-bottom: 0; border-top: 1px solid #dedbd2; }
+.bq-demo-note { font-size: 12px; color: #637071; margin: 10px 0; }
+.bq-demo-result { margin: 10px 0 0; padding: 10px; border-radius: 10px; background: #e3f4e8; color: #14532d; font-size: 13px; font-weight: 700; }
+
+/* Modal */
+.bq-modal-backdrop { display: flex; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; }
+.bq-modal { position: relative; background: #fff; border-radius: 18px; max-width: 900px; width: 100%; max-height: 92vh; overflow-y: auto; padding: 24px; }
+.bq-modal-close { position: absolute; top: 12px; inset-inline-end: 16px; z-index: 2; }
+.bq-modal-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 24px; align-items: start; }
+.bq-modal-grid img { width: 100%; aspect-ratio: 1; object-fit: contain; }
+.bq-modal h2 { font-size: 22px; margin: 8px 0; }
+
+@media (max-width: 750px) {
+  .bq-gh-banner { flex-direction: column; align-items: flex-start; }
+  .bq-modal-grid { grid-template-columns: 1fr; }
+}

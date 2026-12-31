@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="پیش‌نمایش بصری قالب وردپرس و ووکامرس برقینه — فروشگاه لوازم برقی سبک و سنگین خانه.">
+  <title>برقینه | قالب وردپرس فروشگاه لوازم برقی خانه</title>
+  <link rel="preload" href="../assets/fonts/Vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/shop.css">
+  <link rel="stylesheet" href="./preview.css">
+</head>
+<body class="bq-preview-body">
+  <div class="bq-topbar">
+    <div class="bq-wrap">
+      <span>حمل و نصب رایگان لوازم سنگین</span>
+      <div class="bq-top-links">
+        <a href="../barghineh.zip" download>دانلود قالب وردپرس (zip)</a>
+        <a href="https://github.com/code-ara/Wordpress-themes/tree/main/barghineh" target="_blank" rel="noopener noreferrer">کد قالب در مخزن</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="bq-header">
+    <div class="bq-wrap bq-header-main">
+      <a class="bq-logo" href="./">
+        <span class="bq-logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+        برقینه
+      </a>
+      <form class="bq-search" id="search-form" role="search">
+        <label class="bq-sr" for="bq-q">جست‌وجوی محصول</label>
+        <input id="bq-q" type="search" placeholder="دنبال چه دستگاهی هستید؟">
+        <button type="submit">جست‌وجو</button>
+      </form>
+      <button type="button" class="bq-cart-link" id="cart-toggle">
+        سبد خرید <span class="bq-count" id="cart-count">۰</span>
+      </button>
+    </div>
+    <nav class="bq-nav" aria-label="دسته‌بندی‌ها">
+      <div class="bq-wrap">
+        <ul id="category-nav"></ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="bq-wrap">
+    <div class="bq-gh-banner" role="note">
+      <div>
+        <strong>پیش‌نمایش بصری قالب وردپرس برقینه</strong>
+        <span>GitHub Pages فقط فایل‌های استاتیک نمایش می‌دهد؛ فیلترها و سبد خرید در مرورگر کار می‌کنند و سفارش واقعی در وردپرس ثبت می‌شود.</span>
+      </div>
+      <a class="bq-btn bq-btn-amber" href="../barghineh.zip" download>دانلود قالب واقعی (zip)</a>
+    </div>
+
+    <section class="bq-hero">
+      <div class="bq-hero-text">
+        <h1>برای هر گوشه‌ی خانه، دستگاه درست</h1>
+        <p> از یخچال و لباسشویی تا جارو و تصفیه هوا. کالای سنگین را تا داخل خانه می‌آوریم و نصب می‌کنیم؛ کالای سبک با پست می‌رسد.</p>
+        <div class="bq-actions">
+          <a class="bq-btn" href="#products">دیدن محصولات</a>
+          <button class="bq-btn bq-btn-ghost" type="button" data-weight-jump="heavy">لوازم سنگین</button>
+          <button class="bq-btn bq-btn-ghost" type="button" data-weight-jump="light">لوازم سبک</button>
+        </div>
+      </div>
+      <div class="bq-hero-art">
+        <img src="../assets/images/tv.jpg" alt="تلویزیون" width="800" height="800">
+        <img src="../assets/images/fridge.jpg" alt="یخچال فریزر" width="800" height="800">
+        <img src="../assets/images/washer.jpg" alt="ماشین لباسشویی" width="800" height="800">
+        <img src="../assets/images/vacuum.jpg" alt="جاروبرقی" width="800" height="800">
+      </div>
+    </section>
+
+    <nav class="bq-cats" id="category-cards" aria-label="خرید بر اساس دسته"></nav>
+
+    <section id="products" class="bq-section">
+      <div class="bq-section-head">
+        <h2 id="listing-title">همه محصولات</h2>
+        <button type="button" class="bq-link" id="reset-filters">حذف فیلترها</button>
+      </div>
+      <div class="bq-filters" id="weight-filters"></div>
+      <div class="bq-filters" id="sort-filters"></div>
+      <ul class="bq-grid" id="product-grid"></ul>
+      <div class="bq-empty" id="empty-state" hidden>کالایی با این مشخصات پیدا نشد.</div>
+    </section>
+
+    <section class="bq-section bq-services">
+      <div><b>ضمانت اصالت</b><span>همه کالاها با گارانتی شرکتی</span></div>
+      <div><b>نصب در محل</b><span>برای لوازم سنگین</span></div>
+      <div><b>۷ روز بازگشت</b><span>در صورت ایراد فنی</span></div>
+      <div><b>پرداخت در محل</b><span>هنگام تحویل کالا</span></div>
+    </section>
+  </main>
+
+  <div class="bq-drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="bq-drawer" id="cart-drawer" aria-label="سبد خرید" aria-hidden="true">
+    <div class="bq-drawer-head">
+      <h2>سبد خرید</h2>
+      <button type="button" class="bq-link" id="cart-close">بستن ✕</button>
+    </div>
+    <div id="cart-items" class="bq-drawer-body"></div>
+    <div class="bq-drawer-foot">
+      <div class="bq-row"><span>جمع کالاها</span><span id="cart-subtotal">۰ تومان</span></div>
+      <div class="bq-row"><span>هزینه ارسال</span><span id="cart-shipping">رایگان</span></div>
+      <div class="bq-row total"><span>جمع کل</span><span id="cart-total">۰ تومان</span></div>
+      <p class="bq-demo-note">سبد خرید فقط برای نمایش در مرورگر است. سفارش واقعی پس از نصب قالب روی وردپرس و ووکامرس ثبت می‌شود.</p>
+      <button type="button" class="bq-btn bq-btn-amber bq-btn-block" id="demo-order">شبیه‌سازی ثبت سفارش</button>
+      <p class="bq-demo-result" id="demo-result" hidden></p>
+    </div>
+  </aside>
+
+  <div class="bq-modal-backdrop" id="detail-backdrop" hidden>
+    <div class="bq-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <button type="button" class="bq-modal-close bq-link" id="detail-close">بستن ✕</button>
+      <div class="bq-modal-grid">
+        <img id="detail-image" src="" alt="">
+        <div>
+          <div class="bq-meta" id="detail-meta"></div>
+          <h2 id="detail-title"></h2>
+          <p id="detail-summary"></p>
+          <div class="bq-buybox">
+            <div class="bq-price" id="detail-price"></div>
+            <button type="button" class="bq-btn bq-btn-block" id="detail-add">افزودن به سبد</button>
+            <div class="bq-ship" id="detail-ship"></div>
+          </div>
+          <table class="bq-specs"><tbody id="detail-specs"></tbody></table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bq-footer">
+    <div class="bq-wrap">
+      <div class="bq-footer-grid">
+        <div>
+          <a class="bq-logo" href="./">
+            <span class="bq-logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            برقینه
+          </a>
+          <p>فروشگاه لوازم برقی خانه؛ سبک و سنگین.</p>
+        </div>
+        <div>
+          <h4>مخزن و دانلود</h4>
+          <ul>
+            <li><a href="https://github.com/code-ara/Wordpress-themes/tree/main/barghineh" target="_blank" rel="noopener noreferrer">پوشه قالب در GitHub</a></li>
+            <li><a href="../barghineh.zip" download>دانلود قالب وردپرس (zip)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>راهنمای نصب</h4>
+          <ul>
+            <li>نصب ووکامرس + فعال‌سازی قالب</li>
+            <li>نمایش ← راه‌اندازی برقینه</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bq-copy">قالب واقعی PHP/ووکامرس در پوشه barghineh مخزن قرار دارد.</div>
+    </div>
+  </footer>
+
+  <script src="./catalog.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
