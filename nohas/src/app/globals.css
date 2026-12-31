@@ -1,0 +1,281 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f3ede2;
+  --color-paper-2: #eae2d3;
+  --color-paper-3: #ddd2bf;
+  --color-ink: #211e1a;
+  --color-ink-soft: #5e564b;
+  --color-clay: #b45032;
+  --color-clay-deep: #8e3a20;
+  --color-sage: #7c8b73;
+  --color-sage-deep: #55644d;
+  --color-night: #171511;
+  --color-night-2: #211e18;
+  --color-gold: #c99a45;
+
+  --font-sans: "Vazirmatn", Tahoma, sans-serif;
+  --font-serif: "Noto Naskh Arabic", Georgia, serif;
+}
+
+:root {
+  --paper: #f3ede2;
+  --ink: #211e1a;
+  --clay: #b45032;
+  --sage: #7c8b73;
+  --night: #171511;
+  --gold: #c99a45;
+}
+
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: "Vazirmatn", Tahoma, sans-serif;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+}
+
+/* بافت ملایم کاغذ (دانهٔ کاغذ، بدون هیچ گرادیانی) */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background-color: #b45032;
+  color: #f3ede2;
+}
+
+/* سایه‌های افست سخت — امضای بصری نُحاس */
+.hard-shadow {
+  box-shadow: 7px 7px 0 0 #211e1a;
+}
+.hard-shadow-sm {
+  box-shadow: 4px 4px 0 0 #211e1a;
+}
+.hard-shadow-clay {
+  box-shadow: 8px 8px 0 0 #b45032;
+}
+.hard-shadow-sage {
+  box-shadow: 8px 8px 0 0 #55644d;
+}
+.hard-shadow-gold {
+  box-shadow: 8px 8px 0 0 #c99a45;
+}
+.hard-shadow-paper {
+  box-shadow: 8px 8px 0 0 #f3ede2;
+}
+.hard-shadow-paper-sm {
+  box-shadow: 4px 4px 0 0 #f3ede2;
+}
+
+.text-outline-clay {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #b45032;
+}
+.text-outline-paper {
+  color: transparent;
+  -webkit-text-stroke: 1.2px rgba(243, 237, 226, 0.55);
+}
+.text-outline-ink {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #211e1a;
+}
+
+/* حرکت کلمات از ماسک */
+.mask-line {
+  overflow: hidden;
+  display: block;
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+.mask-word {
+  display: inline-block;
+  transform: translateY(118%);
+  animation: riseMask 1.15s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+  will-change: transform;
+}
+@keyframes riseMask {
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes rugSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.animate-rug {
+  animation: rugSpin 110s linear infinite;
+  transform-origin: center center;
+}
+.animate-rug-slow {
+  animation: rugSpin 170s linear infinite reverse;
+  transform-origin: center center;
+}
+
+@keyframes candleFlicker {
+  0%,
+  100% {
+    opacity: 0.42;
+    transform: scale(1);
+  }
+  22% {
+    opacity: 0.56;
+    transform: scale(1.05);
+  }
+  41% {
+    opacity: 0.36;
+    transform: scale(0.97);
+  }
+  63% {
+    opacity: 0.52;
+    transform: scale(1.03);
+  }
+  81% {
+    opacity: 0.4;
+    transform: scale(0.99);
+  }
+}
+.animate-candle {
+  animation: candleFlicker 5.5s ease-in-out infinite;
+}
+.animate-candle-alt {
+  animation: candleFlicker 7.2s ease-in-out infinite reverse;
+}
+
+/* ورود آرام هنگام اسکرول */
+.reveal {
+  opacity: 0;
+  transform: translateY(44px);
+  transition:
+    opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* تیپوگرافی شناور */
+@keyframes floatSoft {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--tilt, 0deg));
+  }
+  50% {
+    transform: translateY(-12px) rotate(var(--tilt, 0deg));
+  }
+}
+.animate-float-soft {
+  animation: floatSoft 6s ease-in-out infinite;
+}
+
+/* تیکر دیدگاه‌ها */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeMove 42s linear infinite;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+@keyframes marqueeMove {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(50%, 0, 0);
+  }
+}
+
+/* دکمهٔ اسلایدشونده */
+.slide-btn-label {
+  position: relative;
+  display: inline-grid;
+  overflow: hidden;
+  line-height: 1.5;
+}
+.slide-btn-label > span {
+  grid-area: 1 / 1;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  white-space: nowrap;
+}
+.slide-btn-label > span:nth-child(2) {
+  transform: translateY(130%);
+}
+.group:hover .slide-btn-label > span:first-child,
+.slide-trigger:hover .slide-btn-label > span:first-child {
+  transform: translateY(-130%);
+}
+.group:hover .slide-btn-label > span:nth-child(2),
+.slide-trigger:hover .slide-btn-label > span:nth-child(2) {
+  transform: translateY(0);
+}
+
+/* دوره‌ی ماگ چوبی / عکس‌ها */
+.photo-warm {
+  filter: saturate(0.94) contrast(1.02);
+}
+
+/* اسکرول‌بار ظریف */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #eae2d3;
+}
+::-webkit-scrollbar-thumb {
+  background: #b45032;
+  border: 2px solid #eae2d3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .mask-word {
+    transform: none !important;
+    animation: none !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .marquee-track {
+    animation: none !important;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .animate-rug,
+  .animate-rug-slow,
+  .animate-candle,
+  .animate-candle-alt,
+  .animate-float-soft {
+    animation: none !important;
+  }
+}

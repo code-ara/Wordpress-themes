@@ -1,0 +1,16 @@
+# dependencies
+node_modules
+
+# next.js / build outputs
+.next
+out
+_site
+.static-build
+*.tsbuildinfo
+
+# env & local tooling
+.env
+.env*.local
+
+# logs
+npm-debug.log*
