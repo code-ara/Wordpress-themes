@@ -1,0 +1,1663 @@
+[
+  {
+    "id": 1000,
+    "name": "سرویس قابلمه مسی «کاشان»",
+    "slug": "sufreh-kashan-copper",
+    "permalink": "https://nohas.example/product/sufreh-kashan-copper",
+    "type": "simple",
+    "status": "publish",
+    "featured": true,
+    "description": "<p>سرویس «کاشان» از ورق مسِ ۱٫۸ میلی‌متری ساخته شده؛ ضخامتی که گرما را بی‌عجله و یکنواخت پخش می‌کند تا آبگوشت و خورشت‌های آرام‌پز هرگز ته نگیرند. دسته‌های برنجی با پیچ‌های مسی محکم شده‌اند و بخش داخلی هر سه ظرف با قلع طبیعی، دستی و با رویه‌ی کامل قلع‌اندود شده است.</p><p>در بازار کاشی و مسگرهای اصفهان، صدای چکش روی مس پیش از آنکه آفتاب به کوچه بیفتد شنیده می‌شود. هر قابلمه از این سرویس حدود دو روز روی سندان می‌گردد و بیش از هشت هزار ضربه چکش روی بدنه‌اش ثبت می‌شود؛ لکه‌های کوچک کوبیده‌شده همان اثر انگشت استادکارند.</p>",
+    "short_description": "<p>سه قابلمه دست‌کوب با دسته‌های برنجی و قلع خوراکی</p>",
+    "sku": "NH-CU-101",
+    "price": "18900000",
+    "regular_price": "22500000",
+    "sale_price": "18900000",
+    "currency": "IRT",
+    "on_sale": true,
+    "stock_status": "instock",
+    "stock_quantity": 9,
+    "average_rating": "4.90",
+    "review_count": 64,
+    "categories": [
+      {
+        "id": 1,
+        "name": "ظروف مسی",
+        "slug": "mesi"
+      }
+    ],
+    "images": [
+      {
+        "id": 0,
+        "src": "/images/gen/hero-copper.jpg",
+        "name": "سرویس قابلمه مسی «کاشان» 1",
+        "alt": "سرویس قابلمه مسی «کاشان»"
+      },
+      {
+        "id": 1,
+        "src": "/images/stock/vintage-copper.jpg",
+        "name": "سرویس قابلمه مسی «کاشان» 2",
+        "alt": "سرویس قابلمه مسی «کاشان»"
+      },
+      {
+        "id": 2,
+        "src": "/images/stock/copper-stove.jpg",
+        "name": "سرویس قابلمه مسی «کاشان» 3",
+        "alt": "سرویس قابلمه مسی «کاشان»"
+      },
+      {
+        "id": 3,
+        "src": "/images/gen/story-atelier.jpg",
+        "name": "سرویس قابلمه مسی «کاشان» 4",
+        "alt": "سرویس قابلمه مسی «کاشان»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "مس خالص ۹۹٫۹٪",
+          "قلع طبیعی خوراکی",
+          "برنج زرین‌کوب"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۶٫۸ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "اصفهان — کارگاه استاد رضایی"
+      }
+    ]
+  },
+  {
+    "id": 1001,
+    "name": "سرویس ماهیتابه مسی «آفتاب»",
+    "slug": "tavah-aaftab-copper",
+    "permalink": "https://nohas.example/product/tavah-aaftab-copper",
+    "type": "simple",
+    "status": "publish",
+    "featured": true,
+    "description": "<p>چهار ماهیتابه مسی چکش‌خورده با کفِ صاف و لبه‌های کمی خمیده برای تفت‌دادن یکدست پیاز، زردچوبه و گوشت. مسی که خوب کوبیده شده، حرارت شعله را بدون نقاط داغ مستقیم به مواد غذایی می‌رساند و بوی غذا نمی‌گیرد.</p><p>استاد حسین می‌گوید ماهیتابه‌ی خوب مثل یک آینه است: هم باید تخت باشد و هم روشن. ماهیتابه‌های «آفتاب» پس از کوبش اولیه، روی بلوک سربی تخت‌کاری می‌شوند تا روی شعله لق نزنند.</p>",
+    "short_description": "<p>چهار سایز هم‌خانواده برای سرخ‌کردن و پختن روزمره</p>",
+    "sku": "NH-CU-102",
+    "price": "5850000",
+    "regular_price": "5850000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 14,
+    "average_rating": "4.80",
+    "review_count": 41,
+    "categories": [
+      {
+        "id": 1,
+        "name": "ظروف مسی",
+        "slug": "mesi"
+      }
+    ],
+    "images": [
+      {
+        "id": 10,
+        "src": "/images/stock/copper-pans.jpg",
+        "name": "سرویس ماهیتابه مسی «آفتاب» 1",
+        "alt": "سرویس ماهیتابه مسی «آفتاب»"
+      },
+      {
+        "id": 11,
+        "src": "/images/stock/copper-set.jpg",
+        "name": "سرویس ماهیتابه مسی «آفتاب» 2",
+        "alt": "سرویس ماهیتابه مسی «آفتاب»"
+      },
+      {
+        "id": 12,
+        "src": "/images/stock/copper-hanging.jpg",
+        "name": "سرویس ماهیتابه مسی «آفتاب» 3",
+        "alt": "سرویس ماهیتابه مسی «آفتاب»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "مس خالص ۹۹٫۹٪",
+          "قلع طبیعی",
+          "دسته برنجی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۴٫۲ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "اصفهان"
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "name": "مجموعه مسی «زرین‌کوب»",
+    "slug": "majmooeh-zarrinkoob",
+    "permalink": "https://nohas.example/product/majmooeh-zarrinkoob",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>مجموعه‌ای کامل از دیگ، قابلمه و تابه‌های هم‌ارتباط که روی هم قرار می‌گیرند و فضای کمی از کابینت شما می‌گیرند. ساخت تبریز با دسته‌های پیچ‌شده و کف‌های ضخیم برای پخت حجم‌های بالا.</p><p>مسگرهای تبریز به دسته‌های برنجی «پارس‌نگار» می‌گویند؛ دسته‌هایی که داغ نمی‌شوند و روی شعله آرام می‌گیرند.</p>",
+    "short_description": "<p>چیدمان هفت‌تکه برای آشپزخانه‌های پرکار</p>",
+    "sku": "NH-CU-103",
+    "price": "12800000",
+    "regular_price": "12800000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 6,
+    "average_rating": "4.70",
+    "review_count": 28,
+    "categories": [
+      {
+        "id": 1,
+        "name": "ظروف مسی",
+        "slug": "mesi"
+      }
+    ],
+    "images": [
+      {
+        "id": 20,
+        "src": "/images/stock/copper-stove.jpg",
+        "name": "مجموعه مسی «زرین‌کوب» 1",
+        "alt": "مجموعه مسی «زرین‌کوب»"
+      },
+      {
+        "id": 21,
+        "src": "/images/stock/copper-hanging.jpg",
+        "name": "مجموعه مسی «زرین‌کوب» 2",
+        "alt": "مجموعه مسی «زرین‌کوب»"
+      },
+      {
+        "id": 22,
+        "src": "/images/stock/vintage-copper.jpg",
+        "name": "مجموعه مسی «زرین‌کوب» 3",
+        "alt": "مجموعه مسی «زرین‌کوب»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "مس تبریز",
+          "برنج",
+          "قلع خوراکی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۹٫۵ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "تبریز — بازار مسگران"
+      }
+    ]
+  },
+  {
+    "id": 1003,
+    "name": "تابه مسی درب‌دار «رَیحان»",
+    "slug": "tavah-rayhan",
+    "permalink": "https://nohas.example/product/tavah-rayhan",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>تابه‌ی عریض «رَیحان» برای تفت‌دادن سبزیجات، تهیه سس‌های آرام و حرارت‌دادن نان‌های تنوری طراحی شده است. دسته‌ی بلند برنجی تعادل خوبی به آن می‌دهد.</p><p>تابه‌های کم‌عمق همیشه قلب آشپزخانه بوده‌اند؛ از تفت‌دادن ریحان و گردو تا سرخ‌کردن ساده‌ی یک تخم‌مرغ نیمروی دیروقت.</p>",
+    "short_description": "<p>تابه‌ای کم‌عمق با دسته‌ی بلند برنجی</p>",
+    "sku": "NH-CU-104",
+    "price": "4250000",
+    "regular_price": "4900000",
+    "sale_price": "4250000",
+    "currency": "IRT",
+    "on_sale": true,
+    "stock_status": "instock",
+    "stock_quantity": 11,
+    "average_rating": "4.60",
+    "review_count": 19,
+    "categories": [
+      {
+        "id": 1,
+        "name": "ظروف مسی",
+        "slug": "mesi"
+      }
+    ],
+    "images": [
+      {
+        "id": 30,
+        "src": "/images/stock/copper-set.jpg",
+        "name": "تابه مسی درب‌دار «رَیحان» 1",
+        "alt": "تابه مسی درب‌دار «رَیحان»"
+      },
+      {
+        "id": 31,
+        "src": "/images/stock/vintage-copper.jpg",
+        "name": "تابه مسی درب‌دار «رَیحان» 2",
+        "alt": "تابه مسی درب‌دار «رَیحان»"
+      },
+      {
+        "id": 32,
+        "src": "/images/stock/copper-pans.jpg",
+        "name": "تابه مسی درب‌دار «رَیحان» 3",
+        "alt": "تابه مسی درب‌دار «رَیحان»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "مس چکش‌خورده",
+          "برنج",
+          "قلع خوراکی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱٫۹ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "اصفهان"
+      }
+    ]
+  },
+  {
+    "id": 1004,
+    "name": "سرویس شام ۱۲ پارچه «مریم‌گلی»",
+    "slug": "servis-maryamgoli",
+    "permalink": "https://nohas.example/product/servis-maryamgoli",
+    "type": "variable",
+    "status": "publish",
+    "featured": true,
+    "description": "<p>دوازده پارچه برای چهار نفر — شامل بشقاب تخت، بشقاب خورشت و کاسه — که لعاب کرم نقطه‌چین آن‌ها با لبه‌های لختِ خاک‌رس و کاسه‌های سبز مریم‌گلی ترکیبی گرم و آرام می‌سازد. پخت کوره در دمای ۱۲۴۰ درجه باعث می‌شود بدنه کاملاً آب‌بند و ضدخش باشد.</p><p>سفالگران لالجین لعاب خاک‌رس را از خاکِ همین کویر می‌گیرند. در سرویس «مریم‌گلی» عمداً لبه‌ها بدون لعاب مانده‌اند تا لمس دست، گرمایی که در کوره سوخته را بشناسد.</p>",
+    "short_description": "<p>لعاب کرم نقطه‌چین با لبه‌های خاک‌رس و کاسه‌های مریم‌گلی</p>",
+    "sku": "NH-CR-201",
+    "price": "6400000",
+    "regular_price": "7200000",
+    "sale_price": "6400000",
+    "currency": "IRT",
+    "on_sale": true,
+    "stock_status": "instock",
+    "stock_quantity": 12,
+    "average_rating": "4.90",
+    "review_count": 87,
+    "categories": [
+      {
+        "id": 2,
+        "name": "سرامیک و سفال",
+        "slug": "ceramic"
+      }
+    ],
+    "images": [
+      {
+        "id": 40,
+        "src": "/images/gen/ceramic-set.jpg",
+        "name": "سرویس شام ۱۲ پارچه «مریم‌گلی» 1",
+        "alt": "سرویس شام ۱۲ پارچه «مریم‌گلی»"
+      },
+      {
+        "id": 41,
+        "src": "/images/stock/ceramic-wood.jpg",
+        "name": "سرویس شام ۱۲ پارچه «مریم‌گلی» 2",
+        "alt": "سرویس شام ۱۲ پارچه «مریم‌گلی»"
+      },
+      {
+        "id": 42,
+        "src": "/images/stock/ceramic-rustic.jpg",
+        "name": "سرویس شام ۱۲ پارچه «مریم‌گلی» 3",
+        "alt": "سرویس شام ۱۲ پارچه «مریم‌گلی»"
+      },
+      {
+        "id": 43,
+        "src": "/images/stock/ceramic-white.jpg",
+        "name": "سرویس شام ۱۲ پارچه «مریم‌گلی» 4",
+        "alt": "سرویس شام ۱۲ پارچه «مریم‌گلی»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "استون‌ور (سفال سنگی)",
+          "لعاب معدنی بدون سرب"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱۴ کیلوگرم (بسته‌بندی شانه‌شده)"
+      },
+      {
+        "key": "_origin",
+        "value": "لالجین — کوره‌های سنتی"
+      }
+    ]
+  },
+  {
+    "id": 1005,
+    "name": "ست بشقاب و کاسه «سفیدکِ کویر»",
+    "slug": "set-safidak-kavir",
+    "permalink": "https://nohas.example/product/set-safidak-kavir",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>یک بشقاب تخت، یک بشقاب خورشت و یک کاسه با لعاب سفید ماتِ مخملی که رنگِ غذا را برجسته می‌کند؛ از کدو حلوایی پخته تا سمنوی سحرگاه.</p><p>برای طراحی «سفیدک» سه ماه دنبال سفیدی‌ای گشتیم که نه سرد باشد و نه زرد؛ سفیدیِ نمک و آرد.</p>",
+    "short_description": "<p>سادگیِ چینی سفید برای هر سفره‌ای</p>",
+    "sku": "NH-CR-202",
+    "price": "1680000",
+    "regular_price": "1680000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 24,
+    "average_rating": "4.70",
+    "review_count": 35,
+    "categories": [
+      {
+        "id": 2,
+        "name": "سرامیک و سفال",
+        "slug": "ceramic"
+      }
+    ],
+    "images": [
+      {
+        "id": 50,
+        "src": "/images/stock/ceramic-white.jpg",
+        "name": "ست بشقاب و کاسه «سفیدکِ کویر» 1",
+        "alt": "ست بشقاب و کاسه «سفیدکِ کویر»"
+      },
+      {
+        "id": 51,
+        "src": "/images/stock/ceramic-stack.jpg",
+        "name": "ست بشقاب و کاسه «سفیدکِ کویر» 2",
+        "alt": "ست بشقاب و کاسه «سفیدکِ کویر»"
+      },
+      {
+        "id": 52,
+        "src": "/images/stock/ceramic-wood.jpg",
+        "name": "ست بشقاب و کاسه «سفیدکِ کویر» 3",
+        "alt": "ست بشقاب و کاسه «سفیدکِ کویر»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "چینی استون‌ور",
+          "لعاب سفید مات"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۳٫۱ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "تهران — استودیو نُحاس"
+      }
+    ]
+  },
+  {
+    "id": 1006,
+    "name": "ست ۴ عددی کاسه «لعابِ خاک»",
+    "slug": "kasahayeh-laab-khak",
+    "permalink": "https://nohas.example/product/kasahayeh-laab-khak",
+    "type": "simple",
+    "status": "publish",
+    "featured": true,
+    "description": "<p>چهار کاسه با لعاب شفاف که رنگ طبیعی خاک را از زیرِ خود نشان می‌دهد؛ برای آبگوشت، آش، ماست موسیر و میوه‌های فصل.</p><p>هر کاسه روی پای سفالگری چرخیده است؛ حلقه‌های ظریف دور بدنه همان ردِ انگشت‌های سفالگرند.</p>",
+    "short_description": "<p>کاسه‌های عمیق با لعاب شفافِ مایل به عنبر</p>",
+    "sku": "NH-CR-203",
+    "price": "1980000",
+    "regular_price": "1980000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 18,
+    "average_rating": "4.80",
+    "review_count": 52,
+    "categories": [
+      {
+        "id": 2,
+        "name": "سرامیک و سفال",
+        "slug": "ceramic"
+      }
+    ],
+    "images": [
+      {
+        "id": 60,
+        "src": "/images/stock/ceramic-rustic.jpg",
+        "name": "ست ۴ عددی کاسه «لعابِ خاک» 1",
+        "alt": "ست ۴ عددی کاسه «لعابِ خاک»"
+      },
+      {
+        "id": 61,
+        "src": "/images/stock/ceramic-wood.jpg",
+        "name": "ست ۴ عددی کاسه «لعابِ خاک» 2",
+        "alt": "ست ۴ عددی کاسه «لعابِ خاک»"
+      },
+      {
+        "id": 62,
+        "src": "/images/gen/ceramic-set.jpg",
+        "name": "ست ۴ عددی کاسه «لعابِ خاک» 3",
+        "alt": "ست ۴ عددی کاسه «لعابِ خاک»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "سفال خاک‌رس تصفیه‌شده",
+          "لعاب عنبری"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱٫۶ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "لالجین"
+      }
+    ]
+  },
+  {
+    "id": 1007,
+    "name": "سرویس کاسه و ماگ «شبِ لاجوردی»",
+    "slug": "servis-shab-lajvardi",
+    "permalink": "https://nohas.example/product/servis-shab-lajvardi",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>هشت تکه ترکیبی از بشقاب‌های سرمه‌ای تیره، کاسه‌های سفید و ماگ‌های بزرگ صبحانه؛ یک لکه‌ی قرمزِ خاک‌رس که سفره را از یکنواختی بیرون می‌آورد.</p><p>رنگ لاجورد همیشه از معادن بدخشان به بازارهای ایران می‌رسید؛ ما از آن برای ساعت‌های آخرشبِ آشپزخانه الهام گرفتیم.</p>",
+    "short_description": "<p>ترکیب لاجورد تیره، سفید استخوانی و یک لکه خاک‌رس</p>",
+    "sku": "NH-CR-204",
+    "price": "3240000",
+    "regular_price": "3240000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 10,
+    "average_rating": "4.80",
+    "review_count": 30,
+    "categories": [
+      {
+        "id": 2,
+        "name": "سرامیک و سفال",
+        "slug": "ceramic"
+      }
+    ],
+    "images": [
+      {
+        "id": 70,
+        "src": "/images/stock/ceramic-mugs.jpg",
+        "name": "سرویس کاسه و ماگ «شبِ لاجوردی» 1",
+        "alt": "سرویس کاسه و ماگ «شبِ لاجوردی»"
+      },
+      {
+        "id": 71,
+        "src": "/images/stock/ceramic-stack.jpg",
+        "name": "سرویس کاسه و ماگ «شبِ لاجوردی» 2",
+        "alt": "سرویس کاسه و ماگ «شبِ لاجوردی»"
+      },
+      {
+        "id": 72,
+        "src": "/images/stock/ceramic-white.jpg",
+        "name": "سرویس کاسه و ماگ «شبِ لاجوردی» 3",
+        "alt": "سرویس کاسه و ماگ «شبِ لاجوردی»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "استون‌ور",
+          "لعاب لاجورد و تیتان"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۴٫۴ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "تهران"
+      }
+    ]
+  },
+  {
+    "id": 1008,
+    "name": "پارچ و لیوان شیشه‌ای «کویر»",
+    "slug": "parche-kavir",
+    "permalink": "https://nohas.example/product/parche-kavir",
+    "type": "simple",
+    "status": "publish",
+    "featured": true,
+    "description": "<p>پارچ شفاف با بدنه‌ی کشیده و دهانه‌ی پهن که درپوشِ چوب پنبه‌اش بوی خاک جنگل می‌دهد. لیوان داخل درپوش قرار می‌گیرد و در عین حال مثل یک آب‌خوری کوچک روی میز می‌نشیند.</p><p>برای سرو آبگوشت یا آب مقطر با تربک، یک پارچ ساده لازم است که دستتان را نسوزاند و آب از دهانه‌اش قطره نچکد.</p>",
+    "short_description": "<p>پارچ دستی با درپوش چوب پنبه و یک لیوان هم‌جنس</p>",
+    "sku": "NH-SV-301",
+    "price": "1450000",
+    "regular_price": "1450000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 32,
+    "average_rating": "4.90",
+    "review_count": 73,
+    "categories": [
+      {
+        "id": 3,
+        "name": "سرو و پذیرایی",
+        "slug": "serveware"
+      }
+    ],
+    "images": [
+      {
+        "id": 80,
+        "src": "/images/stock/carafe-set.jpg",
+        "name": "پارچ و لیوان شیشه‌ای «کویر» 1",
+        "alt": "پارچ و لیوان شیشه‌ای «کویر»"
+      },
+      {
+        "id": 81,
+        "src": "/images/stock/pitcher-crystal.jpg",
+        "name": "پارچ و لیوان شیشه‌ای «کویر» 2",
+        "alt": "پارچ و لیوان شیشه‌ای «کویر»"
+      },
+      {
+        "id": 82,
+        "src": "/images/stock/carafe-ornate.jpg",
+        "name": "پارچ و لیوان شیشه‌ای «کویر» 3",
+        "alt": "پارچ و لیوان شیشه‌ای «کویر»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "شیشه پیرکس دستی",
+          "چوب پنبه طبیعی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۹۵۰ گرم"
+      },
+      {
+        "key": "_origin",
+        "value": "شیراز — شیشه‌سازی دستی"
+      }
+    ]
+  },
+  {
+    "id": 1009,
+    "name": "سرویس پارچ و لیوان کریستال «بلورین»",
+    "slug": "srois-bolorin",
+    "permalink": "https://nohas.example/product/srois-bolorin",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>پارچ و لیوان‌هایی با تراش‌های الماسیِ دستی که وقتی نور شمع به آن‌ها می‌افتد، روی سفره طناب‌هایی از نور می‌اندازند.</p><p>نام «بلورین» از قدیم برای شفاف‌ترین شیشه‌های کاشان به کار می‌رفت.</p>",
+    "short_description": "<p>تراش‌های هندسی برای بازتاب نور شمع</p>",
+    "sku": "NH-SV-302",
+    "price": "2980000",
+    "regular_price": "2980000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 15,
+    "average_rating": "4.80",
+    "review_count": 26,
+    "categories": [
+      {
+        "id": 3,
+        "name": "سرو و پذیرایی",
+        "slug": "serveware"
+      }
+    ],
+    "images": [
+      {
+        "id": 90,
+        "src": "/images/stock/pitcher-crystal.jpg",
+        "name": "سرویس پارچ و لیوان کریستال «بلورین» 1",
+        "alt": "سرویس پارچ و لیوان کریستال «بلورین»"
+      },
+      {
+        "id": 91,
+        "src": "/images/stock/carafe-ornate.jpg",
+        "name": "سرویس پارچ و لیوان کریستال «بلورین» 2",
+        "alt": "سرویس پارچ و لیوان کریستال «بلورین»"
+      },
+      {
+        "id": 92,
+        "src": "/images/stock/carafe-set.jpg",
+        "name": "سرویس پارچ و لیوان کریستال «بلورین» 3",
+        "alt": "سرویس پارچ و لیوان کریستال «بلورین»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "کریستال بدون سرب",
+          "تراش دستی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۳٫۸ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "کاشان"
+      }
+    ]
+  },
+  {
+    "id": 1010,
+    "name": "سینی برنجی کنده‌کاری «گلدون»",
+    "slug": "sinie-goldoon",
+    "permalink": "https://nohas.example/product/sinie-goldoon",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>سینی برنجی با حاشیه‌ی موج‌دار و نقوش گل و بوته که تک‌تکِ خط‌های آن با قلم و چکش ظریف حکاکی شده است. سینی‌ای برای چای، برای شیرینی و حتی به‌عنوان تابلو روی دیوار.</p><p>قلم‌زن برای کشیدن این همه گل‌وبوته باید چشم و دستش را خاموش کند و فقط با ریتم بگذارد.</p>",
+    "short_description": "<p>سینی بیضی گلویی با قلم‌زنی گل و بوته</p>",
+    "sku": "NH-SV-303",
+    "price": "2750000",
+    "regular_price": "3200000",
+    "sale_price": "2750000",
+    "currency": "IRT",
+    "on_sale": true,
+    "stock_status": "instock",
+    "stock_quantity": 8,
+    "average_rating": "4.90",
+    "review_count": 46,
+    "categories": [
+      {
+        "id": 3,
+        "name": "سرو و پذیرایی",
+        "slug": "serveware"
+      }
+    ],
+    "images": [
+      {
+        "id": 100,
+        "src": "/images/stock/brass-tray.jpg",
+        "name": "سینی برنجی کنده‌کاری «گلدون» 1",
+        "alt": "سینی برنجی کنده‌کاری «گلدون»"
+      },
+      {
+        "id": 101,
+        "src": "/images/stock/samovar.jpg",
+        "name": "سینی برنجی کنده‌کاری «گلدون» 2",
+        "alt": "سینی برنجی کنده‌کاری «گلدون»"
+      },
+      {
+        "id": 102,
+        "src": "/images/stock/brass-pour.jpg",
+        "name": "سینی برنجی کنده‌کاری «گلدون» 3",
+        "alt": "سینی برنجی کنده‌کاری «گلدون»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "ورق برنج ضدزنگ",
+          "روکش پلیش طبیعی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱٫۲ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "اصفهان — کارگاه قلمزن آقایی"
+      }
+    ]
+  },
+  {
+    "id": 1011,
+    "name": "دیس سرو برگی «سروِ باغ»",
+    "slug": "dis-sarve-bagh",
+    "permalink": "https://nohas.example/product/dis-sarve-bagh",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>سه دیس بلند به شکل برگ‌های تابستان که کنار هم روی میز چیده می‌شوند؛ مناسب سرو تست‌ها، زیتون، پنیر و خشکبار.</p><p>فرم برگ از یک خربزه‌باغچه‌ی قدیمی در شیراز شروع شد.</p>",
+    "short_description": "<p>سه دیس دست‌ساز به شکل برگ برای سرو میوه و پنیر</p>",
+    "sku": "NH-SV-304",
+    "price": "2250000",
+    "regular_price": "2250000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 14,
+    "average_rating": "4.60",
+    "review_count": 21,
+    "categories": [
+      {
+        "id": 3,
+        "name": "سرو و پذیرایی",
+        "slug": "serveware"
+      }
+    ],
+    "images": [
+      {
+        "id": 110,
+        "src": "/images/stock/ceramic-plates.jpg",
+        "name": "دیس سرو برگی «سروِ باغ» 1",
+        "alt": "دیس سرو برگی «سروِ باغ»"
+      },
+      {
+        "id": 111,
+        "src": "/images/stock/olive-board.jpg",
+        "name": "دیس سرو برگی «سروِ باغ» 2",
+        "alt": "دیس سرو برگی «سروِ باغ»"
+      },
+      {
+        "id": 112,
+        "src": "/images/stock/cheese-board.jpg",
+        "name": "دیس سرو برگی «سروِ باغ» 3",
+        "alt": "دیس سرو برگی «سروِ باغ»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "سرامیک لعاب‌دار",
+          "لعاب زرد آفتابی و سبز نعناع"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱٫۷ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "تهران"
+      }
+    ]
+  },
+  {
+    "id": 1012,
+    "name": "سرویس چای مسی «چای‌خانه‌ی نُحاس»",
+    "slug": "chaykhaneh-nohas",
+    "permalink": "https://nohas.example/product/chaykhaneh-nohas",
+    "type": "simple",
+    "status": "publish",
+    "featured": true,
+    "description": "<p>قلب این سرویس یک قوری ۱٫۲ لیتری از مسِ چکش‌خورده با نقش‌های اسلیمی روی بدنه و دسته‌ی برنجی است؛ در کنارش سینی بیضی قلم‌زنی و چهار استکان لاله‌ای با نعلبکی‌های برنجی تراش‌دار می‌نشینند. برای مهمان‌هایی که دوستشان داریم به آن‌ها نشان بدهیم چقدر ارزشمندند.</p><p>چای در خانه‌های ما فقط نوشیدنی نیست؛ بهانه‌ای است برای طولانی‌تر شدن نشستن. قوری مسی گرمای خود را طولانی نگه می‌دارد تا چای دوم هم داغ باشد.</p>",
+    "short_description": "<p>قوری نقش‌دار مسی، سینی قلم‌زنی و چهار استکان نعلبکی</p>",
+    "sku": "NH-TC-401",
+    "price": "4850000",
+    "regular_price": "5400000",
+    "sale_price": "4850000",
+    "currency": "IRT",
+    "on_sale": true,
+    "stock_status": "instock",
+    "stock_quantity": 7,
+    "average_rating": "5.00",
+    "review_count": 112,
+    "categories": [
+      {
+        "id": 4,
+        "name": "قهوه و چای",
+        "slug": "coffee-tea"
+      }
+    ],
+    "images": [
+      {
+        "id": 120,
+        "src": "/images/gen/tea-set.jpg",
+        "name": "سرویس چای مسی «چای‌خانه‌ی نُحاس» 1",
+        "alt": "سرویس چای مسی «چای‌خانه‌ی نُحاس»"
+      },
+      {
+        "id": 121,
+        "src": "/images/stock/brass-pour.jpg",
+        "name": "سرویس چای مسی «چای‌خانه‌ی نُحاس» 2",
+        "alt": "سرویس چای مسی «چای‌خانه‌ی نُحاس»"
+      },
+      {
+        "id": 122,
+        "src": "/images/stock/tea-glasses-set.jpg",
+        "name": "سرویس چای مسی «چای‌خانه‌ی نُحاس» 3",
+        "alt": "سرویس چای مسی «چای‌خانه‌ی نُحاس»"
+      },
+      {
+        "id": 123,
+        "src": "/images/stock/samovar.jpg",
+        "name": "سرویس چای مسی «چای‌خانه‌ی نُحاس» 4",
+        "alt": "سرویس چای مسی «چای‌خانه‌ی نُحاس»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "مس چکش‌خورده",
+          "برنج حکاکی‌شده",
+          "شیشه بلور"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۴٫۱ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "اصفهان"
+      }
+    ]
+  },
+  {
+    "id": 1013,
+    "name": "قهوه‌ساز دمی «کمانچه»",
+    "slug": "qahvesaz-kamancheh",
+    "permalink": "https://nohas.example/product/qahvesaz-kamancheh",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>دم‌کن ساعتی‌شکل با یقه‌ی چوب گردو و بند چرمی برای دم‌آوری ۳ تا ۴ فنجان قهوه؛ شیشه بوروسیلیکات طعمِ کاغذ و بو را به خود نمی‌گیرد.</p><p>صبح‌هایی که به کافه نمی‌رویم، دم‌کن دستی روی کابینت ما کافه است.</p>",
+    "short_description": "<p>دم‌آوری شیشه‌ای کلاسیک برای طعمِ پاک قهوه</p>",
+    "sku": "NH-TC-402",
+    "price": "2480000",
+    "regular_price": "2480000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 21,
+    "average_rating": "4.80",
+    "review_count": 38,
+    "categories": [
+      {
+        "id": 4,
+        "name": "قهوه و چای",
+        "slug": "coffee-tea"
+      }
+    ],
+    "images": [
+      {
+        "id": 130,
+        "src": "/images/stock/chemex.jpg",
+        "name": "قهوه‌ساز دمی «کمانچه» 1",
+        "alt": "قهوه‌ساز دمی «کمانچه»"
+      },
+      {
+        "id": 131,
+        "src": "/images/stock/gooseneck.jpg",
+        "name": "قهوه‌ساز دمی «کمانچه» 2",
+        "alt": "قهوه‌ساز دمی «کمانچه»"
+      },
+      {
+        "id": 132,
+        "src": "/images/stock/moka-set.jpg",
+        "name": "قهوه‌ساز دمی «کمانچه» 3",
+        "alt": "قهوه‌ساز دمی «کمانچه»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "شیشه بوروسیلیکات مقاوم حرارت",
+          "چوب گردو و بند چرمی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱٫۳ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "استودیو نُحاس"
+      }
+    ]
+  },
+  {
+    "id": 1014,
+    "name": "کتری گردنی «باران»",
+    "slug": "ketri-baroon",
+    "permalink": "https://nohas.example/product/ketri-baroon",
+    "type": "simple",
+    "status": "publish",
+    "featured": true,
+    "description": "<p>لوله‌ی گردنی باریک این کتری باعث می‌شود جریان آب دقیقاً به اندازه‌ای که می‌خواهید وارد پودر قهوه یا برگ چای شود.</p><p>یک قطره بیشتر یا کمتر، روی شیشه گرم چای هیچ فرقی نمی‌کند؛ اما روی قهوه دمی همه‌چیز را عوض می‌کند.</p>",
+    "short_description": "<p>ریزش آرام و دقیق برای دم‌نوش و قهوه دمی</p>",
+    "sku": "NH-TC-403",
+    "price": "1950000",
+    "regular_price": "1950000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 27,
+    "average_rating": "4.70",
+    "review_count": 44,
+    "categories": [
+      {
+        "id": 4,
+        "name": "قهوه و چای",
+        "slug": "coffee-tea"
+      }
+    ],
+    "images": [
+      {
+        "id": 140,
+        "src": "/images/stock/gooseneck.jpg",
+        "name": "کتری گردنی «باران» 1",
+        "alt": "کتری گردنی «باران»"
+      },
+      {
+        "id": 141,
+        "src": "/images/stock/chemex.jpg",
+        "name": "کتری گردنی «باران» 2",
+        "alt": "کتری گردنی «باران»"
+      },
+      {
+        "id": 142,
+        "src": "/images/stock/moka-set.jpg",
+        "name": "کتری گردنی «باران» 3",
+        "alt": "کتری گردنی «باران»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "استیل ضدزنگ ۳۱۶ با پوشش مات مشکی",
+          "دسته طبیعی چوبی/فنری"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۸۲۰ گرم"
+      },
+      {
+        "key": "_origin",
+        "value": "ساخت تخصصی آشپزخانه"
+      }
+    ]
+  },
+  {
+    "id": 1015,
+    "name": "شش عدد استکان کمرباریک «شامِ آرام»",
+    "slug": "estekan-sham-aram",
+    "permalink": "https://nohas.example/product/estekan-sham-aram",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>شش استکان کمرباریک با دیواره‌ی نازک که رنگ لالی چای لاهیجان در آن حقیقی دیده می‌شود، همراه با شش نعلبکی برنجی ساده.</p><p>وقتی بشقاب و استکان گرما را در دست نگه می‌دارد، چای آهسته مزه می‌دهد.</p>",
+    "short_description": "<p>استکان‌های بلور دستی با نعلبکی‌های برنجی ساده</p>",
+    "sku": "NH-TC-404",
+    "price": "1290000",
+    "regular_price": "1290000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 40,
+    "average_rating": "4.80",
+    "review_count": 61,
+    "categories": [
+      {
+        "id": 4,
+        "name": "قهوه و چای",
+        "slug": "coffee-tea"
+      }
+    ],
+    "images": [
+      {
+        "id": 150,
+        "src": "/images/stock/tea-glasses-set.jpg",
+        "name": "شش عدد استکان کمرباریک «شامِ آرام» 1",
+        "alt": "شش عدد استکان کمرباریک «شامِ آرام»"
+      },
+      {
+        "id": 151,
+        "src": "/images/stock/tea-glass.jpg",
+        "name": "شش عدد استکان کمرباریک «شامِ آرام» 2",
+        "alt": "شش عدد استکان کمرباریک «شامِ آرام»"
+      },
+      {
+        "id": 152,
+        "src": "/images/gen/tea-set.jpg",
+        "name": "شش عدد استکان کمرباریک «شامِ آرام» 3",
+        "alt": "شش عدد استکان کمرباریک «شامِ آرام»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "شیشه بلور ظریف",
+          "برنج پولیش‌شده"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱٫۴ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "شیراز"
+      }
+    ]
+  },
+  {
+    "id": 1016,
+    "name": "چاقوی سرآشپز دمشقی «تیغه‌ی استاد»",
+    "slug": "chef-knife-ostad",
+    "permalink": "https://nohas.example/product/chef-knife-ostad",
+    "type": "variable",
+    "status": "publish",
+    "featured": true,
+    "description": "<p>چاقوی گیوتوی ۲۱ سانتی‌متری «تیغه‌ی استاد» از ۶۷ لایه فولاد دمشق با هسته‌ی VG-10 ساخته شده که سختی ۶۱ درجه راکول (HRC) دارد؛ یعنی لبه‌ای تیزتر، باریک‌تر و ماندگارتر از چاقوهای معمولی. سطح تیغه چکش‌خورده (تسوچی) است تا غذا هنگام برش به تیغه نچسبد.</p><p>در کارگاهی دنج در زنجان، استاد علی‌نژاد هر تیغه را پس از کوئنچ (سردکردن ناگهانی در روغن) روی سنگ‌های آبی و سفید به زاویه‌ی ۱۵ درجه می‌نشاند. دسته‌ی هشت‌ضلعی آن به گونه‌ای حجیم‌تراشی شده که چه کف‌دست کوچک باشد و چه بزرگ، در دست مثل بخشی از مچ حرکت کند.</p>",
+    "short_description": "<p>فولاد ۶۷ لایه دمشق VG-10 با دسته چوبی دست‌ساز</p>",
+    "sku": "NH-KN-501",
+    "price": "4950000",
+    "regular_price": "5600000",
+    "sale_price": "4950000",
+    "currency": "IRT",
+    "on_sale": true,
+    "stock_status": "instock",
+    "stock_quantity": 16,
+    "average_rating": "4.90",
+    "review_count": 156,
+    "categories": [
+      {
+        "id": 5,
+        "name": "چاقو و ابزار",
+        "slug": "tools"
+      }
+    ],
+    "images": [
+      {
+        "id": 160,
+        "src": "/images/gen/knife-walnut.jpg",
+        "name": "چاقوی سرآشپز دمشقی «تیغه‌ی استاد» 1",
+        "alt": "چاقوی سرآشپز دمشقی «تیغه‌ی استاد»"
+      },
+      {
+        "id": 161,
+        "src": "/images/gen/knife-ebony.jpg",
+        "name": "چاقوی سرآشپز دمشقی «تیغه‌ی استاد» 2",
+        "alt": "چاقوی سرآشپز دمشقی «تیغه‌ی استاد»"
+      },
+      {
+        "id": 162,
+        "src": "/images/gen/knife-olive.jpg",
+        "name": "چاقوی سرآشپز دمشقی «تیغه‌ی استاد» 3",
+        "alt": "چاقوی سرآشپز دمشقی «تیغه‌ی استاد»"
+      },
+      {
+        "id": 163,
+        "src": "/images/stock/santoku.jpg",
+        "name": "چاقوی سرآشپز دمشقی «تیغه‌ی استاد» 4",
+        "alt": "چاقوی سرآشپز دمشقی «تیغه‌ی استاد»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "فولاد دمشقی VG-10 (۶۷ لایه)",
+          "برنج",
+          "چوب طبیعی انتخابی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۲۴۰ گرم"
+      },
+      {
+        "key": "_origin",
+        "value": "زنجان — استادکاران تیغه‌سازی"
+      }
+    ]
+  },
+  {
+    "id": 1017,
+    "name": "چاقوی سانتوکو «سَنگین»",
+    "slug": "santoku-sangin",
+    "permalink": "https://nohas.example/product/santoku-sangin",
+    "type": "simple",
+    "status": "publish",
+    "featured": true,
+    "description": "<p>سانتوکوی ۱۸ سانتی با تیغه پهن و صاف برای خردکردن یکدست نعناع، جعفری، پیازچه و سبزیجات برگی؛ چاکوی توخالی روی تیغه باعث می‌شود برش‌ها به هم نچسبند.</p><p>سانتوکو در زبان ژاپنی «سه کاره» است: گوشت، ماهی و سبزیجات.</p>",
+    "short_description": "<p>تیغه پهن چکش‌خورده برای برش‌های ظریف خورشت</p>",
+    "sku": "NH-KN-502",
+    "price": "3750000",
+    "regular_price": "3750000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 19,
+    "average_rating": "4.80",
+    "review_count": 62,
+    "categories": [
+      {
+        "id": 5,
+        "name": "چاقو و ابزار",
+        "slug": "tools"
+      }
+    ],
+    "images": [
+      {
+        "id": 170,
+        "src": "/images/stock/santoku.jpg",
+        "name": "چاقوی سانتوکو «سَنگین» 1",
+        "alt": "چاقوی سانتوکو «سَنگین»"
+      },
+      {
+        "id": 171,
+        "src": "/images/stock/knife-board.jpg",
+        "name": "چاقوی سانتوکو «سَنگین» 2",
+        "alt": "چاقوی سانتوکو «سَنگین»"
+      },
+      {
+        "id": 172,
+        "src": "/images/gen/knife-walnut.jpg",
+        "name": "چاقوی سانتوکو «سَنگین» 3",
+        "alt": "چاقوی سانتوکو «سَنگین»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "فولاد ضدزنگ آلیاژی چکش‌خورده",
+          "چوب طبیعی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۲۱۰ گرم"
+      },
+      {
+        "key": "_origin",
+        "value": "زنجان"
+      }
+    ]
+  },
+  {
+    "id": 1018,
+    "name": "چاقوی آشپز کلاسیک «سهراب»",
+    "slug": "chef-knife-sohrab",
+    "permalink": "https://nohas.example/product/chef-knife-sohrab",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>چاقوی عمومی آشپزخانه برای کارهایی که هر روز پیش می‌آیند: خردکردن هویج، دم‌آوری سیب‌زمینی، تکه‌کردن گوشت و جدا کردن استخوان از سینه مرغ.</p><p>نام سهراب را از یک کاشان‌گر زنجانی به یادگار گرفته‌ایم که سی سال چاقوی همین قالب را ساخت.</p>",
+    "short_description": "<p>تیغه محکم و خوش‌قیمت برای هر روز آشپزخانه</p>",
+    "sku": "NH-KN-503",
+    "price": "2100000",
+    "regular_price": "2100000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 34,
+    "average_rating": "4.60",
+    "review_count": 49,
+    "categories": [
+      {
+        "id": 5,
+        "name": "چاقو و ابزار",
+        "slug": "tools"
+      }
+    ],
+    "images": [
+      {
+        "id": 180,
+        "src": "/images/stock/knife-board.jpg",
+        "name": "چاقوی آشپز کلاسیک «سهراب» 1",
+        "alt": "چاقوی آشپز کلاسیک «سهراب»"
+      },
+      {
+        "id": 181,
+        "src": "/images/stock/santoku.jpg",
+        "name": "چاقوی آشپز کلاسیک «سهراب» 2",
+        "alt": "چاقوی آشپز کلاسیک «سهراب»"
+      },
+      {
+        "id": 182,
+        "src": "/images/stock/board-khurmalu.jpg",
+        "name": "چاقوی آشپز کلاسیک «سهراب» 3",
+        "alt": "چاقوی آشپز کلاسیک «سهراب»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "فولاد ضدزنگ X50CrMoV15",
+          "دسته باکالیت مهندسی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱۹۵ گرم"
+      },
+      {
+        "key": "_origin",
+        "value": "زنجان"
+      }
+    ]
+  },
+  {
+    "id": 1019,
+    "name": "هاون سنگ مرمر «کوهسار»",
+    "slug": "havan-marmer-kuhSar",
+    "permalink": "https://nohas.example/product/havan-marmer-kuhSar",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>تراشیده از یک تخته‌سنگ مرمر یکپارچه با دیواره‌های قطور و دسته‌ی مُشت‌مند؛ وزن خودش نصف کار کوبیدن فلفل، زیره و گردو را انجام می‌دهد.</p><p>های سنگی اجداد ما دهه‌ها در کنار اوجال و هیزم دیده بودند؛ رنگ مرمر خاکستری هر هاون کمی با دیگری فرق دارد.</p>",
+    "short_description": "<p>هاون سنگین سنگی برای کوبیدن ادویه و کشک بادمجان</p>",
+    "sku": "NH-KN-504",
+    "price": "1850000",
+    "regular_price": "1850000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 13,
+    "average_rating": "4.90",
+    "review_count": 58,
+    "categories": [
+      {
+        "id": 5,
+        "name": "چاقو و ابزار",
+        "slug": "tools"
+      }
+    ],
+    "images": [
+      {
+        "id": 190,
+        "src": "/images/stock/mortar-stone.jpg",
+        "name": "هاون سنگ مرمر «کوهسار» 1",
+        "alt": "هاون سنگ مرمر «کوهسار»"
+      },
+      {
+        "id": 191,
+        "src": "/images/stock/brass-mortar.jpg",
+        "name": "هاون سنگ مرمر «کوهسار» 2",
+        "alt": "هاون سنگ مرمر «کوهسار»"
+      },
+      {
+        "id": 192,
+        "src": "/images/stock/olive-board.jpg",
+        "name": "هاون سنگ مرمر «کوهسار» 3",
+        "alt": "هاون سنگ مرمر «کوهسار»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "سنگ مرمر طبیعی یکپارچه"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۲٫۸ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "سنگتراشی اصفهان"
+      }
+    ]
+  },
+  {
+    "id": 1020,
+    "name": "ست تخته‌برش و سرو گردو «چنار»",
+    "slug": "set-chenar-walnut",
+    "permalink": "https://nohas.example/product/set-chenar-walnut",
+    "type": "simple",
+    "status": "publish",
+    "featured": true,
+    "description": "<p>یک تخته‌برش ضخیم برای کار روی میز آشپزخانه، یک دیس دایره‌ای با حلقه برنجی برای سرو نان و پنیر روی سفره و دو قاشق دست‌تراش از همان چوب گردو. چوب گردو سختی متعادلی دارد: تیغه‌ی چاقو را کند نمی‌کند و بوی باقی نمی‌ماند.</p><p>چوب گردوی ما از درختانی می‌آید که عمرشان به پایان رسیده و دیگر برگ نمی‌دهند؛ ما به چوبِ یادگار احترام می‌گذاریم.</p>",
+    "short_description": "<p>تخته ضخیم گردو، دیس دایره‌ای برنج‌دار و دو قاشق دست‌تراش</p>",
+    "sku": "NH-WD-601",
+    "price": "2450000",
+    "regular_price": "2850000",
+    "sale_price": "2450000",
+    "currency": "IRT",
+    "on_sale": true,
+    "stock_status": "instock",
+    "stock_quantity": 17,
+    "average_rating": "4.90",
+    "review_count": 68,
+    "categories": [
+      {
+        "id": 6,
+        "name": "چوب و تخته‌سرو",
+        "slug": "wood"
+      }
+    ],
+    "images": [
+      {
+        "id": 200,
+        "src": "/images/gen/wood-board.jpg",
+        "name": "ست تخته‌برش و سرو گردو «چنار» 1",
+        "alt": "ست تخته‌برش و سرو گردو «چنار»"
+      },
+      {
+        "id": 201,
+        "src": "/images/stock/board-khurmalu.jpg",
+        "name": "ست تخته‌برش و سرو گردو «چنار» 2",
+        "alt": "ست تخته‌برش و سرو گردو «چنار»"
+      },
+      {
+        "id": 202,
+        "src": "/images/stock/bread-board.jpg",
+        "name": "ست تخته‌برش و سرو گردو «چنار» 3",
+        "alt": "ست تخته‌برش و سرو گردو «چنار»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "چوب گردوی کهنسال",
+          "روغن مینرال خوراکی و موم زنبور",
+          "حلقه برنجی"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۳٫۴ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "شمال کشور — نجاری خانوادگی"
+      }
+    ]
+  },
+  {
+    "id": 1021,
+    "name": "تخته‌سرو و برش «خُرمالو»",
+    "slug": "board-khormaaloo",
+    "permalink": "https://nohas.example/product/board-khormaaloo",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>تخته‌ی باریکی با دسته‌ی مخصوص آویزان شدن روی قلابِ دیوار آشپزخانه؛ صبح‌ها برای خرمالو و نان تازه، عصرها برای پنیر و گردو.</p><p>طراحی دسته بر اساس قلاب‌های سنتی آشپزخانه‌های روستایی گیلان کشیده شده است.</p>",
+    "short_description": "<p>تخته‌ی باریک دسته‌دار برای میوه و نان</p>",
+    "sku": "NH-WD-602",
+    "price": "1650000",
+    "regular_price": "1650000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 23,
+    "average_rating": "4.70",
+    "review_count": 27,
+    "categories": [
+      {
+        "id": 6,
+        "name": "چوب و تخته‌سرو",
+        "slug": "wood"
+      }
+    ],
+    "images": [
+      {
+        "id": 210,
+        "src": "/images/stock/board-khurmalu.jpg",
+        "name": "تخته‌سرو و برش «خُرمالو» 1",
+        "alt": "تخته‌سرو و برش «خُرمالو»"
+      },
+      {
+        "id": 211,
+        "src": "/images/gen/wood-board.jpg",
+        "name": "تخته‌سرو و برش «خُرمالو» 2",
+        "alt": "تخته‌سرو و برش «خُرمالو»"
+      },
+      {
+        "id": 212,
+        "src": "/images/stock/bread-board.jpg",
+        "name": "تخته‌سرو و برش «خُرمالو» 3",
+        "alt": "تخته‌سرو و برش «خُرمالو»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "چوب گردو روغن‌کاری‌شده"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱٫۱ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "گیلان"
+      }
+    ]
+  },
+  {
+    "id": 1022,
+    "name": "ست کاسه و قاشق چوبی «جنگلِ سبز»",
+    "slug": "jungle-sabz-set",
+    "permalink": "https://nohas.example/product/jungle-sabz-set",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>ستی آرام و بی‌تکلف از کاسه و قاشق‌های تراشیده با تیغه‌های تیز؛ رنگ تیره چوب در کنار بشقاب‌های سفید و مریم‌گلی نُحاس عکس‌هایی بی‌شکوه می‌سازد.</p><p>کاسه‌های گردو برای سرو آجیل و تنقلات شب‌های طولانی ساخته شده‌اند.</p>",
+    "short_description": "<p>کاسه‌های خمره‌ای چوبی همراه سه قاشق خش‌برگی</p>",
+    "sku": "NH-WD-603",
+    "price": "1490000",
+    "regular_price": "1490000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 26,
+    "average_rating": "4.80",
+    "review_count": 33,
+    "categories": [
+      {
+        "id": 6,
+        "name": "چوب و تخته‌سرو",
+        "slug": "wood"
+      }
+    ],
+    "images": [
+      {
+        "id": 220,
+        "src": "/images/stock/wood-bowls.jpg",
+        "name": "ست کاسه و قاشق چوبی «جنگلِ سبز» 1",
+        "alt": "ست کاسه و قاشق چوبی «جنگلِ سبز»"
+      },
+      {
+        "id": 221,
+        "src": "/images/gen/wood-board.jpg",
+        "name": "ست کاسه و قاشق چوبی «جنگلِ سبز» 2",
+        "alt": "ست کاسه و قاشق چوبی «جنگلِ سبز»"
+      },
+      {
+        "id": 222,
+        "src": "/images/stock/cheese-board.jpg",
+        "name": "ست کاسه و قاشق چوبی «جنگلِ سبز» 3",
+        "alt": "ست کاسه و قاشق چوبی «جنگلِ سبز»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "چوب گردو و جوش کاج",
+          "روغن گیاهی بزرگ زیتون"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱٫۳ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "کردستان — تراش چوب"
+      }
+    ]
+  },
+  {
+    "id": 1023,
+    "name": "تخته پنیر و سرو «زیتون‌دانه»",
+    "slug": "board-zeytundooneh",
+    "permalink": "https://nohas.example/product/board-zeytundooneh",
+    "type": "simple",
+    "status": "publish",
+    "featured": false,
+    "description": "<p>سطحی صاف و گسترده برای چیدن پنیرهای محلی، سبزی خوردن، زیتون روغن‌گیری‌شده و نان داغ تنوری.</p><p>بزرگ‌ترین میهمانی‌ها با یک تخته پنیر خوب و چند لیوان چای شروع می‌شوند.</p>",
+    "short_description": "<p>تخته گردوی سنگین برای سفره‌های دورهم</p>",
+    "sku": "NH-WD-604",
+    "price": "1380000",
+    "regular_price": "1380000",
+    "sale_price": "",
+    "currency": "IRT",
+    "on_sale": false,
+    "stock_status": "instock",
+    "stock_quantity": 29,
+    "average_rating": "4.70",
+    "review_count": 22,
+    "categories": [
+      {
+        "id": 6,
+        "name": "چوب و تخته‌سرو",
+        "slug": "wood"
+      }
+    ],
+    "images": [
+      {
+        "id": 230,
+        "src": "/images/stock/olive-board.jpg",
+        "name": "تخته پنیر و سرو «زیتون‌دانه» 1",
+        "alt": "تخته پنیر و سرو «زیتون‌دانه»"
+      },
+      {
+        "id": 231,
+        "src": "/images/stock/cheese-board.jpg",
+        "name": "تخته پنیر و سرو «زیتون‌دانه» 2",
+        "alt": "تخته پنیر و سرو «زیتون‌دانه»"
+      },
+      {
+        "id": 232,
+        "src": "/images/stock/bread-board.jpg",
+        "name": "تخته پنیر و سرو «زیتون‌دانه» 3",
+        "alt": "تخته پنیر و سرو «زیتون‌دانه»"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "جنس",
+        "options": [
+          "چوب گردو",
+          "فینیش موم زنبور عسل"
+        ]
+      }
+    ],
+    "meta_data": [
+      {
+        "key": "_weight_fa",
+        "value": "۱٫۴ کیلوگرم"
+      },
+      {
+        "key": "_origin",
+        "value": "تهران"
+      }
+    ]
+  }
+]

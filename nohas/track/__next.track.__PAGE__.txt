@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/Wordpress-themes/nohas/_next/static/chunks/3qfy96eoyh-ek.js"
+3:"/Wordpress-themes/nohas/_next/static/chunks/1187zgvaecdz2.js"
+4:I[95356,["$2","$3"],"ShopProvider"]
+5:I[93963,["$2","$3"],"Header"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:I[22016,["$2","$3"],""]
+9:I[5014,["$2","$3"],"default"]
+a:I[54231,["$2","$3"],"Footer"]
+b:I[7253,["$2","$3"],"CartDrawer"]
+c:I[37533,["$2","$3"],"ToastHost"]
+13:"$Sreact.suspense"
+14:"/Wordpress-themes/nohas/_next/static/chunks/0g9gr9f93ayio.js"
+15:I[28438,["$2","$3","$14"],"TrackView"]
+16:I[97367,["$2","$3"],"OutletBoundary"]
+19:"ViewportBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2","$3"],"$1b"]
+:HL["/Wordpress-themes/nohas/_next/static/chunks/1kvt0qmay8xis.css","style"]
+:HL["/Wordpress-themes/nohas/fonts/fonts.css","style"]
+e:X
+11:X
+11:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$13",null,{"fallback":["$","div",null,{"className":"mx-auto max-w-4xl px-5 py-24 text-center","children":["$","p",null,{"className":"font-serif text-3xl text-ink-soft","children":"در حال بارگذاری پیگیری سفارش..."}]}],"children":["$","$L15",null,{}]}],[["$","script","script-0",{"src":"/Wordpress-themes/nohas/_next/static/chunks/0g9gr9f93ayio.js","async":true}]],["$","$L16",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$e"}}]]
+f:[["children",{"s":"track","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Wordpress-themes/nohas/_next/static/chunks/1kvt0qmay8xis.css","precedence":"next"}],["$","script","script-0",{"src":"/Wordpress-themes/nohas/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/Wordpress-themes/nohas/_next/static/chunks/1187zgvaecdz2.js","async":true}]],["$","html",null,{"lang":"fa","dir":"rtl","children":[["$","head",null,{"children":["$","link",null,{"rel":"stylesheet","href":"/Wordpress-themes/nohas/fonts/fonts.css"}]}],["$","body",null,{"className":"bg-paper font-sans text-ink antialiased","children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"min-h-[60vh]","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-[72vh] flex-col items-center justify-center overflow-hidden bg-night px-5 py-24 text-center text-paper","children":[["$","p",null,{"className":"font-serif text-[7rem] font-bold leading-none text-gold md:text-[12rem]","children":"۴۰۴"}],["$","h1",null,{"className":"mt-4 font-serif text-3xl font-bold md:text-5xl","children":"این بشقاب روی سفره ما نیست!"}],["$","p",null,{"className":"mx-auto mt-5 max-w-md text-sm leading-8 text-paper/75","children":"صفحه‌ای که دنبالش بودید جابه‌جا شده، شماره نشانی اشتباه است یا هنوز در کوره‌ی سفالگری است. بهتر است به سفره‌ی اصلی برگردیم."}],["$","div",null,{"className":"mt-10 flex flex-wrap justify-center gap-4","children":[["$","$L8",null,{"href":"/","className":"inline-flex items-center gap-2 border border-paper bg-clay px-7 py-4 text-xs font-bold text-paper hover:bg-paper hover:text-ink","children":[["$","$L9",null,{"icon":{"name":"house","size":24,"node":[["path",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8","key":"5wwlr5"}],["path",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z","key":"r6nss1"}]],"aliases":["home"]},"className":"h-4 w-4"}],"صفحه نخست نُحاس"]}],["$","$L8",null,{"href":"/shop","className":"inline-flex items-center gap-2 border border-paper/50 px-7 py-4 text-xs font-bold text-paper hover:bg-paper hover:text-ink","children":["فروشگاه ۲۴ محصول",["$","$L9",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"h-4 w-4"}]]}]]}]]}],[]]}]}],["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}]]}]}]]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"پیگیری سفارش | نُحاس"}],["$","meta","1",{"name":"description","content":"فروشگاه لوکس وسایل آشپزخانه نُحاس؛ ظروف مسی دست‌کوب اصفهان، سرویس سرامیک لالجین، چاقوهای دمشق زنجان، سرویس‌های چای و چوب گردو. ارسال رایگان و ضمانت بازگشت."}],["$","meta","2",{"name":"keywords","content":"وسایل آشپزخانه,ظروف مسی,قابلمه مسی,سرامیک دست ساز,چاقوی دمشق,نُحاس,سرویس آشپزخانه"}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$e"}},"a":"$@1e","u":"$@1f","b":"N8FW8LQhfTJeg7wfr85nC"}
+17:null
+e:300
+1f:true
+e:C
+1e:0
+10:"$undefined"
+d:"$undefined"
+1d:"$undefined"
+18:"$undefined"
