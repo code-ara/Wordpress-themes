@@ -12,6 +12,7 @@ name: Deploy shops to GitHub Pages
 #   https://code-ara.github.io/Wordpress-themes/barqam/
 #   https://code-ara.github.io/Wordpress-themes/rad-atelier-4441/
 #   https://code-ara.github.io/Wordpress-themes/rad-menswear-8919/
+#   https://code-ara.github.io/Wordpress-themes/rad-boutique-6372/
 
 on:
   push:
@@ -80,6 +81,10 @@ jobs:
           - shop: rad-menswear-8919
             kind: static
             out: rad-menswear-8919/deploy/out
+            db: false
+          - shop: rad-boutique-6372
+            kind: static
+            out: rad-boutique-6372/deploy/out
             db: false
     services:
       postgres:

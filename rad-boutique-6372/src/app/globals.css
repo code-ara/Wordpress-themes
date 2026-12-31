@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn Variable", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Markazi Text Variable", "Markazi Text", "Vazirmatn Variable", serif;
+
+  --color-ink: #17191d;
+  --color-flannel: #22252b;
+  --color-graphite: #3b3f47;
+  --color-cloth: #f4f2ee;
+  --color-chalk: #fbfaf8;
+  --color-line: #ddd9d1;
+  --color-muted: #66686e;
+  --color-tape: #edb91f;
+  --color-tape-bright: #f6c93a;
+  --color-tape-deep: #c79600;
+  --color-wine: #8f2d3a;
+  --color-pine: #2c6a4d;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-cloth);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.75;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--color-tape);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+
+  .on-dark :focus-visible {
+    outline-color: var(--color-tape);
+  }
+
+  .on-dark .on-light :focus-visible {
+    outline-color: var(--color-ink);
+  }
+
+  /* Grid children may shrink below their content width, so wide tables and
+     inputs scroll or wrap inside their column instead of widening the page. */
+  .grid > * {
+    min-width: 0;
+  }
+
+  summary {
+    cursor: pointer;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .display {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.15;
+  }
+
+  .btn {
+    @apply inline-flex h-12 cursor-pointer select-none items-center justify-center gap-2 rounded-[3px] px-6 text-[15px] font-semibold whitespace-nowrap transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-tape {
+    @apply bg-tape text-ink hover:bg-tape-bright active:bg-tape-deep;
+  }
+
+  .btn-ink {
+    @apply bg-ink text-chalk hover:bg-graphite active:bg-ink;
+  }
+
+  .btn-outline {
+    @apply border border-ink/25 bg-transparent text-ink hover:border-ink hover:bg-ink hover:text-chalk;
+  }
+
+  .btn-outline-light {
+    @apply border border-white/30 bg-transparent text-chalk hover:border-chalk hover:bg-chalk hover:text-ink;
+  }
+
+  .field {
+    @apply h-12 w-full rounded-[3px] border border-line bg-white px-3.5 text-[15px] text-ink transition-colors placeholder:text-muted/70 focus:border-ink focus:ring-2 focus:ring-tape/60 focus:outline-none;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-sm font-medium text-ink;
+  }
+
+  .field-error {
+    @apply mt-1.5 text-[13px] text-wine;
+  }
+
+  /* Subtle chalk-stripe, like suiting cloth. */
+  .pinstripe {
+    background-image: repeating-linear-gradient(
+      90deg,
+      rgb(255 255 255 / 0.045) 0 1px,
+      transparent 1px 18px
+    );
+  }
+
+  /* Tailor's measuring tape. Ticks start from the right edge (RTL). */
+  .tape {
+    background-color: var(--color-tape);
+    background-image:
+      repeating-linear-gradient(to left, rgb(23 25 29 / 0.9) 0 2px, transparent 2px 80px),
+      repeating-linear-gradient(to left, rgb(23 25 29 / 0.75) 0 1px, transparent 1px 40px),
+      repeating-linear-gradient(to left, rgb(23 25 29 / 0.55) 0 1px, transparent 1px 8px);
+    background-size:
+      100% 62%,
+      100% 46%,
+      100% 28%;
+    background-repeat: no-repeat;
+    background-position: top right;
+  }
+
+  .skeleton {
+    background: linear-gradient(90deg, rgb(221 217 209 / 0.7) 25%, rgb(221 217 209 / 0.35) 50%, rgb(221 217 209 / 0.7) 75%);
+    background-size: 200% 100%;
+    animation: skeleton 1.4s ease-in-out infinite;
+  }
+
+  @keyframes skeleton {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+
+  .rise {
+    animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
