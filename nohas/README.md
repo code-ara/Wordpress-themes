@@ -42,18 +42,15 @@ STATIC_EXPORT=1 NEXT_PUBLIC_STATIC_EXPORT=1 NEXT_PUBLIC_BASE_PATH=/Wordpress-the
 
 (Remove the API folders only in a throw-away checkout — the CI workflow does this automatically.)
 
-### Automatic publishing
+### Automatic publishing (already configured)
 
-`deploy/pages-workflow.yml` is the GitHub Actions workflow that builds this folder and publishes it
-together with the landing page in `deploy/pages-site/index.html`:
+The repository workflow `.github/workflows/deploy-pages.yml` (kept in sync with
+`deploy/pages-workflow.yml`) runs on every push to `main`: it builds this folder as a static export,
+builds the `luna-boutique` demo on a best-effort basis, adds the landing page from
+`deploy/pages-site/index.html`, and deploys everything with `actions/deploy-pages`.
 
-1. Make sure the workflow exists at `.github/workflows/deploy-pages.yml` in the repository root
-   (copy it from `nohas/deploy/pages-workflow.yml` if it is not there yet — pushing workflow files
-   requires a token with the `workflow` scope).
-2. In **Settings → Pages**, set **Source** to **GitHub Actions** (the workflow also tries to enable this
-   automatically). Pages on a *private* repository requires GitHub Pro/Team; on the Free plan make the
-   repository public.
-3. In **Settings → Actions → General → Workflow permissions**, keep "Read and write" or leave the
-   default — the workflow declares its own `pages: write` / `id-token: write` permissions.
-4. Push to `main` (or run the workflow manually). The site is published at
-   `https://code-ara.github.io/Wordpress-themes/` with the shop at `.../Wordpress-themes/nohas/`.
+- Site: `https://code-ara.github.io/Wordpress-themes/` — shop: `https://code-ara.github.io/Wordpress-themes/nohas/`
+- **Settings → Pages → Source** is set to **GitHub Actions** (the workflow declares its own
+  `pages: write` / `id-token: write` permissions, so no repository-level workflow permission changes are needed).
+- GitHub Pages needs a public repository on the Free plan (private repositories require GitHub Pro/Team).
+- To redeploy manually, run the workflow from the **Actions** tab (`workflow_dispatch`).

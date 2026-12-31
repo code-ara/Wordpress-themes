@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>قالب‌ها و فروشگاه‌های CodeAra — Wordpress themes</title>
-  <meta name="description" content="پیش‌نمایش قالب‌ها و فروشگاه‌های مخزن Wordpress-themes: نُحاس، رُژان بیوتی، موبایل‌شاپ و قالب ووکامرس Alo." />
+  <meta name="description" content="پیش‌نمایش قالب‌ها و فروشگاه‌های مخزن Wordpress-themes: نُحاس، لونا بوتیک، رُژان بیوتی، موبایل‌شاپ و قالب ووکامرس Alo." />
   <link rel="stylesheet" href="./nohas/fonts/fonts.css" />
   <style>
     :root { --paper:#f3ede2; --paper2:#eae2d3; --ink:#211e1a; --soft:#5e564b; --clay:#b45032; --sage:#7c8b73; --sage-deep:#55644d; --night:#171511; --gold:#c99a45; }
@@ -61,6 +61,20 @@
       </div>
     </article>
 
+    <article class="card" id="card-luna">
+      <div class="thumb placeholder" style="background:#f0eee5;color:#566448;font-weight:700;">Luna Boutique — Next.js</div>
+      <div class="body">
+        <span class="tag" data-live-tag>نیازمند سرور Node.js / PostgreSQL</span>
+        <h2 class="serif">لونا بوتیک</h2>
+        <p class="en">luna-boutique — women's fashion boutique</p>
+        <p class="desc">فروشگاه پوشاک زنانه با پالت کرم و زیتونی، فیلتر دسته‌بندی، سواچ رنگ و سایز، سبد خرید و پیگیری سفارش.</p>
+        <div class="actions">
+          <a class="btn primary" href="./luna-boutique/" data-live-link hidden>ورود به فروشگاه</a>
+          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/luna-boutique">کد منبع</a>
+        </div>
+      </div>
+    </article>
+
     <article class="card">
       <div class="thumb placeholder">Next.js + PostgreSQL</div>
       <div class="body">
@@ -107,5 +121,20 @@
   <footer>
     مخزن <a href="https://github.com/code-ara/Wordpress-themes">code-ara/Wordpress-themes</a> — انتشار خودکار با GitHub Actions
   </footer>
+  <script>
+    // shops.json توسط گردش‌کار ساخته می‌شود و فهرست دموهای منتشرشده را نگه می‌دارد
+    fetch('./shops.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (!data || !Array.isArray(data.shops) || data.shops.indexOf('luna-boutique') === -1) return;
+        var card = document.getElementById('card-luna');
+        if (!card) return;
+        var link = card.querySelector('[data-live-link]');
+        var tag = card.querySelector('[data-live-tag]');
+        if (link) link.hidden = false;
+        if (tag) { tag.textContent = 'دموی زنده روی GitHub Pages'; tag.classList.add('live'); }
+      })
+      .catch(function () {});
+  </script>
 </body>
 </html>
