@@ -1,6 +1,5 @@
 @import "tailwindcss";
 
-@font-face{font-family:Vazirmatn;src:url('/fonts/vazirmatn-variable.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
 :root{--paper:#fdfcf9;--cream:#f0eee5;--ink:#333b30;--olive:#566448;--olive-dark:#424f37;--muted:#929389;--line:#e7e5dd;--soft-green:#edf0e8;--danger:#a65347}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:30px}
