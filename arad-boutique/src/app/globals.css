@@ -1,0 +1,251 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn Variable", "Vazirmatn", Tahoma, ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Didot", "Bodoni 72", "Bodoni MT", "Playfair Display", Georgia, "Times New Roman", serif;
+  --color-ink: #151515;
+  --color-cream: #f7f4ee;
+  --color-sand: #ece6da;
+  --color-brand-50: #fbf8f3;
+  --color-brand-100: #f4ecdf;
+  --color-brand-200: #e7d5b9;
+  --color-brand-300: #d6b98c;
+  --color-brand-400: #c69e63;
+  --color-brand-500: #b5874a;
+  --color-brand-600: #9a6e3b;
+  --color-brand-700: #7c5631;
+  --color-brand-800: #5f422a;
+  --color-brand-900: #3f2c1d;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-dark {
+    @apply bg-ink text-white hover:bg-brand-600;
+  }
+  .btn-brand {
+    @apply bg-brand-500 text-white hover:bg-brand-600;
+  }
+  .btn-outline {
+    @apply border border-stone-300 bg-white text-ink hover:border-ink;
+  }
+  .btn-light {
+    @apply bg-white text-ink hover:bg-brand-100;
+  }
+  .field {
+    @apply w-full rounded-md border border-stone-300 bg-white px-3 py-2.5 text-sm text-ink outline-none transition placeholder:text-stone-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-stone-700;
+  }
+  .widget-title {
+    @apply mb-4 border-b border-stone-200 pb-3 text-[15px] font-bold text-ink;
+  }
+}
+
+.prose-fa {
+  white-space: pre-line;
+  line-height: 2.1;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-toast {
+  animation: toast-in 0.25s ease-out;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+/* ---------- WordPress-style admin (wp-admin look & feel) ---------- */
+.wp-admin {
+  font-size: 13px;
+  color: #3c434a;
+  background: #f0f0f1;
+}
+.wp-h1 {
+  font-size: 23px;
+  font-weight: 400;
+  color: #1d2327;
+  line-height: 1.3;
+}
+.wp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 30px;
+  padding: 0 10px;
+  font-size: 13px;
+  line-height: 2.15;
+  border-radius: 3px;
+  border: 1px solid #2271b1;
+  color: #2271b1;
+  background: #f6f7f7;
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.wp-btn:hover {
+  background: #f0f0f1;
+  border-color: #0a4b78;
+  color: #0a4b78;
+}
+.wp-btn-primary {
+  background: #2271b1;
+  color: #fff;
+}
+.wp-btn-primary:hover {
+  background: #135e96;
+  border-color: #135e96;
+  color: #fff;
+}
+.wp-btn-danger {
+  border-color: #d63638;
+  color: #d63638;
+}
+.wp-btn-danger:hover {
+  background: #d63638;
+  border-color: #d63638;
+  color: #fff;
+}
+.wp-input {
+  border: 1px solid #8c8f94;
+  border-radius: 4px;
+  padding: 2px 8px;
+  min-height: 30px;
+  font-size: 14px;
+  background: #fff;
+  color: #2c3338;
+  width: 100%;
+}
+.wp-input:focus {
+  border-color: #2271b1;
+  box-shadow: 0 0 0 1px #2271b1;
+  outline: 2px solid transparent;
+}
+.wp-box {
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+.wp-box-title {
+  border-bottom: 1px solid #c3c4c7;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d2327;
+}
+.wp-table {
+  width: 100%;
+  border: 1px solid #c3c4c7;
+  background: #fff;
+  border-collapse: collapse;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+.wp-table thead th,
+.wp-table tfoot th {
+  text-align: right;
+  font-weight: 400;
+  padding: 8px 10px;
+  border-bottom: 1px solid #c3c4c7;
+  color: #2c3338;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.wp-table tbody td {
+  padding: 9px 10px;
+  vertical-align: top;
+  font-size: 13px;
+}
+.wp-table tbody tr:nth-child(odd) {
+  background: #f6f7f7;
+}
+.wp-table .row-actions {
+  font-size: 12px;
+  margin-top: 4px;
+  opacity: 0;
+}
+.wp-table tr:hover .row-actions,
+.wp-table tr:focus-within .row-actions {
+  opacity: 1;
+}
+.wp-link {
+  color: #2271b1;
+}
+.wp-link:hover {
+  color: #135e96;
+  text-decoration: underline;
+}
+.wp-notice {
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  border-right-width: 4px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+  padding: 8px 12px;
+  font-size: 13px;
+}
+.wp-notice-success {
+  border-right-color: #00a32a;
+}
+.wp-notice-error {
+  border-right-color: #d63638;
+}
+.wp-notice-info {
+  border-right-color: #72aee6;
+}
+.wp-subsubsub a {
+  color: #2271b1;
+}
+.wp-subsubsub a.current {
+  color: #1d2327;
+  font-weight: 600;
+}

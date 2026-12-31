@@ -1,0 +1,1195 @@
+{
+  "categories": [
+    {
+      "slug": "suits",
+      "name": "کت و شلوار",
+      "description": "کت و شلوارهای رسمی و مجلسی با دوخت اختصاصی و پارچه‌های مرغوب",
+      "image": "https://images.pexels.com/photos/31739115/pexels-photo-31739115.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+      "sortOrder": 1
+    },
+    {
+      "slug": "shirts",
+      "name": "پیراهن",
+      "description": "پیراهن‌های رسمی و اسپرت از نخ پنبه، لینن و جین",
+      "image": "https://images.pexels.com/photos/8468727/pexels-photo-8468727.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+      "sortOrder": 2
+    },
+    {
+      "slug": "tshirts",
+      "name": "تی‌شرت و پولوشرت",
+      "description": "تی‌شرت و پولوشرت‌های نخی خنک و راحت برای استایل روزمره",
+      "image": "https://images.pexels.com/photos/33651005/pexels-photo-33651005.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+      "sortOrder": 3
+    },
+    {
+      "slug": "pants",
+      "name": "شلوار",
+      "description": "شلوار جین، کتان و پارچه‌ای در فرم‌های اسلیم و راسته",
+      "image": "https://images.pexels.com/photos/18817925/pexels-photo-18817925.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+      "sortOrder": 4
+    },
+    {
+      "slug": "jackets",
+      "name": "کاپشن و پالتو",
+      "description": "کاپشن چرم، کت جین و پالتوهای پشمی برای فصل سرد",
+      "image": "https://images.pexels.com/photos/20114653/pexels-photo-20114653.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+      "sortOrder": 5
+    },
+    {
+      "slug": "shoes",
+      "name": "کفش",
+      "description": "کفش‌های چرم طبیعی رسمی، کالج و اسنیکر",
+      "image": "https://images.pexels.com/photos/32644171/pexels-photo-32644171.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+      "sortOrder": 6
+    },
+    {
+      "slug": "accessories",
+      "name": "اکسسوری",
+      "description": "ساعت، کمربند، کیف پول، کراوات و عینک آفتابی",
+      "image": "/images/promo-accessories.jpg",
+      "sortOrder": 7
+    }
+  ],
+  "products": [
+    {
+      "slug": "classic-black-slim-suit",
+      "name": "کت و شلوار اسلیم‌فیت مشکی کلاسیک",
+      "category": "suits",
+      "price": 18900000,
+      "salePrice": 16450000,
+      "images": [
+        "https://images.pexels.com/photos/17542178/pexels-photo-17542178.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/29352976/pexels-photo-29352976.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "colors": [
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        }
+      ],
+      "stock": 12,
+      "sku": "ARD-SU-101",
+      "material": "۷۰٪ پشم، ۳۰٪ ویسکوز",
+      "brand": "آراد تیلورینگ",
+      "featured": true,
+      "salesCount": 48,
+      "daysAgo": 3,
+      "shortDescription": "کت و شلوار دوتکه اسلیم‌فیت با یقه کلاسیک و آستر ساتن؛ انتخابی بی‌نقص برای مجالس رسمی و مراسم عروسی.",
+      "description": "این کت و شلوار مشکی با الهام از خیاطی کلاسیک ایتالیایی طراحی شده و برش اسلیم‌فیت آن فرم بدن را به‌زیبایی نمایان می‌کند. پارچه فاستونی مرغوب با ترکیب پشم و ویسکوز، ایستایی عالی دارد و به‌سختی چروک می‌شود.\n\nکت دارای دو دکمه، جیب‌های فلپ‌دار، چاک پشت و آستر ساتن است و شلوار با فاق متوسط و پاچه کمی جمع، استایلی مدرن و مرتب می‌سازد. مناسب برای مراسم عروسی، جلسات کاری مهم و مهمانی‌های رسمی."
+    },
+    {
+      "slug": "navy-merino-wool-suit",
+      "name": "کت و شلوار فاستونی سرمه‌ای مرینو",
+      "category": "suits",
+      "price": 21500000,
+      "images": [
+        "https://images.pexels.com/photos/31739115/pexels-photo-31739115.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/18414026/pexels-photo-18414026.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "colors": [
+        {
+          "name": "سرمه‌ای",
+          "hex": "#1f2a44"
+        }
+      ],
+      "stock": 8,
+      "sku": "ARD-SU-102",
+      "material": "۱۰۰٪ پشم مرینو",
+      "brand": "آراد تیلورینگ",
+      "featured": true,
+      "salesCount": 35,
+      "daysAgo": 10,
+      "shortDescription": "کت و شلوار سرمه‌ای از پشم مرینو با دوخت دست و فرم تیلورد؛ شیک، سبک و مناسب چهار فصل.",
+      "description": "سرمه‌ای کلاسیک‌ترین رنگ کمد لباس هر جنتلمن است. این مدل از پارچه ۱۰۰٪ پشم مرینو با بافت ریز تولید شده که علاوه بر لطافت، تنفس‌پذیری بالایی دارد و در تمام فصول قابل استفاده است.\n\nسرشانه‌های نرم، یقه انگلیسی و دکمه‌های شاخی طبیعی، جزئیاتی هستند که این کت و شلوار را از نمونه‌های معمولی متمایز می‌کنند."
+    },
+    {
+      "slug": "blue-check-suit",
+      "name": "کت و شلوار چهارخانه آبی",
+      "category": "suits",
+      "price": 19800000,
+      "salePrice": 17900000,
+      "images": [
+        "https://images.pexels.com/photos/13939386/pexels-photo-13939386.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/27333764/pexels-photo-27333764.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "colors": [
+        {
+          "name": "آبی",
+          "hex": "#2f5d8a"
+        }
+      ],
+      "stock": 6,
+      "sku": "ARD-SU-103",
+      "material": "۶۵٪ پشم، ۳۵٪ پلی‌استر",
+      "brand": "آراد تیلورینگ",
+      "salesCount": 21,
+      "daysAgo": 25,
+      "shortDescription": "کت و شلوار چهارخانه با طراحی مدرن و رنگ آبی جذاب؛ برای مردانی که می‌خواهند متفاوت دیده شوند.",
+      "description": "طرح چهارخانه ظریف این کت و شلوار، ترکیبی از اصالت بریتانیایی و جسارت مدرن است. برش اسلیم و قد کوتاه‌تر کت، ظاهری جوان‌پسند و امروزی ایجاد می‌کند.\n\nاین مدل را می‌توانید با پیراهن سفید و کراوات برای مجالس، یا با تی‌شرت یقه‌گرد و اسنیکر برای استایلی اسمارت‌کژوال ست کنید."
+    },
+    {
+      "slug": "pinstripe-three-piece-suit",
+      "name": "کت و شلوار سه‌تکه راه‌راه با جلیقه",
+      "category": "suits",
+      "price": 24900000,
+      "images": [
+        "https://images.pexels.com/photos/18348433/pexels-photo-18348433.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "colors": [
+        {
+          "name": "ذغالی",
+          "hex": "#3b3d40"
+        }
+      ],
+      "stock": 4,
+      "sku": "ARD-SU-104",
+      "material": "۸۰٪ پشم، ۲۰٪ کشمیر",
+      "brand": "آراد تیلورینگ",
+      "featured": true,
+      "salesCount": 14,
+      "daysAgo": 1,
+      "shortDescription": "کت، شلوار و جلیقه ذغالی با خطوط ظریف؛ استایلی باشکوه و جنتلمنی برای خاص‌ترین لحظات.",
+      "description": "کت و شلوار سه‌تکه نماد شکوه و اعتمادبه‌نفس است. خطوط عمودی ظریف (پین‌استرایپ) قامت را بلندتر و کشیده‌تر نشان می‌دهد و جلیقه هم‌رنگ، جلوه‌ای رسمی و کامل به استایل شما می‌بخشد.\n\nپارچه این مدل از ترکیب پشم و کشمیر بافته شده که لطافتی بی‌نظیر و افتادگی بسیار زیبایی دارد."
+    },
+    {
+      "slug": "cream-sport-blazer",
+      "name": "کت تک اسپرت کرم",
+      "category": "suits",
+      "price": 9800000,
+      "salePrice": 8650000,
+      "images": [
+        "https://images.pexels.com/photos/18054122/pexels-photo-18054122.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/30395551/pexels-photo-30395551.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "colors": [
+        {
+          "name": "کرم",
+          "hex": "#e9dfc9"
+        },
+        {
+          "name": "بژ",
+          "hex": "#d4c1a1"
+        }
+      ],
+      "stock": 10,
+      "sku": "ARD-BL-201",
+      "material": "۵۵٪ کتان، ۴۵٪ ویسکوز",
+      "brand": "آراد",
+      "salesCount": 27,
+      "daysAgo": 6,
+      "shortDescription": "کت تک سبک و خوش‌فرم از کتان و ویسکوز؛ همراهی ایده‌آل برای جین و چینو در روزهای بهار و تابستان.",
+      "description": "این کت تک با پارچه‌ای سبک و خنک، گزینه‌ای عالی برای استایل اسمارت‌کژوال است. سرشانه بدون لایی و آستر نیمه باعث شده کت بسیار راحت و سبک باشد.\n\nبا شلوار جین تیره و لوفر، یا با شلوار کتان و پیراهن آکسفورد آن را ست کنید."
+    },
+    {
+      "slug": "grey-melange-blazer",
+      "name": "کت تک ملانژ طوسی",
+      "category": "suits",
+      "price": 8900000,
+      "images": [
+        "https://images.pexels.com/photos/6931375/pexels-photo-6931375.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/41657536/pexels-photo-41657536.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "colors": [
+        {
+          "name": "طوسی",
+          "hex": "#8a8d91"
+        }
+      ],
+      "stock": 9,
+      "sku": "ARD-BL-202",
+      "material": "۶۰٪ پشم، ۴۰٪ پلی‌استر",
+      "brand": "آراد",
+      "salesCount": 18,
+      "daysAgo": 15,
+      "shortDescription": "کت تک طوسی با بافت ملانژ و فرم اسلیم؛ مناسب محیط کار و دورهمی‌های نیمه‌رسمی.",
+      "description": "بافت ملانژ این کت، عمق و جلوه‌ای خاص به رنگ طوسی می‌دهد. یقه نیمه‌پهن، دو دکمه و جیب‌های پچ، آن را به یکی از کاربردی‌ترین کت‌های کمد لباس شما تبدیل می‌کند.\n\nاین کت را می‌توانید هم با شلوار پارچه‌ای در محیط کار و هم با جین و تی‌شرت در دورهمی‌ها بپوشید."
+    },
+    {
+      "slug": "white-egyptian-cotton-shirt",
+      "name": "پیراهن رسمی سفید نخ مصری",
+      "category": "shirts",
+      "price": 1890000,
+      "images": [
+        "https://images.pexels.com/photos/8468727/pexels-photo-8468727.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/28574319/pexels-photo-28574319.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "سفید",
+          "hex": "#f7f7f5"
+        }
+      ],
+      "stock": 40,
+      "sku": "ARD-SH-301",
+      "material": "۱۰۰٪ نخ پنبه مصری",
+      "brand": "آراد",
+      "featured": true,
+      "salesCount": 112,
+      "daysAgo": 20,
+      "shortDescription": "پیراهن سفید کلاسیک از نخ پنبه مصری با یقه ایتالیایی؛ پایه اصلی هر استایل رسمی.",
+      "description": "پیراهن سفید مهم‌ترین آیتم کمد لباس آقایان است. این مدل از نخ پنبه مصری با الیاف بلند تولید شده که لطافت، درخشش ملایم و دوام بسیار بالایی دارد.\n\nیقه ایتالیایی با لایی مخصوص، فرم خود را حتی پس از شست‌وشوهای مکرر حفظ می‌کند. سرآستین دوکمه با امکان استفاده از دکمه سردست."
+    },
+    {
+      "slug": "sky-blue-oxford-shirt",
+      "name": "پیراهن آکسفورد آبی آسمانی",
+      "category": "shirts",
+      "price": 1750000,
+      "salePrice": 1490000,
+      "images": [
+        "https://images.pexels.com/photos/15944237/pexels-photo-15944237.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "آبی آسمانی",
+          "hex": "#9cc3e6"
+        },
+        {
+          "name": "سفید",
+          "hex": "#f7f7f5"
+        }
+      ],
+      "stock": 25,
+      "sku": "ARD-SH-302",
+      "material": "۱۰۰٪ پنبه آکسفورد",
+      "brand": "آراد",
+      "salesCount": 76,
+      "daysAgo": 8,
+      "shortDescription": "پیراهن آکسفورد با یقه دکمه‌دار و بافت سبدی؛ مناسب استایل روزمره و محیط کار.",
+      "description": "پارچه آکسفورد با بافت سبدی مشخص خود، ظاهری اسپرت و درعین‌حال مرتب دارد. یقه دکمه‌دار (باتن‌داون) این پیراهن را هم با کت و هم به‌تنهایی جذاب می‌کند.\n\nاین پیراهن پس از شست‌وشو نیاز چندانی به اتو ندارد و برای استفاده روزانه بسیار کاربردی است."
+    },
+    {
+      "slug": "striped-linen-shirt",
+      "name": "پیراهن لینن راه‌راه تابستانی",
+      "category": "shirts",
+      "price": 1980000,
+      "images": [
+        "https://images.pexels.com/photos/32186428/pexels-photo-32186428.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/33504917/pexels-photo-33504917.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "راه‌راه آبی",
+          "hex": "#8fb3d9"
+        },
+        {
+          "name": "راه‌راه طوسی",
+          "hex": "#b5b5b5"
+        }
+      ],
+      "stock": 18,
+      "sku": "ARD-SH-303",
+      "material": "۱۰۰٪ کتان طبیعی (لینن)",
+      "brand": "آراد",
+      "salesCount": 33,
+      "daysAgo": 2,
+      "shortDescription": "پیراهن کتان طبیعی با خطوط عمودی؛ خنک، سبک و ایده‌آل برای روزهای گرم.",
+      "description": "لینن یا کتان طبیعی، خنک‌ترین پارچه برای تابستان است. این پیراهن با یقه انگلیسی و فرم ریلکس، حس آزادی و راحتی را به شما هدیه می‌دهد.\n\nپیشنهاد ما: آستین‌ها را تا آرنج تا بزنید و با شلوار چینو بژ و کفش لوفر ست کنید."
+    },
+    {
+      "slug": "denim-shirt",
+      "name": "پیراهن جین آستین بلند",
+      "category": "shirts",
+      "price": 2150000,
+      "images": [
+        "https://images.pexels.com/photos/28938765/pexels-photo-28938765.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/28125140/pexels-photo-28125140.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "آبی تیره",
+          "hex": "#22314d"
+        },
+        {
+          "name": "آبی روشن",
+          "hex": "#7fa6c9"
+        }
+      ],
+      "stock": 15,
+      "sku": "ARD-SH-304",
+      "material": "۱۰۰٪ دنیم پنبه",
+      "brand": "آراد",
+      "salesCount": 41,
+      "daysAgo": 30,
+      "shortDescription": "پیراهن جین با شست‌وشوی سنگی و دوخت‌های دوبل؛ اسپرت، بادوام و همیشه مد.",
+      "description": "پیراهن جین آیتمی بی‌زمان است که با تقریباً همه چیز ست می‌شود. این مدل با دو جیب سینه دکمه‌دار و دوخت‌های دوبل، ظاهری کلاسیک و مقاوم دارد.\n\nآن را باز روی تی‌شرت سفید یا بسته با شلوار چینو بپوشید."
+    },
+    {
+      "slug": "basic-black-tee",
+      "name": "تی‌شرت بیسیک مشکی یقه‌گرد",
+      "category": "tshirts",
+      "price": 690000,
+      "images": [
+        "https://images.pexels.com/photos/13185035/pexels-photo-13185035.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/11158639/pexels-photo-11158639.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        },
+        {
+          "name": "سفید",
+          "hex": "#f7f7f5"
+        },
+        {
+          "name": "طوسی",
+          "hex": "#8a8d91"
+        }
+      ],
+      "stock": 60,
+      "sku": "ARD-TS-401",
+      "material": "۱۰۰٪ پنبه شانه‌شده (سینگل‌جرسی)",
+      "brand": "آراد بیسیک",
+      "salesCount": 154,
+      "daysAgo": 12,
+      "shortDescription": "تی‌شرت نخی ۱۰۰٪ پنبه با یقه کش‌باف مقاوم؛ ساده، راحت و ضروری.",
+      "description": "تی‌شرتی که هر روز سراغش می‌روید. پارچه سینگل‌جرسی با پنبه شانه‌شده، نرمی و خنکی فوق‌العاده‌ای دارد و پس از شست‌وشو آب نمی‌رود و فرمش را از دست نمی‌دهد.\n\nیقه کش‌باف دوبل، حتی پس از ماه‌ها استفاده شل نمی‌شود."
+    },
+    {
+      "slug": "navy-pique-polo",
+      "name": "پولوشرت پیکه سرمه‌ای",
+      "category": "tshirts",
+      "price": 1190000,
+      "salePrice": 990000,
+      "images": [
+        "https://images.pexels.com/photos/33651005/pexels-photo-33651005.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/33651016/pexels-photo-33651016.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "سرمه‌ای",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "سفید",
+          "hex": "#f7f7f5"
+        },
+        {
+          "name": "زیتونی",
+          "hex": "#5b5f3a"
+        }
+      ],
+      "stock": 35,
+      "sku": "ARD-PL-402",
+      "material": "۹۵٪ پنبه پیکه، ۵٪ الاستین",
+      "brand": "آراد",
+      "featured": true,
+      "salesCount": 89,
+      "daysAgo": 4,
+      "shortDescription": "پولوشرت کلاسیک با بافت پیکه و یقه بافتنی؛ اسپرت و درعین‌حال شیک.",
+      "description": "پولوشرت پلی میان تی‌شرت و پیراهن است. این مدل با پارچه پیکه تنفس‌پذیر، یقه و سرآستین ریب‌دار و دو دکمه صدفی، برای روزهای کاری آرام و تعطیلات آخر هفته ایده‌آل است."
+    },
+    {
+      "slug": "oversize-grey-tee",
+      "name": "تی‌شرت اورسایز طوسی",
+      "category": "tshirts",
+      "price": 850000,
+      "images": [
+        "https://images.pexels.com/photos/28758239/pexels-photo-28758239.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/18860079/pexels-photo-18860079.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "طوسی",
+          "hex": "#8a8d91"
+        },
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        }
+      ],
+      "stock": 30,
+      "sku": "ARD-TS-403",
+      "material": "۱۰۰٪ پنبه ۲۴۰ گرمی",
+      "brand": "آراد بیسیک",
+      "salesCount": 67,
+      "daysAgo": 1,
+      "shortDescription": "تی‌شرت اورسایز با پارچه ضخیم ۲۴۰ گرمی و سرشانه افتاده؛ استایل خیابانی امروزی.",
+      "description": "فرم گشاد و سرشانه افتاده این تی‌شرت، ظاهری مدرن و راحت ایجاد می‌کند. پارچه ضخیم و باکیفیت باعث می‌شود تی‌شرت افتادگی زیبایی داشته باشد و بدن‌نما نباشد."
+    },
+    {
+      "slug": "premium-white-tee",
+      "name": "تی‌شرت نخی سفید پریمیوم",
+      "category": "tshirts",
+      "price": 790000,
+      "images": [
+        "https://images.pexels.com/photos/36701792/pexels-photo-36701792.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "سفید",
+          "hex": "#f7f7f5"
+        },
+        {
+          "name": "کرم",
+          "hex": "#e9dfc9"
+        }
+      ],
+      "stock": 0,
+      "sku": "ARD-TS-404",
+      "material": "۱۰۰٪ پنبه پیما",
+      "brand": "آراد بیسیک",
+      "salesCount": 95,
+      "daysAgo": 40,
+      "shortDescription": "تی‌شرت سفید از پنبه پیما با دوخت دقیق و یقه ظریف؛ پایه‌ای برای هر استایل.",
+      "description": "یک تی‌شرت سفید خوب، پایه هزاران استایل است. پنبه پیما با الیاف بلند، سطحی صاف و لطیف دارد و کمتر پرز می‌دهد."
+    },
+    {
+      "slug": "dark-slim-jeans",
+      "name": "شلوار جین اسلیم‌فیت آبی تیره",
+      "category": "pants",
+      "price": 2450000,
+      "images": [
+        "https://images.pexels.com/photos/15140390/pexels-photo-15140390.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/5809818/pexels-photo-5809818.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36"
+      ],
+      "colors": [
+        {
+          "name": "آبی تیره",
+          "hex": "#22314d"
+        }
+      ],
+      "stock": 28,
+      "sku": "ARD-PN-501",
+      "material": "۹۸٪ پنبه دنیم، ۲٪ اسپندکس",
+      "brand": "آراد دنیم",
+      "featured": true,
+      "salesCount": 102,
+      "daysAgo": 9,
+      "shortDescription": "شلوار جین اسلیم با کمی کشسانی و شست‌وشوی تیره؛ راحت، خوش‌فرم و همه‌کاره.",
+      "description": "جین آبی تیره شیک‌ترین رنگ جین است که هم با کت تک و هم با تی‌شرت هماهنگ می‌شود. ترکیب ۲٪ اسپندکس، کشسانی ملایمی ایجاد کرده که در طول روز راحتی کامل را تضمین می‌کند."
+    },
+    {
+      "slug": "beige-chino-pants",
+      "name": "شلوار کتان چینو بژ",
+      "category": "pants",
+      "price": 1950000,
+      "salePrice": 1690000,
+      "images": [
+        "https://images.pexels.com/photos/18817925/pexels-photo-18817925.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/25875577/pexels-photo-25875577.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36"
+      ],
+      "colors": [
+        {
+          "name": "بژ",
+          "hex": "#d4c1a1"
+        },
+        {
+          "name": "سرمه‌ای",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "زیتونی",
+          "hex": "#5b5f3a"
+        }
+      ],
+      "stock": 22,
+      "sku": "ARD-PN-502",
+      "material": "۹۷٪ کتان، ۳٪ الاستین",
+      "brand": "آراد",
+      "salesCount": 58,
+      "daysAgo": 5,
+      "shortDescription": "شلوار چینو با فرم اسلیم و پارچه کتان کشی؛ گزینه‌ای همیشگی برای استایل اسمارت‌کژوال.",
+      "description": "شلوار چینو یکی از کاربردی‌ترین شلوارهای مردانه است. این مدل با کمر دکمه‌دار، جیب‌های مورب و پاچه کمی جمع، هم با پیراهن و هم با پولوشرت فوق‌العاده به نظر می‌رسد."
+    },
+    {
+      "slug": "grey-formal-trousers",
+      "name": "شلوار پارچه‌ای رسمی طوسی",
+      "category": "pants",
+      "price": 2250000,
+      "images": [
+        "https://images.pexels.com/photos/9464625/pexels-photo-9464625.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/7256412/pexels-photo-7256412.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        {
+          "name": "طوسی",
+          "hex": "#8a8d91"
+        },
+        {
+          "name": "ذغالی",
+          "hex": "#3b3d40"
+        }
+      ],
+      "stock": 16,
+      "sku": "ARD-PN-503",
+      "material": "۷۰٪ پلی‌استر، ۳۰٪ ویسکوز",
+      "brand": "آراد",
+      "salesCount": 37,
+      "daysAgo": 18,
+      "shortDescription": "شلوار رسمی با خط اتوی ماندگار و پارچه ضدچروک؛ مناسب محیط کار و مجالس.",
+      "description": "این شلوار پارچه‌ای با خط اتوی دائمی و پارچه ضدچروک، همیشه مرتب و آماده است. کمربند داخلی ضدلغزش و جیب‌های عمیق از جزئیات کاربردی آن هستند."
+    },
+    {
+      "slug": "black-tailored-trousers",
+      "name": "شلوار کلاسیک مشکی جذب",
+      "category": "pants",
+      "price": 2190000,
+      "images": [
+        "https://images.pexels.com/photos/15173788/pexels-photo-15173788.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
+      "colors": [
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        }
+      ],
+      "stock": 3,
+      "sku": "ARD-PN-504",
+      "material": "۶۵٪ پلی‌استر، ۳۵٪ ویسکوز",
+      "brand": "آراد",
+      "salesCount": 29,
+      "daysAgo": 22,
+      "shortDescription": "شلوار مشکی با برش تیلورد و فاق متوسط؛ همراه همیشگی پیراهن‌های رسمی شما.",
+      "description": "شلوار مشکی کلاسیک آیتمی است که هیچ‌وقت از مد نمی‌افتد. برش جذب و پاچه باریک، ظاهری مدرن و آراسته به شما می‌دهد."
+    },
+    {
+      "slug": "black-leather-jacket",
+      "name": "کاپشن چرم طبیعی مشکی",
+      "category": "jackets",
+      "price": 14500000,
+      "salePrice": 12900000,
+      "images": [
+        "https://images.pexels.com/photos/20114653/pexels-photo-20114653.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/36053645/pexels-photo-36053645.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/30089255/pexels-photo-30089255.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        },
+        {
+          "name": "قهوه‌ای",
+          "hex": "#6b4423"
+        }
+      ],
+      "stock": 7,
+      "sku": "ARD-JK-601",
+      "material": "چرم طبیعی گوسفندی، آستر ساتن",
+      "brand": "آراد لدر",
+      "featured": true,
+      "salesCount": 31,
+      "daysAgo": 7,
+      "shortDescription": "کاپشن چرم گوسفندی با آستر ساتن و زیپ‌های فلزی YKK؛ آیتمی ماندگار و پرجذبه.",
+      "description": "کاپشن چرم نماد استایل مردانه و جسور است. این مدل از چرم طبیعی گوسفندی با دباغی گیاهی تولید شده که با گذشت زمان زیباتر و نرم‌تر می‌شود.\n\nیقه ایستاده با دکمه پرسی، جیب‌های زیپ‌دار و آستر ساتن، جزئیاتی هستند که کیفیت این کاپشن را نشان می‌دهند."
+    },
+    {
+      "slug": "plaid-wool-overcoat",
+      "name": "پالتو پشمی چهارخانه",
+      "category": "jackets",
+      "price": 12900000,
+      "images": [
+        "https://images.pexels.com/photos/35728836/pexels-photo-35728836.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "چهارخانه قهوه‌ای",
+          "hex": "#8b6b4a"
+        },
+        {
+          "name": "شتری",
+          "hex": "#c19a6b"
+        }
+      ],
+      "stock": 5,
+      "sku": "ARD-CT-602",
+      "material": "۷۰٪ پشم، ۳۰٪ پلی‌آمید",
+      "brand": "آراد",
+      "salesCount": 12,
+      "daysAgo": 14,
+      "shortDescription": "پالتو بلند پشمی با طرح چهارخانه کلاسیک؛ گرم، شیک و مناسب روزهای سرد زمستان.",
+      "description": "این پالتو با ۷۰٪ پشم، گرمای فوق‌العاده‌ای دارد و طرح چهارخانه آن جلوه‌ای اصیل و کلاسیک به استایل زمستانی شما می‌بخشد. قد تا زیر زانو و یقه پهن، آن را برای پوشیدن روی کت و شلوار نیز مناسب کرده است."
+    },
+    {
+      "slug": "classic-denim-jacket",
+      "name": "کت جین کلاسیک",
+      "category": "jackets",
+      "price": 3450000,
+      "images": [
+        "https://images.pexels.com/photos/14416498/pexels-photo-14416498.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/29204802/pexels-photo-29204802.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "آبی",
+          "hex": "#2f5d8a"
+        },
+        {
+          "name": "آبی تیره",
+          "hex": "#22314d"
+        }
+      ],
+      "stock": 14,
+      "sku": "ARD-JK-603",
+      "material": "۱۰۰٪ دنیم پنبه",
+      "brand": "آراد دنیم",
+      "salesCount": 44,
+      "daysAgo": 11,
+      "shortDescription": "کت جین با دکمه‌های فلزی و جیب‌های سینه؛ آیتمی بی‌زمان برای فصل‌های بینابینی.",
+      "description": "کت جین یکی از ماندگارترین آیتم‌های پوشاک مردانه است. آن را روی تی‌شرت سفید یا هودی بپوشید و با شلوار چینو یا جین مشکی ست کنید."
+    },
+    {
+      "slug": "black-bomber-jacket",
+      "name": "بمبر جکت مشکی",
+      "category": "jackets",
+      "price": 3950000,
+      "salePrice": 3450000,
+      "images": [
+        "https://images.pexels.com/photos/12455995/pexels-photo-12455995.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        },
+        {
+          "name": "زیتونی",
+          "hex": "#5b5f3a"
+        }
+      ],
+      "stock": 11,
+      "sku": "ARD-JK-604",
+      "material": "رویه نایلون ضدآب، آستر پنبه",
+      "brand": "آراد",
+      "salesCount": 26,
+      "daysAgo": 3,
+      "shortDescription": "بمبر جکت سبک با رویه ضدآب و یقه ریب‌دار؛ اسپرت، کاربردی و امروزی.",
+      "description": "بمبر جکت با الهام از کاپشن‌های خلبانی طراحی شده و حالا به یکی از محبوب‌ترین آیتم‌های استایل خیابانی تبدیل شده است. رویه نایلون ضدآب و آستر پنبه، آن را برای پاییز و بهار ایده‌آل می‌کند."
+    },
+    {
+      "slug": "tan-leather-oxford",
+      "name": "کفش آکسفورد چرم عسلی",
+      "category": "shoes",
+      "price": 5900000,
+      "images": [
+        "https://images.pexels.com/photos/32644171/pexels-photo-32644171.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "colors": [
+        {
+          "name": "عسلی",
+          "hex": "#a8672e"
+        },
+        {
+          "name": "قهوه‌ای",
+          "hex": "#6b4423"
+        }
+      ],
+      "stock": 10,
+      "sku": "ARD-SO-701",
+      "material": "چرم طبیعی گاوی، زیره چرم",
+      "brand": "آراد شوز",
+      "featured": true,
+      "salesCount": 39,
+      "daysAgo": 13,
+      "shortDescription": "کفش آکسفورد چرم طبیعی با زیره چرمی و دوخت گودییر؛ ظرافت دست‌ساز.",
+      "description": "کفش آکسفورد عسلی انتخاب مردانی است که به جزئیات اهمیت می‌دهند. رویه از چرم گاوی تمام‌دانه با پتینه دستی، و زیره چرمی با دوخت گودییر که امکان تعویض زیره را فراهم می‌کند."
+    },
+    {
+      "slug": "black-formal-oxford",
+      "name": "کفش رسمی آکسفورد مشکی",
+      "category": "shoes",
+      "price": 5650000,
+      "images": [
+        "https://images.pexels.com/photos/31785887/pexels-photo-31785887.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "colors": [
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        }
+      ],
+      "stock": 12,
+      "sku": "ARD-SO-702",
+      "material": "چرم طبیعی براق، زیره چرم و لاستیک",
+      "brand": "آراد شوز",
+      "salesCount": 33,
+      "daysAgo": 26,
+      "shortDescription": "کفش رسمی مشکی با رویه براق و فرم کشیده؛ همراه بی‌نقص کت و شلوار.",
+      "description": "یک جفت کفش آکسفورد مشکی ضروری‌ترین کفش رسمی هر مرد است. این مدل با چرم براق و پنجه کشیده، برای مراسم رسمی، جلسات کاری و مجالس طراحی شده است."
+    },
+    {
+      "slug": "black-penny-loafers",
+      "name": "کفش کالج چرم مشکی",
+      "category": "shoes",
+      "price": 4850000,
+      "salePrice": 4290000,
+      "images": [
+        "https://images.pexels.com/photos/10259873/pexels-photo-10259873.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/19556446/pexels-photo-19556446.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "colors": [
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        }
+      ],
+      "stock": 9,
+      "sku": "ARD-SO-703",
+      "material": "چرم طبیعی براق، زیره لاستیک سبک",
+      "brand": "آراد شوز",
+      "salesCount": 47,
+      "daysAgo": 6,
+      "shortDescription": "کفش کالج (لوفر) بدون بند با رویه چرم براق؛ راحت، شیک و همه‌کاره.",
+      "description": "لوفرها راحت‌ترین کفش‌های رسمی هستند. این مدل با رویه چرم طبیعی، کفی طبی و زیره لاستیکی سبک، برای استفاده روزانه طولانی‌مدت طراحی شده است."
+    },
+    {
+      "slug": "white-leather-sneakers",
+      "name": "اسنیکر چرم سفید مینیمال",
+      "category": "shoes",
+      "price": 3950000,
+      "images": [
+        "https://images.pexels.com/photos/27204251/pexels-photo-27204251.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "colors": [
+        {
+          "name": "سفید",
+          "hex": "#f7f7f5"
+        }
+      ],
+      "stock": 20,
+      "sku": "ARD-SO-704",
+      "material": "رویه چرم طبیعی، زیره لاستیک طبی",
+      "brand": "آراد شوز",
+      "salesCount": 81,
+      "daysAgo": 2,
+      "shortDescription": "اسنیکر مینیمال با رویه چرم طبیعی و زیره لاستیک طبی؛ ست‌شدنی با همه چیز.",
+      "description": "اسنیکر سفید چرمی پرکاربردترین کفش کمد لباس امروزی است. طراحی مینیمال و بدون لوگو، آن را با جین، چینو و حتی کت و شلوار اسپرت هماهنگ می‌کند."
+    },
+    {
+      "slug": "handmade-leather-shoes",
+      "name": "کفش چرم دست‌دوز کلاسیک",
+      "category": "shoes",
+      "price": 6450000,
+      "images": [
+        "https://images.pexels.com/photos/19166246/pexels-photo-19166246.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/19166244/pexels-photo-19166244.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "colors": [
+        {
+          "name": "قهوه‌ای",
+          "hex": "#6b4423"
+        },
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        }
+      ],
+      "stock": 6,
+      "sku": "ARD-SO-705",
+      "material": "چرم گاوی درجه یک، آستر چرم بز",
+      "brand": "آراد شوز",
+      "salesCount": 19,
+      "daysAgo": 35,
+      "shortDescription": "کفش چرم دست‌دوز با طراحی کلاسیک و رنگ‌آمیزی دستی؛ اثری از استادکاران چرم ایرانی.",
+      "description": "این کفش‌ها توسط استادکاران باتجربه تبریزی به‌صورت کاملاً دستی دوخته می‌شوند. چرم گاوی درجه یک، آستر چرم بز و کفی چرمی، راحتی و دوامی چندساله را تضمین می‌کند."
+    },
+    {
+      "slug": "classic-leather-watch",
+      "name": "ساعت مچی کلاسیک بند چرمی",
+      "category": "accessories",
+      "price": 7800000,
+      "images": [
+        "https://images.pexels.com/photos/6157408/pexels-photo-6157408.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [],
+      "colors": [
+        {
+          "name": "قهوه‌ای",
+          "hex": "#6b4423"
+        }
+      ],
+      "stock": 8,
+      "sku": "ARD-AC-801",
+      "material": "بدنه استیل ضدزنگ، بند چرم طبیعی، شیشه سافایر",
+      "brand": "Arad Time",
+      "featured": true,
+      "salesCount": 24,
+      "daysAgo": 4,
+      "shortDescription": "ساعت عقربه‌ای کلاسیک با بدنه استیل و بند چرم طبیعی؛ ظرافتی ماندگار بر مچ شما.",
+      "description": "صفحه ساده و خوانا، بدنه استیل ضدزنگ و شیشه سافایر ضدخش، این ساعت را به همراهی شیک برای تمام لحظات تبدیل کرده است. موتور کوارتز ژاپنی با دقت بالا و ضدآب تا ۵۰ متر."
+    },
+    {
+      "slug": "sport-chronograph-watch",
+      "name": "ساعت کرنوگراف اسپرت",
+      "category": "accessories",
+      "price": 9200000,
+      "salePrice": 8450000,
+      "images": [
+        "https://images.pexels.com/photos/11638635/pexels-photo-11638635.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [],
+      "colors": [
+        {
+          "name": "نقره‌ای",
+          "hex": "#c4c6c8"
+        }
+      ],
+      "stock": 5,
+      "sku": "ARD-AC-802",
+      "material": "بدنه استیل، موتور کوارتز ژاپنی، ضدآب ۱۰۰ متر",
+      "brand": "Arad Time",
+      "salesCount": 16,
+      "daysAgo": 16,
+      "shortDescription": "ساعت کرنوگراف با سه صفحه فرعی و ضدآب ۱۰۰ متر؛ اسپرت و پرقدرت.",
+      "description": "کرنوگراف این ساعت امکان اندازه‌گیری زمان تا یک‌دهم ثانیه را فراهم می‌کند. بدنه استیل مستحکم، شیشه مینرال سخت‌شده و عقربه‌های شب‌نما از ویژگی‌های آن هستند."
+    },
+    {
+      "slug": "genuine-leather-belt",
+      "name": "کمربند چرم طبیعی",
+      "category": "accessories",
+      "price": 1290000,
+      "salePrice": 1090000,
+      "images": [
+        "https://images.pexels.com/photos/7824050/pexels-photo-7824050.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "/images/promo-accessories.jpg"
+      ],
+      "sizes": [],
+      "colors": [
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        },
+        {
+          "name": "قهوه‌ای",
+          "hex": "#6b4423"
+        }
+      ],
+      "stock": 30,
+      "sku": "ARD-AC-803",
+      "material": "چرم گاوی تمام‌دانه، سگک آلیاژ ضدزنگ",
+      "brand": "آراد لدر",
+      "salesCount": 73,
+      "daysAgo": 9,
+      "shortDescription": "کمربند چرم گاوی تمام‌دانه با سگک فلزی ضدحساسیت؛ قابل تنظیم برای همه سایزها.",
+      "description": "این کمربند از یک تکه چرم گاوی ضخیم تولید شده و لبه‌های آن با دست رنگ و پرداخت شده‌اند. سگک از جنس آلیاژ ضدزنگ و ضدحساسیت است."
+    },
+    {
+      "slug": "handmade-leather-wallet",
+      "name": "کیف پول چرمی دست‌دوز",
+      "category": "accessories",
+      "price": 1490000,
+      "images": [
+        "https://images.pexels.com/photos/36343444/pexels-photo-36343444.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/12495669/pexels-photo-12495669.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [],
+      "colors": [
+        {
+          "name": "قهوه‌ای",
+          "hex": "#6b4423"
+        }
+      ],
+      "stock": 25,
+      "sku": "ARD-AC-804",
+      "material": "چرم طبیعی گاوی، نخ واکس‌خورده",
+      "brand": "آراد لدر",
+      "salesCount": 64,
+      "daysAgo": 19,
+      "shortDescription": "کیف پول جیبی از چرم طبیعی با ۸ جای کارت و جای اسکناس؛ ظریف و بادوام.",
+      "description": "کیف پولی که با گذر زمان زیباتر می‌شود. دوخت کاملاً دستی با نخ واکس‌خورده، دوام آن را چندین برابر کرده است. ابعاد جمع‌وجور، مناسب جیب کت و شلوار."
+    },
+    {
+      "slug": "burgundy-silk-tie",
+      "name": "کراوات ابریشم زرشکی",
+      "category": "accessories",
+      "price": 690000,
+      "images": [
+        "https://images.pexels.com/photos/20106401/pexels-photo-20106401.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/20570113/pexels-photo-20570113.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [],
+      "colors": [
+        {
+          "name": "زرشکی",
+          "hex": "#7b1e2b"
+        }
+      ],
+      "stock": 40,
+      "sku": "ARD-AC-805",
+      "material": "۱۰۰٪ ابریشم طبیعی",
+      "brand": "آراد",
+      "salesCount": 58,
+      "daysAgo": 21,
+      "shortDescription": "کراوات ۱۰۰٪ ابریشم با عرض ۷ سانتی‌متر؛ جلوه‌ای خاص برای استایل رسمی شما.",
+      "description": "رنگ زرشکی جسورانه و درعین‌حال کلاسیک است و با کت و شلوارهای سرمه‌ای، طوسی و مشکی هماهنگی بی‌نظیری دارد. ابریشم طبیعی گره‌ای خوش‌فرم و ماندگار ایجاد می‌کند."
+    },
+    {
+      "slug": "polarized-classic-sunglasses",
+      "name": "عینک آفتابی کلاسیک پلاریزه",
+      "category": "accessories",
+      "price": 2900000,
+      "images": [
+        "https://images.pexels.com/photos/41058017/pexels-photo-41058017.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+        "https://images.pexels.com/photos/41058024/pexels-photo-41058024.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200"
+      ],
+      "sizes": [],
+      "colors": [
+        {
+          "name": "مشکی",
+          "hex": "#141414"
+        }
+      ],
+      "stock": 13,
+      "sku": "ARD-AC-806",
+      "material": "فریم استات، عدسی پلاریزه UV400",
+      "brand": "آراد",
+      "salesCount": 22,
+      "daysAgo": 8,
+      "shortDescription": "عینک آفتابی با فریم استات و عدسی پلاریزه UV400؛ محافظت کامل با استایلی بی‌نقص.",
+      "description": "عدسی‌های پلاریزه بازتاب‌های مزاحم نور را حذف کرده و دید شفاف‌تری به شما می‌دهند. فریم استات سبک و مقاوم با لولاهای فلزی فنری، راحتی کامل را در استفاده طولانی تضمین می‌کند."
+    }
+  ],
+  "coupons": [
+    {
+      "code": "ARAD10",
+      "type": "percent",
+      "amount": 10,
+      "minTotal": 0,
+      "description": "۱۰٪ تخفیف برای همه سفارش‌ها"
+    },
+    {
+      "code": "WELCOME",
+      "type": "fixed",
+      "amount": 500000,
+      "minTotal": 3000000,
+      "description": "۵۰۰ هزار تومان تخفیف اولین خرید (حداقل سفارش ۳ میلیون تومان)"
+    },
+    {
+      "code": "VIP20",
+      "type": "percent",
+      "amount": 20,
+      "minTotal": 15000000,
+      "description": "۲۰٪ تخفیف ویژه خریدهای بالای ۱۵ میلیون تومان"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "suit-buying-guide",
+      "title": "راهنمای کامل انتخاب کت و شلوار مناسب فرم بدن",
+      "excerpt": "از سرشانه تا قد آستین؛ هر آنچه برای خرید یک کت و شلوار خوش‌فرم باید بدانید در این راهنما آمده است.",
+      "cover": "/images/hero-2.jpg",
+      "author": "تحریریه آراد",
+      "daysAgo": 2,
+      "content": "کت و شلوار مهم‌ترین سرمایه‌گذاری در کمد لباس یک مرد است. یک کت و شلوار خوش‌دوخت می‌تواند سال‌ها همراه شما باشد، به شرط آنکه درست انتخاب شود. در این راهنما مهم‌ترین نکات را مرور می‌کنیم.\n\n## ۱. سرشانه؛ مهم‌ترین معیار\nسرشانه کت باید دقیقاً روی شانه شما تمام شود. اگر سرشانه آویزان باشد یا روی بازو چین بخورد، کت برای شما بزرگ است. اصلاح سرشانه بسیار دشوار است؛ پس این معیار را هرگز فدای قیمت نکنید.\n\n## ۲. قد کت و آستین\nقد کت استاندارد باید باسن را بپوشاند و آستین کت به‌گونه‌ای باشد که حدود یک تا یک و نیم سانتی‌متر از سرآستین پیراهن دیده شود.\n\n## ۳. انتخاب رنگ برای اولین کت و شلوار\nاگر اولین کت و شلوار خود را می‌خرید، سرمه‌ای و ذغالی بهترین گزینه‌ها هستند؛ هم برای محیط کار مناسب‌اند و هم برای مجالس. مشکی را برای مراسم رسمی شب نگه دارید.\n\n## ۴. فیت مناسب فرم بدن\nاسلیم‌فیت برای افراد لاغر و متوسط جذاب است، اما اگر هیکل درشت‌تری دارید، فرم کلاسیک یا تیلورد راحتی و شیکی بیشتری به شما می‌دهد. در بوتیک آراد می‌توانید پیش از خرید از مشاوره رایگان انتخاب سایز استفاده کنید."
+    },
+    {
+      "slug": "shirt-tie-matching",
+      "title": "اصول ست کردن پیراهن، کراوات و کت",
+      "excerpt": "هماهنگی رنگ‌ها، ترکیب الگوها و انتخاب عرض کراوات؛ با چند قانون ساده همیشه آراسته به نظر برسید.",
+      "cover": "https://images.pexels.com/photos/20106401/pexels-photo-20106401.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=1200",
+      "author": "تحریریه آراد",
+      "daysAgo": 6,
+      "content": "ست کردن پیراهن و کراوات با کت شاید در نگاه اول پیچیده به نظر برسد، اما با رعایت چند قانون ساده می‌توانید همیشه ترکیبی هماهنگ و شیک داشته باشید.\n\n## قانون رنگ‌ها\nکراوات باید تیره‌تر از پیراهن باشد. پیراهن سفید و آبی روشن تقریباً با هر کراواتی هماهنگ می‌شوند و بهترین نقطه شروع هستند.\n\n## ترکیب الگوها\nاگر کت شما طرح‌دار است، پیراهن ساده انتخاب کنید. هرگز دو الگوی هم‌اندازه را کنار هم قرار ندهید؛ مثلاً راه‌راه ریز پیراهن را با کراوات طرح درشت ترکیب کنید.\n\n## عرض کراوات\nعرض کراوات باید با پهنای یقه کت هماهنگ باشد. برای کت‌های اسلیم با یقه باریک، کراوات ۶ تا ۷ سانتی‌متری بهترین انتخاب است.\n\n## جزئیات پایانی\nنوک کراوات باید دقیقاً روی سگک کمربند قرار بگیرد. رنگ کمربند و کفش را هم یکسان انتخاب کنید تا استایل شما کامل شود."
+    },
+    {
+      "slug": "leather-care-guide",
+      "title": "راهنمای نگهداری از کفش و اکسسوری‌های چرمی",
+      "excerpt": "با چند عادت ساده، عمر کفش، کمربند و کیف پول چرمی خود را چند برابر کنید.",
+      "cover": "/images/promo-accessories.jpg",
+      "author": "تحریریه آراد",
+      "daysAgo": 11,
+      "content": "چرم طبیعی اگر درست نگهداری شود، با گذر زمان زیباتر می‌شود. در ادامه نکاتی را می‌خوانید که به حفظ کیفیت محصولات چرمی شما کمک می‌کند.\n\n## تمیز کردن منظم\nبعد از هر بار استفاده، گردوغبار را با یک دستمال نرم یا برس موی اسب پاک کنید. برای لکه‌ها از پاک‌کننده مخصوص چرم استفاده کنید و هرگز چرم را در آب خیس نکنید.\n\n## واکس و تغذیه چرم\nهر دو تا سه هفته یک بار از کرم تغذیه‌کننده چرم استفاده کنید تا چرم خشک و ترک‌دار نشود. واکس هم‌رنگ، خط و خش‌های سطحی را می‌پوشاند.\n\n## استفاده از قالب کفش\nقالب چوبی (ترجیحاً از چوب سدر) رطوبت را جذب می‌کند و از چین خوردن رویه کفش جلوگیری می‌کند.\n\n## استراحت دادن به کفش\nیک جفت کفش چرمی را دو روز پشت سر هم نپوشید؛ ۲۴ ساعت استراحت به چرم فرصت می‌دهد تا رطوبت را از دست بدهد و فرم خود را بازیابد."
+    },
+    {
+      "slug": "capsule-wardrobe-essentials",
+      "title": "کمد لباس کپسولی مردانه؛ ۱۰ آیتم ضروری",
+      "excerpt": "با ده آیتم کلیدی، ده‌ها استایل متفاوت بسازید و هر روز صبح زمان کمتری صرف انتخاب لباس کنید.",
+      "cover": "/images/hero-1.jpg",
+      "author": "تحریریه آراد",
+      "daysAgo": 18,
+      "content": "کمد لباس کپسولی یعنی داشتن تعداد محدودی لباس باکیفیت که به‌راحتی با هم ست می‌شوند. این رویکرد هم در هزینه صرفه‌جویی می‌کند و هم انتخاب لباس را ساده می‌کند.\n\n## آیتم‌های رسمی\nیک کت و شلوار سرمه‌ای یا ذغالی، دو پیراهن سفید و آبی روشن، و یک جفت کفش آکسفورد مشکی یا قهوه‌ای، پایه استایل رسمی شما هستند.\n\n## آیتم‌های روزمره\nیک شلوار جین تیره، یک شلوار چینو بژ، تی‌شرت‌های ساده سفید و مشکی و یک پولوشرت سرمه‌ای، ستون استایل روزانه را می‌سازند.\n\n## لایه بیرونی\nیک کت تک خوش‌دوخت و یک کاپشن چرم یا بمبر جکت، تقریباً با تمام آیتم‌های بالا هماهنگ می‌شوند.\n\n## نکته طلایی\nبه جای خرید زیاد، کیفیت را انتخاب کنید. لباسی که خوب دوخته شده باشد سال‌ها همراه شماست و همیشه شیک به نظر می‌رسد."
+    }
+  ]
+}

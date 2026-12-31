@@ -8,6 +8,7 @@ name: Deploy shops to GitHub Pages
 #   https://code-ara.github.io/Wordpress-themes/mobile-shop/
 #   https://code-ara.github.io/Wordpress-themes/rojan-beauty-shop/
 #   https://code-ara.github.io/Wordpress-themes/alo/
+#   https://code-ara.github.io/Wordpress-themes/arad-boutique/
 
 on:
   push:
@@ -55,6 +56,10 @@ jobs:
           - shop: alo
             kind: static
             out: alo/deploy/out
+            db: false
+          - shop: arad-boutique
+            kind: static
+            out: arad-boutique/deploy/out
             db: false
     services:
       postgres:
