@@ -33,13 +33,13 @@ const shopRoot = path.resolve(repoRoot, shop);
 const REMOVE = {
   nohas: ["src/app/api", "src/app/wp-json"],
   "luna-boutique": ["src/app/api"],
-  "mobile-shop": ["src/app/api", "src/app/admin", "src/app/(shop)/order"],
+  "mobile-shop-7467": ["src/app/api", "src/app/admin", "src/app/(shop)/order"],
   "rojan-beauty-shop": ["src/app/api", "src/app/admin", "src/app/order"],
 };
 
 /** Source rewrites: [file, find, replace]. */
 const PATCHES = {
-  "mobile-shop": [
+  "mobile-shop-7467": [
     [
       "src/app/(shop)/products/page.tsx",
       `export default async function ProductsPage({
