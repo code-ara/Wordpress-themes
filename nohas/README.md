@@ -28,13 +28,21 @@ Demo coupons: `NOHAS10` (10%), `SOFREH15` (15%).
 
 ## GitHub Pages (static demo)
 
-The live server features (orders, reviews, database) cannot run on GitHub Pages, so the
-Pages build is a static demo of the storefront: catalog, filters, cart, wishlist, product
-pages and blog all work; placing orders and reviews show a demo notice.
+Orders, reviews and the database need the live server, so the Pages build is a static demo:
+catalog, filters, cart, wishlist, product pages and blog all work, while placing orders and
+reviews shows a demo notice.
+
+Build the static site:
 
 ```bash
-node scripts/build-static.mjs   # output: _site/nohas/ (+ landing page at _site/index.html)
+node scripts/build-static.mjs   # writes _site/nohas/ and a landing page at _site/index.html
 ```
 
-The workflow in `.github/workflows/pages.yml` runs this script on every push that touches
-`nohas/` and deploys `_site` to GitHub Pages.
+Publish it with either option:
+
+1. **Branch (`gh-pages`)** — push the contents of `_site/` to a `gh-pages` branch, then in
+   *Settings → Pages* choose *Deploy from a branch* → `gh-pages` / `/ (root)`.
+   Site: `https://code-ara.github.io/Wordpress-themes/nohas/`
+2. **GitHub Actions** — move `deploy/pages-workflow.yml` to `.github/workflows/pages.yml` at the
+   repository root, then in *Settings → Pages* choose *GitHub Actions* as the source. The workflow
+   needs the `workflow` token scope to be pushed.
