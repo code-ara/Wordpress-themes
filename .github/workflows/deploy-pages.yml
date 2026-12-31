@@ -6,7 +6,7 @@ name: Deploy shops to GitHub Pages
 #   https://code-ara.github.io/Wordpress-themes/nohas/
 #   https://code-ara.github.io/Wordpress-themes/luna-boutique/
 #   https://code-ara.github.io/Wordpress-themes/mobile-shop-7467/
-#   https://code-ara.github.io/Wordpress-themes/rojan-beauty-shop/
+#   https://code-ara.github.io/Wordpress-themes/rojan-beauty-6676/
 #   https://code-ara.github.io/Wordpress-themes/alo/
 #   https://code-ara.github.io/Wordpress-themes/arad-boutique/
 #   https://code-ara.github.io/Wordpress-themes/barqam/
@@ -54,9 +54,9 @@ jobs:
             kind: next
             out: mobile-shop-7467/out
             db: true
-          - shop: rojan-beauty-shop
+          - shop: rojan-beauty-6676
             kind: next
-            out: rojan-beauty-shop/out
+            out: rojan-beauty-6676/out
             db: true
           - shop: alo
             kind: static

@@ -6,10 +6,24 @@ import { ArrowLeft } from "@/components/Icons";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductView } from "@/components/ProductView";
 import { ReviewsPanel } from "@/components/ReviewsPanel";
-import { getCategories, getProductBySlug, getProductReviews, getRelated } from "@/lib/queries";
+import {
+  getCategories,
+  getProductBySlug,
+  getProductReviews,
+  getRelated,
+  searchProducts,
+} from "@/lib/queries";
 import { toProductData, type ReviewData } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
+
+// لازم برای خروجی استاتیک (GitHub Pages): همه‌ی صفحه‌های محصول از پیش ساخته می‌شوند.
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  const { items } = await searchProducts({ perPage: 500, page: 1 });
+  return items.map((item) => ({ slug: item.slug }));
+}
 
 type Props = { params: Promise<{ slug: string }> };
 

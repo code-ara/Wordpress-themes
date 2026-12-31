@@ -2,14 +2,13 @@ import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 
 import { CartProvider } from "@/components/CartContext";
+import { DemoBridge } from "@/components/DemoBridge";
 import { CartDrawer } from "@/components/CartDrawer";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { MobileTabBar } from "@/components/MobileTabBar";
 import { getCategories } from "@/lib/queries";
 import "./globals.css";
-
-export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
@@ -92,6 +91,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
           <div className="h-16 lg:hidden" aria-hidden />
           <MobileTabBar />
           <CartDrawer />
+          <DemoBridge />
         </CartProvider>
       </body>
     </html>

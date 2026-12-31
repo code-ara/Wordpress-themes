@@ -15,6 +15,7 @@ import {
   TagIcon,
   TruckIcon,
 } from "@/components/Icons";
+import { IS_STATIC } from "@/lib/static";
 import { formatNumber, formatPrice, provinces } from "@/lib/utils";
 
 type Errors = Partial<Record<"name" | "phone" | "province" | "city" | "address" | "form", string>>;
@@ -33,6 +34,7 @@ export function CheckoutForm() {
   const [submitting, setSubmitting] = useState(false);
   const [code, setCode] = useState("");
   const [couponBusy, setCouponBusy] = useState(false);
+  const [demoCode, setDemoCode] = useState("");
 
   const [form, setForm] = useState({
     name: "",
@@ -110,6 +112,11 @@ export function CheckoutForm() {
       if (!res.ok || !data.ok) throw new Error(data.message ?? "ثبت سفارش ناموفق بود.");
       clear();
       toast(`سفارش ${data.code} با موفقیت ثبت شد`);
+      if (IS_STATIC) {
+        setDemoCode(data.code);
+        setSubmitting(false);
+        return;
+      }
       router.push(`/order/${data.code}`);
     } catch (error) {
       setSubmitting(false);
@@ -126,6 +133,26 @@ export function CheckoutForm() {
     toast(result.message, result.ok ? "success" : "error");
     if (result.ok) setCode("");
   };
+
+  if (demoCode) {
+    return (
+      <div className="container-x py-16">
+        <div className="card mx-auto max-w-2xl p-10 text-center">
+          <p className="text-4xl">🎉</p>
+          <h1 className="mt-4 text-lg font-extrabold text-plum-950">سفارش آزمایشی ثبت شد</h1>
+          <p className="mt-3 text-[12.5px] leading-7 text-plum-600">
+            کد سفارش: <strong>{demoCode}</strong>
+            <br />
+            این نسخه روی GitHub Pages استاتیک اجرا می‌شود؛ سفارش‌ها فقط در مرورگر شما ذخیره می‌شوند.
+            برای ثبت واقعی سفارش، نسخه‌ی فول‌استک (Next.js + PostgreSQL) لازم است.
+          </p>
+          <Link href="/shop" className="btn btn-primary mt-6 h-12 px-7 text-sm">
+            بازگشت به فروشگاه
+          </Link>
+        </div>
+      </div>
+    );
+  }
 
   const shippingCost = shipping_method === "express" ? shipping + 20000 : shipping;
   const payable = total - shipping + shippingCost;

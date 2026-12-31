@@ -17,20 +17,25 @@ export function ensureSeeded(): Promise<void> {
 }
 
 async function runSeed() {
-  const [{ count }] = await db
+  // چند ورکرِ `next build` می‌توانند هم‌زمان seed را اجرا کنند؛ قفل مشورتیِ تراکنشی
+  // باعث می‌شود فقط یکی داده‌ها را وارد کند و بقیه بعد از آن سریع رد شوند.
+  await db.transaction(async (tx) => {
+    await tx.execute(sql`select pg_advisory_xact_lock(748219301)`);
+
+  const [{ count }] = await tx
     .select({ count: sql<number>`count(*)::int` })
     .from(products);
 
   if (count > 0) return;
 
   for (const category of categorySeeds) {
-    await db.insert(categories).values(category);
+    await tx.insert(categories).values(category);
   }
 
   for (const seed of productSeeds) {
     const avg = seed.reviewCount ? seed.rating / seed.reviewCount : 0;
     const { rating: _ratingSum, ...rest } = seed;
-    await db.insert(products).values({
+    await tx.insert(products).values({
       ...rest,
       ratingSum: seed.rating,
       rating: Math.round(avg * 10),
@@ -41,18 +46,18 @@ async function runSeed() {
     reviewsFor(index, seed.slug, seed.reviewCount),
   );
   if (reviewRows.length) {
-    await db.insert(reviews).values(reviewRows);
+    await tx.insert(reviews).values(reviewRows);
   }
 
   for (const coupon of couponSeeds) {
-    await db.insert(coupons).values(coupon);
+    await tx.insert(coupons).values(coupon);
   }
 
   for (const post of postSeeds) {
-    await db.insert(posts).values(post);
+    await tx.insert(posts).values(post);
   }
 
-  const seeded = await db.select().from(products).limit(productSeeds.length);
+  const seeded = await tx.select().from(products).limit(productSeeds.length);
   const bySlug = new Map(seeded.map((row) => [row.slug, row]));
 
   const sampleOrders = [
@@ -116,7 +121,7 @@ async function runSeed() {
     const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
     const shipping = subtotal >= 1500000 ? 0 : 69000;
 
-    await db.insert(orders).values({
+    await tx.insert(orders).values({
       code: order.code,
       customerName: order.customerName,
       phone: order.phone,
@@ -136,4 +141,5 @@ async function runSeed() {
       createdAt: order.createdAt,
     });
   }
+  });
 }

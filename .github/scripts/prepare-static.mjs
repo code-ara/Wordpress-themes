@@ -34,7 +34,7 @@ const REMOVE = {
   nohas: ["src/app/api", "src/app/wp-json"],
   "luna-boutique": ["src/app/api"],
   "mobile-shop-7467": ["src/app/api", "src/app/admin", "src/app/(shop)/order"],
-  "rojan-beauty-shop": ["src/app/api", "src/app/admin", "src/app/order"],
+  "rojan-beauty-6676": ["src/app/api", "src/app/admin", "src/app/order"],
 };
 
 /** Source rewrites: [file, find, replace]. */
@@ -55,7 +55,7 @@ const PATCHES = {
     ],
     ["src/app/(shop)/products/page.tsx", "const perPage = 9;", "const perPage = 200;"],
   ],
-  "rojan-beauty-shop": [
+  "rojan-beauty-6676": [
     [
       "src/app/shop/page.tsx",
       `export default async function ShopPage({
