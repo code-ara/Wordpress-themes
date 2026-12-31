@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": { "contentSize": "760px", "wideSize": "1280px" },
+    "color": {
+      "custom": false,
+      "customGradient": false,
+      "palette": [
+        { "slug": "ink", "color": "#17191d", "name": "زغالی تیره" },
+        { "slug": "flannel", "color": "#22252b", "name": "فلانل" },
+        { "slug": "graphite", "color": "#3b3f47", "name": "گرافیتی" },
+        { "slug": "cloth", "color": "#f4f2ee", "name": "پارچه" },
+        { "slug": "chalk", "color": "#fbfaf8", "name": "گچی" },
+        { "slug": "tape", "color": "#edb91f", "name": "متر زرد" },
+        { "slug": "wine", "color": "#8f2d3a", "name": "زرشکی" },
+        { "slug": "pine", "color": "#2c6a4d", "name": "سبز کاج" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        { "fontFamily": "\"Vazirmatn\", Tahoma, sans-serif", "name": "وزیرمتن", "slug": "vazirmatn" },
+        { "fontFamily": "\"Markazi Text\", \"Vazirmatn\", serif", "name": "مرکزی (نمایشی)", "slug": "markazi" }
+      ],
+      "fontSizes": [
+        { "slug": "small", "size": "13px", "name": "کوچک" },
+        { "slug": "medium", "size": "15px", "name": "معمولی" },
+        { "slug": "large", "size": "20px", "name": "بزرگ" },
+        { "slug": "x-large", "size": "32px", "name": "خیلی بزرگ" }
+      ]
+    },
+    "spacing": { "units": ["px", "rem", "em", "%"] }
+  }
+}
