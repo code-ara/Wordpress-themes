@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>قالب‌ها و فروشگاه‌های CodeAra — Wordpress themes</title>
+  <meta name="description" content="پیش‌نمایش قالب‌ها و فروشگاه‌های مخزن Wordpress-themes: لونا بوتیک، نُحاس، رُژان بیوتی، موبایل‌شاپ و قالب ووکامرس Alo." />
+  <link rel="stylesheet" href="./nohas/fonts/fonts.css" />
+  <style>
+    :root { --paper:#f3ede2; --paper2:#eae2d3; --ink:#211e1a; --soft:#5e564b; --clay:#b45032; --sage:#7c8b73; --sage-deep:#55644d; --night:#171511; --gold:#c99a45; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Vazirmatn", Tahoma, sans-serif; line-height:1.8; }
+    .serif { font-family:"Noto Naskh Arabic", "Vazirmatn", serif; }
+    header { background:var(--night); color:var(--paper); padding:72px 24px 64px; border-bottom:1px solid var(--ink); }
+    .wrap { max-width:1180px; margin:0 auto; }
+    .eyebrow { color:var(--gold); font-size:12px; font-weight:700; letter-spacing:.2em; margin:0 0 14px; }
+    h1 { font-size:clamp(2.2rem, 5vw, 4.2rem); line-height:1.15; margin:0 0 18px; font-weight:700; }
+    header p { color:rgba(243,237,226,.78); max-width:720px; font-size:15px; margin:0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:28px; padding:56px 24px 72px; }
+    .card { background:var(--paper); border:1px solid var(--ink); box-shadow:7px 7px 0 0 var(--ink); display:flex; flex-direction:column; transition:transform .25s; }
+    .card:hover { transform:translateY(-4px); }
+    .card .thumb { aspect-ratio:16/10; width:100%; object-fit:cover; border-bottom:1px solid var(--ink); display:block; background:var(--paper2); }
+    .card .thumb.placeholder { display:flex; align-items:center; justify-content:center; font-size:14px; color:var(--soft); background:var(--paper2); }
+    .card .body { padding:22px 22px 24px; display:flex; flex-direction:column; flex:1; }
+    .tag { display:inline-block; font-size:11px; font-weight:700; padding:3px 10px; border:1px solid var(--ink); background:var(--paper2); margin-bottom:12px; width:max-content; }
+    .tag.live { background:var(--clay); color:var(--paper); }
+    .card h2 { margin:0 0 6px; font-size:1.7rem; font-weight:700; }
+    .card .en { font-size:12px; color:var(--soft); margin:0 0 12px; direction:ltr; text-align:right; }
+    .card p.desc { font-size:13px; color:var(--soft); margin:0 0 18px; flex:1; }
+    .actions { display:flex; gap:10px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:11px 18px; border:1px solid var(--ink); font-size:12px; font-weight:700; text-decoration:none; color:var(--ink); background:var(--paper); }
+    .btn.primary { background:var(--clay); color:var(--paper); }
+    .btn.primary:hover { background:var(--ink); }
+    .btn:hover { background:var(--paper2); }
+    .note { font-size:12px; color:var(--soft); background:var(--paper2); border-right:3px solid var(--sage); padding:8px 12px; margin:0 0 16px; }
+    footer { border-top:1px solid var(--ink); padding:22px 24px; font-size:12px; color:var(--soft); text-align:center; }
+    footer a { color:var(--clay); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">CODEARA • WORDPRESS THEMES</p>
+      <h1 class="serif">قالب‌ها و فروشگاه‌های آماده‌ی CodeAra</h1>
+      <p>این صفحه با GitHub Pages منتشر می‌شود. فروشگاه‌های «لونا بوتیک» و «نُحاس» به‌صورت دموی استاتیک کامل در دسترس‌اند؛ قالب‌های Next.js دیگر برای اجرای کامل به سرور Node.js و PostgreSQL نیاز دارند و قالب Alo روی وردپرس/ووکامرس نصب می‌شود.</p>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <article class="card">
+      <img class="thumb" src="./nohas/images/gen/hero-copper.jpg" alt="نُحاس — ظروف مسی دست‌کوب" />
+      <div class="body">
+        <span class="tag live">دموی زنده روی GitHub Pages</span>
+        <h2 class="serif">نُحاس</h2>
+        <p class="en">nohas — kitchenware shop (Next.js, Tailwind v4, PostgreSQL)</p>
+        <p class="desc">فروشگاه لوکس وسایل آشپزخانه: ظروف مسی، سرامیک لالجین، چاقوی دمشق، سرویس چای و چوب گردو. در نسخه‌ی استاتیک، سبد خرید، تسویه‌حساب، پیگیری سفارش و دیدگاه‌ها داخل مرورگر شبیه‌سازی می‌شوند.</p>
+        <div class="actions">
+          <a class="btn primary" href="./nohas/">ورود به فروشگاه</a>
+          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/nohas">کد منبع</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb placeholder">Next.js + PostgreSQL</div>
+      <div class="body">
+        <span class="tag">نیازمند سرور Node.js / PostgreSQL</span>
+        <h2 class="serif">رُژان بیوتی</h2>
+        <p class="en">rojan-beauty-shop — cosmetics store</p>
+        <p class="note">برای اجرای کامل (پنل مدیریت، سفارش‌ها و دیتابیس) روی سرویس‌هایی مثل Vercel + Neon یا یک VPS مستقر شود.</p>
+        <p class="desc">فروشگاه لوازم آرایشی با فیلترهای زنده، انتخاب شید، تسویه‌حساب سه‌مرحله‌ای و داشبورد مدیریت.</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/rojan-beauty-shop">کد منبع و راهنمای اجرا</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb placeholder">Next.js + PostgreSQL</div>
+      <div class="body">
+        <span class="tag">نیازمند سرور Node.js / PostgreSQL</span>
+        <h2 class="serif">موبایل‌شاپ</h2>
+        <p class="en">mobile-shop — mobile phones store</p>
+        <p class="note">برای اجرای کامل روی سرویس‌هایی مثل Vercel + Neon یا یک VPS مستقر شود.</p>
+        <p class="desc">فروشگاه موبایل و لوازم جانبی با کاتالوگ، سبد خرید و فرآیند سفارش.</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/mobile-shop">کد منبع و راهنمای اجرا</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <img class="thumb" src="./assets/alo-screenshot.png" alt="قالب ووکامرس Alo" onerror="this.outerHTML='<div class=&quot;thumb placeholder&quot;>WordPress / WooCommerce theme</div>'" />
+      <div class="body">
+        <span class="tag">قالب وردپرس / ووکامرس (PHP)</span>
+        <h2 class="serif">Alo</h2>
+        <p class="en">alo — WooCommerce theme</p>
+        <p class="note">پوشه‌ی <code>alo</code> را به‌صورت zip در وردپرس (نمایش → پوسته‌ها → بارگذاری) نصب کنید.</p>
+        <p class="desc">قالب فروشگاهی ووکامرس با صفحه‌ی نخست، تک‌محصول، جستجو و قالب‌های ۴۰۴ و دیدگاه‌ها.</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/alo">کد منبع قالب</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    مخزن <a href="https://github.com/code-ara/Wordpress-themes">code-ara/Wordpress-themes</a> — انتشار خودکار با GitHub Actions
+  </footer>
+</body>
+</html>

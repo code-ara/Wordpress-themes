@@ -1,7 +1,7 @@
 name: Deploy shops to GitHub Pages
 
-# انتشار خودکار دموی استاتیک فروشگاه «نُحاس» و صفحهٔ فهرست قالب‌ها روی GitHub Pages
-# آدرس نهایی: https://code-ara.github.io/Wordpress-themes/  و  https://code-ara.github.io/Wordpress-themes/nohas/
+# انتشار خودکار دموی استاتیک فروشگاه‌های «نُحاس» و «لونا بوتیک» و صفحهٔ فهرست قالب‌ها روی GitHub Pages
+# آدرس نهایی: https://code-ara.github.io/Wordpress-themes/  و  https://code-ara.github.io/Wordpress-themes/luna-boutique/
 
 on:
   push:
@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -23,19 +23,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-          cache-dependency-path: nohas/package-lock.json
-
-      - name: Configure GitHub Pages
-        id: pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Install dependencies (nohas)
         working-directory: nohas
@@ -46,7 +40,7 @@ jobs:
         env:
           STATIC_EXPORT: "1"
           NEXT_PUBLIC_STATIC_EXPORT: "1"
-          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}/nohas
+          NEXT_PUBLIC_BASE_PATH: /Wordpress-themes/nohas
           DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/app_db
           NEXT_TELEMETRY_DISABLED: "1"
         run: |
@@ -54,27 +48,48 @@ jobs:
           rm -rf src/app/api src/app/wp-json
           npx next build
 
+      - name: Install dependencies (luna-boutique)
+        working-directory: luna-boutique
+        run: npm ci
+
+      - name: Build static export (luna-boutique)
+        working-directory: luna-boutique
+        env:
+          STATIC_EXPORT: "1"
+          NEXT_PUBLIC_STATIC_EXPORT: "1"
+          NEXT_PUBLIC_BASE_PATH: /Wordpress-themes/luna-boutique
+          DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/app_db
+          NEXT_TELEMETRY_DISABLED: "1"
+        run: |
+          # API route handlers need a Node.js server; the static demo keeps everything else.
+          rm -rf src/app/api
+          npx next build
+
       - name: Assemble site
         run: |
-          mkdir -p site/nohas site/assets
+          mkdir -p site/nohas site/luna-boutique site/assets
           cp -r nohas/out/. site/nohas/
-          cp nohas/deploy/pages-site/index.html site/index.html
+          cp -r luna-boutique/out/. site/luna-boutique/
+          cp .github/pages-site/index.html site/index.html
           cp nohas/out/404.html site/404.html
           if [ -f alo/screenshot.png ]; then cp alo/screenshot.png site/assets/alo-screenshot.png; fi
           touch site/.nojekyll
 
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Deploy to gh-pages
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git fetch origin gh-pages
+          rm -rf /tmp/gh-pages
+          git worktree add --detach /tmp/gh-pages origin/gh-pages
+          rm -rf /tmp/gh-pages/nohas /tmp/gh-pages/luna-boutique /tmp/gh-pages/index.html /tmp/gh-pages/404.html /tmp/gh-pages/assets
+          cp -r site/. /tmp/gh-pages/
+          cd /tmp/gh-pages
+          git add .
+          if git diff --cached --quiet; then
+            echo "No changes to deploy."
+          else
+            git commit -m "Deploy shops to GitHub Pages"
+            git push origin HEAD:gh-pages
+          fi
