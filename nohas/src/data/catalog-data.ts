@@ -1,3 +1,5 @@
+import { BASE_PATH } from "@/lib/paths";
+
 export interface ColorOption {
   name: string;
   hex: string;
@@ -68,22 +70,22 @@ export const KNIFE_COLORS: ColorOption[] = [
   {
     name: "چوب گردو",
     hex: "#5B3E2B",
-    image: "/images/gen/knife-walnut.jpg",
+    image: `${BASE_PATH}/images/gen/knife-walnut.jpg`,
   },
   {
     name: "آبنوس تیره",
     hex: "#24201C",
-    image: "/images/gen/knife-ebony.jpg",
+    image: `${BASE_PATH}/images/gen/knife-ebony.jpg`,
   },
   {
     name: "چوب زیتون",
     hex: "#B98F4E",
-    image: "/images/gen/knife-olive.jpg",
+    image: `${BASE_PATH}/images/gen/knife-olive.jpg`,
   },
 ];
 
-const G = "/images/gen";
-const S = "/images/stock";
+const G = `${BASE_PATH}/images/gen`;
+const S = `${BASE_PATH}/images/stock`;
 
 export const categories: CategoryData[] = [
   {

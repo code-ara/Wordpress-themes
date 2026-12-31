@@ -2,50 +2,52 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { Check, PackageCheck, Sparkles } from "lucide-react";
 import type { OrderView } from "@/lib/queries";
 import { faNum, formatJalaliDate, priceFa } from "@/lib/format";
+import { IS_STATIC, apiUrl } from "@/lib/paths";
+import { getLocalOrder } from "@/lib/local-orders";
 import { CopyButton } from "@/components/checkout/copy-button";
 
-export function CheckoutSuccessView() {
-  const [order, setOrder] = useState<OrderView | null>(null);
-  const [state, setState] = useState<"loading" | "ready" | "missing">("loading");
+export function SuccessView() {
+  const sp = useSearchParams();
+  const orderNumber = (sp.get("order") ?? "").trim();
+  const [order, setOrder] = useState<OrderView | null | undefined>(undefined);
 
   useEffect(() => {
-    const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-    const number = new URLSearchParams(window.location.search).get("order")?.trim() ?? "";
-    if (!number) {
-      setState("missing");
+    let cancelled = false;
+    if (!orderNumber) {
+      setOrder(null);
       return;
     }
-    let cancelled = false;
-    fetch(`${basePath}/api/orders/track`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ orderNumber: number }),
-    })
-      .then(async (res) => {
+    const local = getLocalOrder(orderNumber);
+    if (IS_STATIC) {
+      setOrder(local);
+      return;
+    }
+    (async () => {
+      try {
+        const res = await fetch(apiUrl("/api/orders/track"), {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ orderNumber }),
+        });
         const data = (await res.json()) as { order?: OrderView };
-        if (cancelled) return;
-        if (res.ok && data.order) {
-          setOrder(data.order);
-          setState("ready");
-        } else {
-          setState("missing");
-        }
-      })
-      .catch(() => {
-        if (!cancelled) setState("missing");
-      });
+        if (!cancelled) setOrder(res.ok && data.order ? data.order : local);
+      } catch {
+        if (!cancelled) setOrder(local);
+      }
+    })();
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [orderNumber]);
 
-  if (state === "loading") {
+  if (order === undefined) {
     return (
       <div className="mx-auto max-w-3xl px-5 py-24 text-center">
-        <p className="font-serif text-2xl text-ink-soft">در حال بررسی سفارش شما...</p>
+        <p className="font-serif text-3xl text-ink-soft">در حال دریافت اطلاعات سفارش...</p>
       </div>
     );
   }
@@ -77,6 +79,7 @@ export function CheckoutSuccessView() {
   return (
     <div className="bg-paper py-16 md:py-24">
       <div className="mx-auto max-w-4xl px-5">
+        {/* کارت اصلی موفقیت */}
         <div className="border border-ink bg-paper p-8 text-center hard-shadow-clay md:p-14">
           <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full border-2 border-ink bg-sage text-night hard-shadow-sm">
             <Check className="h-10 w-10" strokeWidth={3} />
@@ -94,6 +97,7 @@ export function CheckoutSuccessView() {
             {order.customerName} عزیز، از اینکه به نُحاس اعتماد کردید سپاسگزاریم. استادکارهای کارگاه سفارش شما را می‌پیچند و زودتر از آنچه فکر می‌کنید در خانه‌ی شما است.
           </p>
 
+          {/* شماره سفارش و کد پیگیری */}
           <div className="mx-auto mt-10 grid max-w-2xl gap-4 sm:grid-cols-2">
             <div className="border-2 border-dashed border-clay bg-clay/5 p-5">
               <p className="text-xs font-bold text-ink-soft">شماره سفارش شما</p>
@@ -126,12 +130,16 @@ export function CheckoutSuccessView() {
             >
               پیگیری زنده سفارش
             </Link>
-            <Link href="/shop" className="border border-ink bg-paper px-7 py-4 text-xs font-bold hover:bg-paper-2">
+            <Link
+              href="/shop"
+              className="border border-ink bg-paper px-7 py-4 text-xs font-bold hover:bg-paper-2"
+            >
               بازگشت به فروشگاه
             </Link>
           </div>
         </div>
 
+        {/* جزئیات سفارش */}
         <div className="mt-10 border border-ink bg-paper-2 p-6 md:p-8">
           <h2 className="font-serif text-2xl font-bold">جزئیات سفارش و نشانی ارسال</h2>
           <div className="mt-5 grid gap-4 text-xs leading-7 text-ink-soft sm:grid-cols-2">

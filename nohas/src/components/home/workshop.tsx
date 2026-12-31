@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { Reveal } from "@/components/reveal";
+import { asset } from "@/lib/paths";
 
 const steps = [
   {
@@ -40,7 +41,7 @@ export function Workshop() {
               <div className="overflow-hidden border-2 border-gold/60 hard-shadow-clay">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/gen/workshop.jpg"
+                  src={asset("/images/gen/workshop.jpg")}
                   alt="استادکار مس در کارگاه تاریک نُحاس در حال چکش‌کاری قابلمه مسی"
                   loading="lazy"
                   className="aspect-[4/4.3] w-full object-cover"

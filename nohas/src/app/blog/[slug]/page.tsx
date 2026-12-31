@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPostBySlug, getPosts } from "@/lib/queries";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const all = await getPosts();

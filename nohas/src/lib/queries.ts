@@ -146,8 +146,6 @@ async function doSeed(): Promise<boolean> {
 }
 
 export async function ensureSeeded(): Promise<boolean> {
-  // Static (GitHub Pages) build: no database, serve the bundled catalog.
-  if (process.env.STATIC_EXPORT === "1") return false;
   if (!seedPromise) {
     seedPromise = doSeed().catch(() => false);
   }
@@ -315,7 +313,6 @@ export async function getPostBySlug(slug: string): Promise<PostData | null> {
 }
 
 export async function getOrderByNumber(orderNumber: string): Promise<OrderView | null> {
-  if (process.env.STATIC_EXPORT === "1") return null;
   try {
     const rows = await db
       .select()

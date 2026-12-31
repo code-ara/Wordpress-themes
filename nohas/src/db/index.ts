@@ -1,16 +1,13 @@
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
 
-// The static (GitHub Pages) build never connects to the database; it only needs
-// a syntactically valid placeholder so the module can load during prerendering.
-const isStaticExport = process.env.STATIC_EXPORT === "1";
-
+// در حالت استاتیک (GitHub Pages) دیتابیسی وجود ندارد؛ اتصال ناموفق می‌شود و
+// لایهٔ queries به داده‌های کاتالوگ داخلی برمی‌گردد.
 const databaseUrl =
-  process.env.DATABASE_URL ??
-  (isStaticExport ? "postgresql://static:static@127.0.0.1:5432/static" : undefined);
+  process.env.DATABASE_URL ?? "postgresql://postgres:postgres@127.0.0.1:5432/app_db";
 
-if (!databaseUrl) {
-  throw new Error("DATABASE_URL is required");
+if (!process.env.DATABASE_URL) {
+  console.warn("[nohas] DATABASE_URL is not set — using local default (seed fallback active).");
 }
 
 const globalForDb = globalThis as typeof globalThis & {
@@ -21,6 +18,7 @@ export const pool =
   globalForDb.__arenaNextJsPostgresqlPool ??
   new Pool({
     connectionString: databaseUrl,
+    connectionTimeoutMillis: 4000,
   });
 
 if (process.env.NODE_ENV !== "production") {

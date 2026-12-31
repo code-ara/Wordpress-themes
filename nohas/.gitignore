@@ -4,8 +4,7 @@ node_modules
 # next.js / build outputs
 .next
 out
-_site
-.static-build
+site
 *.tsbuildinfo
 
 # env & local tooling

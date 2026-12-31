@@ -13,8 +13,6 @@ import { JournalInstagram } from "@/components/home/journal-instagram";
 import { ProductCard } from "@/components/product-card";
 import { Reveal } from "@/components/reveal";
 
-export const dynamic = "force-dynamic";
-
 export default async function HomePage() {
   const [all, cats, posts, bestsellers] = await Promise.all([
     getAllProducts(),

@@ -11,7 +11,7 @@ import {
 import { ProductDetail } from "@/components/product/product-detail";
 import { ProductCard } from "@/components/product-card";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const all = await getAllProducts();

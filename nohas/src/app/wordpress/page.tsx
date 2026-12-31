@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, Code2, Check } from "lucide-react";
 import { faNum } from "@/lib/format";
+import { IS_STATIC, asset } from "@/lib/paths";
 
 export const metadata: Metadata = {
   title: "قالب وردپرس نُحاس (سازگار با ووکامرس)",
@@ -56,7 +57,7 @@ export default function WordPressGuidePage() {
               <ArrowLeft className="h-4 w-4" />
             </Link>
             <a
-              href="/wp-json/wc/v3/products"
+              href={IS_STATIC ? asset("/wp-json/wc/v3/products.json") : "/wp-json/wc/v3/products"}
               target="_blank"
               rel="noreferrer"
               className="flex items-center gap-2 border border-gold px-6 py-3.5 text-xs font-bold text-gold hover:bg-gold hover:text-night"

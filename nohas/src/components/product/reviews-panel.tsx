@@ -1,9 +1,21 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Check, Star } from "lucide-react";
 import type { ReviewItem } from "@/lib/queries";
 import { faDecimal, faNum, formatJalaliDate } from "@/lib/format";
+import { IS_STATIC, apiUrl } from "@/lib/paths";
+
+const LOCAL_KEY = (slug: string) => `nohas_reviews_${slug}`;
+
+function readLocalReviews(slug: string): ReviewItem[] {
+  try {
+    const raw = localStorage.getItem(LOCAL_KEY(slug));
+    return raw ? (JSON.parse(raw) as ReviewItem[]) : [];
+  } catch {
+    return [];
+  }
+}
 
 export function ReviewsPanel({
   productSlug,
@@ -13,6 +25,28 @@ export function ReviewsPanel({
   initialReviews: ReviewItem[];
 }) {
   const [reviews, setReviews] = useState<ReviewItem[]>(initialReviews);
+
+  // تازه‌سازی دیدگاه‌ها: از دیتابیس (فول‌استک) یا حافظهٔ مرورگر (نسخهٔ استاتیک)
+  useEffect(() => {
+    let cancelled = false;
+    const local = readLocalReviews(productSlug);
+    if (IS_STATIC) {
+      if (local.length) setReviews([...local, ...initialReviews]);
+      return;
+    }
+    (async () => {
+      try {
+        const res = await fetch(apiUrl(`/api/reviews?slug=${encodeURIComponent(productSlug)}`));
+        const data = (await res.json()) as { reviews?: ReviewItem[] };
+        if (!cancelled && res.ok && data.reviews && data.reviews.length) setReviews(data.reviews);
+      } catch {
+        /* نسخهٔ سرور در دسترس نیست؛ دیدگاه‌های اولیه نمایش داده می‌شوند */
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [productSlug, initialReviews]);
   const [author, setAuthor] = useState("");
   const [city, setCity] = useState("");
   const [title, setTitle] = useState("");
@@ -27,16 +61,44 @@ export function ReviewsPanel({
       : 5;
 
   const onSubmit = async (e: React.FormEvent) => {
-    if (process.env.NEXT_PUBLIC_STATIC_DEMO === "1") {
-      e.preventDefault();
-      setMsg({ ok: false, text: "ثبت دیدگاه فقط در نسخه‌ی زنده‌ی متصل به دیتابیس فعال است." });
-      return;
-    }
     e.preventDefault();
     setSubmitting(true);
     setMsg(null);
+
+    if (IS_STATIC) {
+      if (author.trim().length < 2 || comment.trim().length < 8) {
+        setMsg({ ok: false, text: "لطفاً نام و دیدگاهی حداقل ۸ نویسه بنویسید." });
+        setSubmitting(false);
+        return;
+      }
+      const item: ReviewItem = {
+        id: Date.now(),
+        productSlug,
+        author: author.trim(),
+        city: city.trim() || "ایران",
+        rating,
+        title: title.trim() || "دیدگاه خریدار",
+        comment: comment.trim(),
+        verified: false,
+        createdAt: new Date().toISOString(),
+      };
+      const next = [item, ...readLocalReviews(productSlug)];
+      try {
+        localStorage.setItem(LOCAL_KEY(productSlug), JSON.stringify(next));
+      } catch {}
+      setReviews([...next, ...initialReviews]);
+      setAuthor("");
+      setCity("");
+      setTitle("");
+      setComment("");
+      setRating(5);
+      setMsg({ ok: true, text: "دیدگاه شما ثبت و در همین مرورگر ذخیره شد. سپاس از همراهی شما!" });
+      setSubmitting(false);
+      return;
+    }
+
     try {
-      const res = await fetch("/api/reviews", {
+      const res = await fetch(apiUrl("/api/reviews"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ slug: productSlug, author, city, title, comment, rating }),

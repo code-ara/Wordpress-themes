@@ -1,51 +1,61 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import type { OrderView } from "@/lib/queries";
 import { faNum, formatJalaliDate, priceFa } from "@/lib/format";
+import { IS_STATIC, apiUrl } from "@/lib/paths";
+import { getLocalOrder } from "@/lib/local-orders";
 import { Check, PackageSearch, Search } from "lucide-react";
 
 export function TrackView() {
-  const [code, setCode] = useState("");
+  const sp = useSearchParams();
+  const initialQuery = sp.get("order") ?? "";
+
+  const [code, setCode] = useState(initialQuery);
   const [order, setOrder] = useState<OrderView | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
-  const lookup = async (value: string) => {
-    if (!value.trim()) return;
+  const lookup = useCallback(async (value: string) => {
+    const wanted = value.trim();
+    if (!wanted) return;
     setLoading(true);
     setError("");
+    const notFoundMsg =
+      "سفارشی با این شماره پیدا نشد. شماره سفارش را مثل NH-۱۲۳۴۵ وارد کنید.";
     try {
-      const res = await fetch(`${basePath}/api/orders/track`, {
+      const local = getLocalOrder(wanted);
+      if (IS_STATIC) {
+        setOrder(local);
+        if (!local) setError(notFoundMsg);
+        return;
+      }
+      const res = await fetch(apiUrl("/api/orders/track"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ orderNumber: value }),
+        body: JSON.stringify({ orderNumber: wanted }),
       });
       const data = (await res.json()) as { order?: OrderView; error?: string };
-      if (res.ok && data.order) {
-        setOrder(data.order);
-      } else {
+      if (res.ok && data.order) setOrder(data.order);
+      else if (local) setOrder(local);
+      else {
         setOrder(null);
-        setError(data.error ?? "سفارشی با این شماره پیدا نشد.");
+        setError(data.error ?? notFoundMsg);
       }
     } catch {
-      setOrder(null);
       setError("خطا در ارتباط با سرور.");
     } finally {
       setLoading(false);
     }
-  };
-
-  // شماره سفارش از آدرس (?order=...) خوانده و بررسی می‌شود
-  useEffect(() => {
-    const initial = new URLSearchParams(window.location.search).get("order")?.trim() ?? "";
-    if (initial) {
-      setCode(initial);
-      void lookup(initial);
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  useEffect(() => {
+    if (initialQuery) {
+      setCode(initialQuery);
+      void lookup(initialQuery);
+    }
+  }, [initialQuery, lookup]);
 
   const search = (e?: React.FormEvent) => {
     if (e) e.preventDefault();
@@ -62,7 +72,10 @@ export function TrackView() {
         </p>
       </div>
 
-      <form onSubmit={search} className="mx-auto mt-10 flex max-w-xl flex-col gap-3 sm:flex-row">
+      <form
+        onSubmit={search}
+        className="mx-auto mt-10 flex max-w-xl flex-col gap-3 sm:flex-row"
+      >
         <input
           value={code}
           onChange={(e) => setCode(e.target.value)}
@@ -100,6 +113,7 @@ export function TrackView() {
             </span>
           </div>
 
+          {/* تایم‌لاین مراحل */}
           <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
             {[
               { label: "ثبت سفارش", sub: "انجام شد", done: true },
@@ -128,9 +142,7 @@ export function TrackView() {
             <p>
               نشانی تحویل: {order.province}، {order.city} — {order.address}
             </p>
-            <p>
-              مبلغ کل سفارش: <strong className="text-clay">{priceFa(order.total)} تومان</strong>
-            </p>
+            <p>مبلغ کل سفارش: <strong className="text-clay">{priceFa(order.total)} تومان</strong></p>
             <p>تعداد اقلام: {faNum(order.items.length)} قلم</p>
           </div>
         </div>

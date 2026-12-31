@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { Check, SlidersHorizontal, Tag, X } from "lucide-react";
 import type { CategoryData, ProductData } from "@/data/catalog-data";
@@ -10,7 +9,7 @@ import { ProductCard } from "@/components/product-card";
 
 const MAX_LIMIT = 20_000_000;
 
-interface InitialFilters {
+export interface InitialFilters {
   category: string;
   q: string;
   sort: string;
@@ -18,14 +17,45 @@ interface InitialFilters {
   onSale: string;
 }
 
+function serializeFilters(f: {
+  selectedCats: string[];
+  q: string;
+  sort: string;
+  maxPrice: number;
+  onlySale: boolean;
+}): string {
+  const params = new URLSearchParams();
+  if (f.selectedCats.length) params.set("category", f.selectedCats.join(","));
+  if (f.q.trim()) params.set("q", f.q.trim());
+  if (f.sort && f.sort !== "popular") params.set("sort", f.sort);
+  if (f.maxPrice < MAX_LIMIT) params.set("maxPrice", String(f.maxPrice));
+  if (f.onlySale) params.set("sale", "1");
+  return params.toString();
+}
+
+function parseInitial(initial: InitialFilters) {
+  return {
+    selectedCats: initial.category ? initial.category.split(",").filter(Boolean) : [],
+    maxPrice:
+      initial.maxPrice && Number(initial.maxPrice) > 0
+        ? Math.min(MAX_LIMIT, Number(initial.maxPrice))
+        : MAX_LIMIT,
+    onlySale: initial.onSale === "1",
+    q: initial.q || "",
+    sort: initial.sort || "popular",
+  };
+}
+
 export function ShopBrowser({
   products,
   categories,
   initial,
+  syncUrl = true,
 }: {
   products: ProductData[];
   categories: CategoryData[];
   initial: InitialFilters;
+  syncUrl?: boolean;
 }) {
   const [selectedCats, setSelectedCats] = useState<string[]>(() =>
     initial.category ? initial.category.split(",").filter(Boolean) : [],
@@ -50,48 +80,35 @@ export function ShopBrowser({
     (onlySale ? 1 : 0) +
     (q.trim() ? 1 : 0);
 
-  // آدرس ↔ فیلترها: فیلترها از query string خوانده می‌شوند (در مرورگر، سازگار با خروجی استاتیک)
-  const searchParams = useSearchParams();
-  const urlSearch = searchParams.toString();
-  const lastWritten = useRef<string | null>(null);
-  const mountedRef = useRef(false);
-
+  // همگام‌سازی آدرس بدون رفرش (مسیر فعلی حفظ می‌شود تا با basePath هم کار کند)
+  const lastWrittenRef = useRef<string | null>(null);
   useEffect(() => {
-    if (urlSearch === lastWritten.current) return;
-    const sp = new URLSearchParams(urlSearch);
-    const cats = sp.get("category");
-    setSelectedCats(cats ? cats.split(",").filter(Boolean) : []);
-    const mp = Number(sp.get("maxPrice"));
-    setMaxPrice(mp > 0 ? Math.min(MAX_LIMIT, mp) : MAX_LIMIT);
-    setOnlySale(sp.get("sale") === "1");
-    setQ(sp.get("q") ?? "");
-    setSort(sp.get("sort") ?? "popular");
-    lastWritten.current = urlSearch;
-  }, [urlSearch]);
-
-  const currentQs = useMemo(() => {
-    const params = new URLSearchParams();
-    if (selectedCats.length) params.set("category", selectedCats.join(","));
-    if (q.trim()) params.set("q", q.trim());
-    if (sort !== "popular") params.set("sort", sort);
-    if (maxPrice < MAX_LIMIT) params.set("maxPrice", String(maxPrice));
-    if (onlySale) params.set("sale", "1");
-    return params.toString();
-  }, [selectedCats, maxPrice, onlySale, q, sort]);
-
-  useEffect(() => {
-    if (!mountedRef.current) {
-      mountedRef.current = true;
-      return;
-    }
-    if (currentQs === lastWritten.current) return;
-    lastWritten.current = currentQs;
-    const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-    const next = currentQs ? `${basePath}/shop?${currentQs}` : `${basePath}/shop`;
+    if (!syncUrl) return;
+    const qs = serializeFilters({ selectedCats, q, sort, maxPrice, onlySale });
+    lastWrittenRef.current = qs;
     try {
-      window.history.replaceState(null, "", next);
+      const next = `${window.location.pathname}${qs ? `?${qs}` : ""}`;
+      if (`${window.location.pathname}${window.location.search}` !== next) {
+        window.history.replaceState(null, "", next);
+      }
     } catch {}
-  }, [currentQs]);
+  }, [selectedCats, maxPrice, onlySale, q, sort, syncUrl]);
+
+  // اگر آدرس از بیرون تغییر کرد (مثلاً کلیک روی دسته در منوی بالا)، فیلترها را به‌روز کن
+  const incoming = `${initial.category}|${initial.q}|${initial.sort}|${initial.maxPrice}|${initial.onSale}`;
+  useEffect(() => {
+    if (!syncUrl) return;
+    const parsed = parseInitial(initial);
+    const incomingQs = serializeFilters(parsed);
+    if (incomingQs === lastWrittenRef.current) return;
+    setSelectedCats(parsed.selectedCats);
+    setMaxPrice(parsed.maxPrice);
+    setOnlySale(parsed.onlySale);
+    setQ(parsed.q);
+    setSort(parsed.sort);
+    lastWrittenRef.current = incomingQs;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [incoming, syncUrl]);
 
   const filtered = useMemo(() => {
     const query = q.trim();

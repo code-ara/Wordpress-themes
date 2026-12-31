@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { Reveal } from "@/components/reveal";
+import { asset } from "@/lib/paths";
 
 const panels = [
   {
@@ -10,7 +11,7 @@ const panels = [
     cta: "چیدن سفره مهمان",
     ctaHover: "برو به سرو و پذیرایی",
     href: "/shop?category=serveware",
-    image: "/images/gen/blog-table.jpg",
+    image: asset("/images/gen/blog-table.jpg"),
     bg: "bg-clay text-paper",
     btnStyle: "bg-paper text-ink hover:bg-night hover:text-paper border-paper",
   },
@@ -21,7 +22,7 @@ const panels = [
     cta: "تماشای سرویس‌های چای",
     ctaHover: "ورود به اتاق چای",
     href: "/shop?category=coffee-tea",
-    image: "/images/gen/tea-set.jpg",
+    image: asset("/images/gen/tea-set.jpg"),
     bg: "bg-sage-deep text-paper",
     btnStyle: "bg-paper text-ink hover:bg-night hover:text-paper border-paper",
   },
@@ -32,7 +33,7 @@ const panels = [
     cta: "انتخاب سرامیک لالجین",
     ctaHover: "برو به سرامیک و سفال",
     href: "/shop?category=ceramic",
-    image: "/images/gen/ceramic-set.jpg",
+    image: asset("/images/gen/ceramic-set.jpg"),
     bg: "bg-paper text-ink border border-ink",
     btnStyle: "bg-ink text-paper hover:bg-clay border-ink",
   },

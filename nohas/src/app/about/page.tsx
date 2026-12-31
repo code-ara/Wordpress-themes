@@ -4,6 +4,7 @@ import { ArrowLeft, Flame, Hammer, Leaf, ShieldCheck } from "lucide-react";
 import { RugSVG } from "@/components/rug-svg";
 import { Reveal } from "@/components/reveal";
 import { faNum } from "@/lib/format";
+import { asset } from "@/lib/paths";
 
 export const metadata: Metadata = {
   title: "قصه‌ی مس و نُحاس — داستان مسی",
@@ -102,7 +103,7 @@ export default function AboutPage() {
               <div className="relative">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/gen/story-atelier.jpg"
+                  src={asset("/images/gen/story-atelier.jpg")}
                   alt="فضای کارگاه و آشپزخانه نُحاس در اصفهان"
                   className="aspect-[4/4.5] w-full border-2 border-gold/70 object-cover hard-shadow-clay"
                 />
@@ -167,7 +168,7 @@ export default function AboutPage() {
               </p>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/gen/workshop.jpg"
+                src={asset("/images/gen/workshop.jpg")}
                 alt="کارگاه مسی نُحاس"
                 loading="lazy"
                 className="mt-8 aspect-[4/3] w-full border border-ink object-cover hard-shadow-clay"

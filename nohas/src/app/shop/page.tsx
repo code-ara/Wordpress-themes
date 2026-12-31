@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { getAllProducts, getCategories } from "@/lib/queries";
-import { ShopBrowser } from "@/components/shop/shop-browser";
-
-export const dynamic = "force-dynamic";
+import { ShopClient } from "@/components/shop/shop-client";
 
 export const metadata: Metadata = {
   title: "فروشگاه وسایل آشپزخانه — ۲۴ کالای دست‌ساز",
@@ -29,13 +26,7 @@ export default async function ShopPage() {
         </div>
       </div>
 
-      <Suspense fallback={null}>
-        <ShopBrowser
-          products={products}
-          categories={categories}
-          initial={{ category: "", q: "", sort: "", maxPrice: "", onSale: "" }}
-        />
-      </Suspense>
+      <ShopClient products={products} categories={categories} />
     </div>
   );
 }

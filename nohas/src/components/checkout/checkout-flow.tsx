@@ -24,6 +24,9 @@ import {
   priceFa,
   toEnDigits,
 } from "@/lib/format";
+import { IS_STATIC, apiUrl } from "@/lib/paths";
+import { makeOrderNumber, saveLocalOrder } from "@/lib/local-orders";
+import type { OrderView } from "@/lib/queries";
 
 const PROVINCES = [
   "تهران",
@@ -123,15 +126,56 @@ export function CheckoutFlow() {
   };
 
   const submitOrder = async () => {
-    if (process.env.NEXT_PUBLIC_STATIC_DEMO === "1") {
-      setError("این نسخه‌ی نمایشی روی GitHub Pages است؛ ثبت سفارش فقط در نسخه‌ی زنده‌ی متصل به دیتابیس فعال است.");
-      return;
-    }
     setError("");
     setSubmitting(true);
     try {
       // توقف کوتاه برای حس ارتباط امن با درگاه پرداخت
       await new Promise((r) => setTimeout(r, 1000));
+
+      const shippingLabel =
+        shippingMethod === "express"
+          ? "ارسال اکسپرس ویژه (۲۴ ساعته)"
+          : "پست پیشتاز بیمه‌شده (۳ تا ۵ روز کاری)";
+
+      const buildLocalOrder = (orderNumber: string, trackingCode: string): OrderView => ({
+        orderNumber,
+        trackingCode,
+        customerName,
+        phone,
+        email,
+        province,
+        city,
+        address,
+        postalCode,
+        shippingMethod,
+        shippingLabel,
+        shippingCost,
+        paymentMethod,
+        subtotal,
+        discount: discountAmount,
+        total,
+        couponCode,
+        notes,
+        items: cart.map((i) => ({
+          slug: i.slug,
+          name: i.name,
+          price: i.price,
+          qty: i.qty,
+          image: i.image,
+          color: i.color,
+        })),
+        status: "پرداخت شده — در حال آماده‌سازی در کارگاه",
+        createdAt: new Date().toISOString(),
+      });
+
+      // حالت استاتیک (GitHub Pages): سفارش در مرورگر ثبت و نگهداری می‌شود
+      if (IS_STATIC) {
+        const { orderNumber, trackingCode } = makeOrderNumber();
+        saveLocalOrder(buildLocalOrder(orderNumber, trackingCode));
+        clearCart();
+        router.push(`/checkout/success?order=${encodeURIComponent(orderNumber)}`);
+        return;
+      }
 
       const payload = {
         customerName,
@@ -148,7 +192,7 @@ export function CheckoutFlow() {
         items: cart.map((i) => ({ slug: i.slug, qty: i.qty, color: i.color })),
       };
 
-      const res = await fetch("/api/orders", {
+      const res = await fetch(apiUrl("/api/orders"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
@@ -161,30 +205,7 @@ export function CheckoutFlow() {
       };
 
       if (res.ok && data.ok && data.orderNumber) {
-        try {
-          sessionStorage.setItem(
-            "nohas_last_order",
-            JSON.stringify({
-              orderNumber: data.orderNumber,
-              trackingCode: data.trackingCode,
-              customerName,
-              phone: faNum(phone),
-              city,
-              province,
-              address,
-              items: cart,
-              subtotal,
-              discount: discountAmount,
-              shippingCost,
-              total,
-              shippingLabel:
-                shippingMethod === "express"
-                  ? "ارسال اکسپرس ویژه (۲۴ ساعته)"
-                  : "پست پیشتاز بیمه‌شده",
-            }),
-          );
-        } catch {}
-
+        saveLocalOrder(buildLocalOrder(data.orderNumber, data.trackingCode ?? ""));
         clearCart();
         router.push(`/checkout/success?order=${encodeURIComponent(data.orderNumber)}`);
       } else {
