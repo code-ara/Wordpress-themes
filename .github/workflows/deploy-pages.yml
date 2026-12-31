@@ -1,7 +1,13 @@
 name: Deploy shops to GitHub Pages
 
-# انتشار خودکار دموی استاتیک فروشگاه «نُحاس» و صفحهٔ فهرست قالب‌ها روی GitHub Pages
-# آدرس نهایی: https://code-ara.github.io/Wordpress-themes/  و  https://code-ara.github.io/Wordpress-themes/nohas/
+# همه‌ی فروشگاه‌های مخزن را به‌صورت استاتیک می‌سازد و روی GitHub Pages منتشر می‌کند.
+# نتیجه:
+#   https://code-ara.github.io/Wordpress-themes/                    (صفحه‌ی فهرست)
+#   https://code-ara.github.io/Wordpress-themes/nohas/
+#   https://code-ara.github.io/Wordpress-themes/luna-boutique/
+#   https://code-ara.github.io/Wordpress-themes/mobile-shop/
+#   https://code-ara.github.io/Wordpress-themes/rojan-beauty-shop/
+#   https://code-ara.github.io/Wordpress-themes/alo/
 
 on:
   push:
@@ -17,19 +23,55 @@ concurrency:
   group: github-pages
   cancel-in-progress: true
 
+env:
+  NODE_VERSION: "22"
+  # پایگاه‌داده‌ی موقت برای رندر صفحات در زمان ساخت (سرویس postgres همین جاب)
+  DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/app_db
+
 jobs:
   build:
+    name: Build ${{ matrix.shop }}
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - shop: nohas
+            kind: next
+            out: nohas/out
+            db: false
+          - shop: luna-boutique
+            kind: next
+            out: luna-boutique/out
+            db: false
+          - shop: mobile-shop
+            kind: next
+            out: mobile-shop/out
+            db: true
+          - shop: rojan-beauty-shop
+            kind: next
+            out: rojan-beauty-shop/out
+            db: true
+          - shop: alo
+            kind: static
+            out: alo/deploy/out
+            db: false
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: app_db
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: nohas/package-lock.json
 
       - name: Configure GitHub Pages
         id: pages
@@ -37,44 +79,90 @@ jobs:
         with:
           enablement: true
 
-      - name: Install dependencies (nohas)
-        working-directory: nohas
+      - name: Set up Node.js
+        if: matrix.kind == 'next'
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: ${{ matrix.shop }}/package-lock.json
+
+      - name: Install dependencies (${{ matrix.shop }})
+        if: matrix.kind == 'next'
+        working-directory: ${{ matrix.shop }}
         run: npm ci
 
-      - name: Build static export (nohas)
-        working-directory: nohas
+      - name: Prepare static export (${{ matrix.shop }})
+        if: matrix.kind == 'next'
+        env:
+          REPO_ROOT: ${{ github.workspace }}
+        run: node .github/scripts/prepare-static.mjs ${{ matrix.shop }}
+
+      - name: Create database schema (${{ matrix.shop }})
+        if: matrix.db
+        working-directory: ${{ matrix.shop }}
+        run: npx drizzle-kit push --force --dialect postgresql --schema ./src/db/schema.ts --url "$DATABASE_URL"
+
+      - name: Build static export (${{ matrix.shop }})
+        if: matrix.kind == 'next'
+        working-directory: ${{ matrix.shop }}
         env:
           STATIC_EXPORT: "1"
           NEXT_PUBLIC_STATIC_EXPORT: "1"
-          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}/nohas
-          DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/app_db
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}/${{ matrix.shop }}
           NEXT_TELEMETRY_DISABLED: "1"
-        run: |
-          # API route handlers need a Node.js server; the static demo keeps everything else.
-          rm -rf src/app/api src/app/wp-json
-          npx next build
+        run: npx next build
 
-      - name: Assemble site
-        run: |
-          mkdir -p site/nohas site/assets
-          cp -r nohas/out/. site/nohas/
-          cp nohas/deploy/pages-site/index.html site/index.html
-          cp nohas/out/404.html site/404.html
-          if [ -f alo/screenshot.png ]; then cp alo/screenshot.png site/assets/alo-screenshot.png; fi
-          touch site/.nojekyll
+      - name: Build static demo (${{ matrix.shop }})
+        if: matrix.kind == 'static'
+        run: node ${{ matrix.shop }}/deploy/build-static.mjs
 
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Upload ${{ matrix.shop }} artifact
+        uses: actions/upload-artifact@v4
         with:
-          path: site
+          name: site-${{ matrix.shop }}
+          path: ${{ matrix.out }}
+          retention-days: 1
+          include-hidden-files: true
 
   deploy:
+    name: Publish GitHub Pages
     needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download shop artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Assemble site
+        run: |
+          set -euo pipefail
+          mkdir -p site
+          for dir in artifacts/site-*; do
+            shop="${dir##*/site-}"
+            mkdir -p "site/$shop"
+            cp -a "$dir"/. "site/$shop/"
+          done
+          cp deploy/landing/index.html site/index.html
+          cp deploy/landing/404.html site/404.html
+          touch site/.nojekyll
+          du -sh site/* | sort -h
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

@@ -11,10 +11,19 @@ import {
   getCategories,
   getProductBySlug,
   getProductReviews,
+  getProducts,
   getRelatedProducts,
 } from "@/lib/queries";
 
 export const dynamic = "force-dynamic";
+
+// لازم برای خروجی استاتیک (GitHub Pages): همه‌ی صفحه‌های محصول از پیش ساخته می‌شوند.
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  const { items } = await getProducts({ limit: 500 });
+  return items.map((item) => ({ slug: item.slug }));
+}
 
 export async function generateMetadata({
   params,

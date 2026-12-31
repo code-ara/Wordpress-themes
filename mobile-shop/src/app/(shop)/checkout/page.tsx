@@ -6,6 +6,7 @@ import { useState } from "react";
 import { useCart } from "@/lib/cart-context";
 import { PAYMENT_LABELS, STORE } from "@/lib/config";
 import { faDigits, formatToman } from "@/lib/format";
+import { IS_STATIC } from "@/lib/static";
 
 const provinces = [
   "تهران",
@@ -45,6 +46,7 @@ export default function CheckoutPage() {
   const [couponMessage, setCouponMessage] = useState("");
   const [error, setError] = useState("");
   const [saving, setSaving] = useState(false);
+  const [demoCode, setDemoCode] = useState("");
 
   const freeShipping = subtotal >= STORE.freeShippingThreshold;
   const shippingCost =
@@ -105,6 +107,11 @@ export default function CheckoutPage() {
         return;
       }
       clear();
+      if (IS_STATIC) {
+        setDemoCode(data.code);
+        setSaving(false);
+        return;
+      }
       router.push(`/order/${data.code}`);
     } catch {
       setError("ارتباط با سرور برقرار نشد.");
@@ -116,6 +123,29 @@ export default function CheckoutPage() {
     return (
       <div className="mx-auto max-w-7xl px-4 py-16 text-center text-sm text-ink-600/60">
         در حال آماده‌سازی اطلاعات پرداخت...
+      </div>
+    );
+  }
+
+  if (demoCode) {
+    return (
+      <div className="mx-auto max-w-3xl px-4 py-16">
+        <div className="rounded-3xl border border-ink-100 bg-white p-12 text-center">
+          <p className="text-5xl">🎉</p>
+          <h1 className="mt-5 text-xl font-extrabold text-ink-900">سفارش آزمایشی ثبت شد</h1>
+          <p className="mt-3 text-sm leading-7 text-ink-600/70">
+            کد پیگیری: <strong>{demoCode}</strong>
+            <br />
+            این نسخه روی GitHub Pages به‌صورت استاتیک اجرا می‌شود؛ سفارش‌ها فقط در مرورگر شما ذخیره
+            می‌شوند و برای ثبت واقعی، نسخه‌ی فول‌استک (Next.js + PostgreSQL) لازم است.
+          </p>
+          <Link
+            href="/products"
+            className="mt-7 inline-block rounded-2xl bg-brand-500 px-7 py-3 text-sm font-bold text-white"
+          >
+            ادامه‌ی خرید
+          </Link>
+        </div>
       </div>
     );
   }

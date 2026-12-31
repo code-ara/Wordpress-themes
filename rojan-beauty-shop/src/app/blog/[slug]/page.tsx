@@ -11,6 +11,14 @@ import { gregorianToJalali } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
 
+// لازم برای خروجی استاتیک (GitHub Pages): همه‌ی نوشته‌ها از پیش ساخته می‌شوند.
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ slug: post.slug }));
+}
+
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

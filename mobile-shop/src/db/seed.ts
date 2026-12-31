@@ -471,10 +471,15 @@ const seedReviews = [
 let seedPromise: Promise<void> | null = null;
 
 async function runSeed() {
-  const existing = await db.select({ id: products.id }).from(products).limit(1);
+  // چند ورکرِ `next build` می‌توانند هم‌زمان seed را اجرا کنند؛ قفل مشورتیِ تراکنشی
+  // باعث می‌شود فقط یکی داده‌ها را وارد کند و بقیه بعد از آن سریع رد شوند.
+  await db.transaction(async (tx) => {
+    await tx.execute(sql`select pg_advisory_xact_lock(748219302)`);
+
+  const existing = await tx.select({ id: products.id }).from(products).limit(1);
   if (existing.length > 0) return;
 
-  const insertedCategories = await db
+  const insertedCategories = await tx
     .insert(categories)
     .values(seedCategories)
     .onConflictDoNothing()
@@ -485,11 +490,11 @@ async function runSeed() {
   );
 
   if (categoryMap.size === 0) {
-    const all = await db.select().from(categories);
+    const all = await tx.select().from(categories);
     for (const category of all) categoryMap.set(category.slug, category.id);
   }
 
-  const insertedProducts = await db
+  const insertedProducts = await tx
     .insert(products)
     .values(
       seedProducts.map((product) => ({
@@ -532,10 +537,10 @@ async function runSeed() {
     .filter((row): row is NonNullable<typeof row> => row !== null);
 
   if (reviewRows.length > 0) {
-    await db.insert(reviews).values(reviewRows);
+    await tx.insert(reviews).values(reviewRows);
   }
 
-  await db
+  await tx
     .insert(coupons)
     .values([
       { code: "WELCOME10", percent: 10, minTotal: 5000000 },
@@ -544,7 +549,7 @@ async function runSeed() {
     .onConflictDoNothing();
 
   // A couple of demo orders so the admin dashboard is not empty.
-  await db.execute(sql`
+  await tx.execute(sql`
     insert into orders (code, customer_name, phone, province, city, address, postal_code,
       payment_method, shipping_method, subtotal, discount, shipping_cost, total, status, created_at)
     values
@@ -555,7 +560,7 @@ async function runSeed() {
     on conflict (code) do nothing;
   `);
 
-  const demoOrders = await db.execute<{ id: number; code: string }>(sql`
+  const demoOrders = await tx.execute<{ id: number; code: string }>(sql`
     select id, code from orders where code in ('WP-100241', 'WP-100242')
   `);
 
@@ -572,7 +577,7 @@ async function runSeed() {
           ];
 
     if (items.length === 0) continue;
-    await db.execute(sql`
+    await tx.execute(sql`
       insert into order_items (order_id, product_id, name, brand, image_url, price, quantity)
       values ${sql.join(
         items.map(
@@ -582,6 +587,7 @@ async function runSeed() {
       )}
     `);
   }
+  });
 }
 
 export async function ensureSeeded() {
