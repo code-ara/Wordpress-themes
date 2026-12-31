@@ -1,0 +1,79 @@
+name: Deploy shops to GitHub Pages
+
+# انتشار خودکار دموی استاتیک فروشگاه «لونا بوتیک» و صفحهٔ فهرست قالب‌ها روی GitHub Pages
+# آدرس نهایی: https://code-ara.github.io/Wordpress-themes/  و  https://code-ara.github.io/Wordpress-themes/luna-boutique/
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: luna-boutique/package-lock.json
+
+      - name: Configure GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Install dependencies (luna-boutique)
+        working-directory: luna-boutique
+        run: npm ci
+
+      - name: Build static export (luna-boutique)
+        working-directory: luna-boutique
+        env:
+          STATIC_EXPORT: "1"
+          NEXT_PUBLIC_STATIC_EXPORT: "1"
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}/luna-boutique
+          DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/app_db
+          NEXT_TELEMETRY_DISABLED: "1"
+        run: |
+          # API route handlers need a Node.js server; the static demo keeps everything else.
+          rm -rf src/app/api
+          npx next build
+
+      - name: Assemble site
+        run: |
+          mkdir -p site/luna-boutique
+          cp -r luna-boutique/out/. site/luna-boutique/
+          cp luna-boutique/deploy/pages-site/index.html site/index.html
+          cp luna-boutique/out/404.html site/404.html
+          touch site/.nojekyll
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
