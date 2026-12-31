@@ -16,7 +16,9 @@
  * The script is idempotent and only touches files inside the given shop folder.
  */
 import { readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 
 const shop = process.argv[2];
 if (!shop) {
@@ -119,4 +121,11 @@ for (const [rel, find, replace] of PATCHES[shop] ?? []) {
   }
   await writeFile(file, source.replace(find, replace), "utf8");
   console.log(`[prepare-static] patched ${shop}/${rel}`);
+}
+
+/* 4. optional shop-specific hook: <shop>/deploy/prepare-static.mjs (default export) */
+const hook = path.join(shopRoot, "deploy", "prepare-static.mjs");
+if (existsSync(hook)) {
+  const mod = await import(pathToFileURL(hook).href);
+  await mod.default?.({ shop, shopRoot });
 }

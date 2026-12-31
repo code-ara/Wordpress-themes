@@ -9,6 +9,7 @@ name: Deploy shops to GitHub Pages
 #   https://code-ara.github.io/Wordpress-themes/rojan-beauty-shop/
 #   https://code-ara.github.io/Wordpress-themes/alo/
 #   https://code-ara.github.io/Wordpress-themes/arad-boutique/
+#   https://code-ara.github.io/Wordpress-themes/barqam/
 
 on:
   push:
@@ -33,6 +34,7 @@ jobs:
   build:
     name: Build ${{ matrix.shop }}
     runs-on: ubuntu-latest
+    continue-on-error: ${{ matrix.shop == 'barqam' }}
     strategy:
       fail-fast: false
       matrix:
@@ -65,6 +67,10 @@ jobs:
             kind: static
             out: barghineh/deploy/out
             db: false
+          - shop: barqam
+            kind: next
+            out: barqam/out
+            db: true
     services:
       postgres:
         image: postgres:16
