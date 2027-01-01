@@ -186,7 +186,7 @@ export default function Header({ cartCount, cartTotal, wishlistCount, query, onQ
       </header>
 
       {/* mobile drawer */}
-      <div className={`fixed inset-0 z-50 lg:hidden ${mobileOpen ? "" : "pointer-events-none"}`}>
+      <div className={`fixed inset-0 z-50 overflow-hidden lg:hidden ${mobileOpen ? "" : "pointer-events-none"}`}>
         <div
           onClick={() => setMobileOpen(false)}
           className={`absolute inset-0 bg-ink-950/50 backdrop-blur-sm transition-opacity duration-300 ${mobileOpen ? "opacity-100" : "opacity-0"}`}

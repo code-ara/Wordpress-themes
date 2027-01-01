@@ -324,7 +324,7 @@ export default function Shop({ category, onCategoryChange, query, wishlist, onAd
       </div>
 
       {/* mobile filters drawer */}
-      <div className={`fixed inset-0 z-50 lg:hidden ${filtersOpen ? "" : "pointer-events-none"}`}>
+      <div className={`fixed inset-0 z-50 overflow-hidden lg:hidden ${filtersOpen ? "" : "pointer-events-none"}`}>
         <div
           onClick={() => setFiltersOpen(false)}
           className={`absolute inset-0 bg-ink-950/50 backdrop-blur-sm transition-opacity duration-300 ${filtersOpen ? "opacity-100" : "opacity-0"}`}

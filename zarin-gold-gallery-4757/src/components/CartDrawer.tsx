@@ -23,7 +23,7 @@ export default function CartDrawer({ open, items, onClose, onUpdateQty, onRemove
   const remaining = FREE_SHIPPING - subtotal;
 
   return (
-    <div className={`fixed inset-0 z-[70] ${open ? "" : "pointer-events-none"}`}>
+    <div className={`fixed inset-0 z-[70] overflow-hidden ${open ? "" : "pointer-events-none"}`}>
       <div
         onClick={onClose}
         className={`absolute inset-0 bg-ink-950/55 backdrop-blur-sm transition-opacity duration-300 ${open ? "opacity-100" : "opacity-0"}`}
