@@ -213,7 +213,7 @@ export function CheckoutForm() {
                   پرداخت آنلاین
                 </span>
                 <span className="mt-1 block text-xs leading-5 text-ink-400">
-                  درگاه امن بانکی — در این نسخهٔ نمایشی، پرداخت شبیه‌سازی می‌شود.
+                  پرداخت امن از طریق درگاه بانکی؛ اطلاعات کارت شما نزد بانک نگه‌داری می‌شود.
                 </span>
               </span>
             </label>

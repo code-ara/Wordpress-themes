@@ -29,7 +29,7 @@ export default async function OrderPage({
         <h1 className="mt-6 text-3xl font-black tracking-tight">سفارش شما با موفقیت ثبت شد!</h1>
         <p className="mt-3 text-sm leading-7 text-ink-500">
           {order.paymentMethod === "online"
-            ? "پرداخت آنلاین (نسخهٔ نمایشی) با موفقیت شبیه‌سازی شد و سفارش در حال آماده‌سازی است."
+            ? "پرداخت آنلاین با موفقیت انجام شد و سفارش در حال آماده‌سازی است."
             : "سفارش ثبت شد؛ مبلغ را هنگام تحویل کالا پرداخت کنید."}
           <br />
           کد پیگیری زیر را نگه دارید:

@@ -11,15 +11,19 @@ import type { ProductData } from "@/lib/types";
 import { discountPercent, formatPrice, formatToman } from "@/lib/utils";
 
 function useCountdown(target: Date) {
-  const [now, setNow] = useState(() => Date.now());
+  // The countdown must render the same markup on the prerendered page and in the
+  // browser (otherwise React reports a hydration mismatch), so the clock starts
+  // after mount and the placeholder is a neutral 00:00:00.
+  const [now, setNow] = useState<number | null>(null);
 
   useEffect(() => {
+    setNow(Date.now());
     const id = window.setInterval(() => setNow(Date.now()), 1000);
     return () => window.clearInterval(id);
   }, []);
 
   return useMemo(() => {
-    const diff = Math.max(0, target.getTime() - now);
+    const diff = now === null ? 0 : Math.max(0, target.getTime() - now);
     const hours = Math.floor(diff / 3600000);
     const minutes = Math.floor((diff % 3600000) / 60000);
     const seconds = Math.floor((diff % 60000) / 1000);

@@ -47,7 +47,7 @@ export default function Header({ cartCount, cartTotal, wishlistCount, query, onQ
         }`}
       >
         {/* main row */}
-        <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:gap-6 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl items-center gap-2 px-3 py-3 sm:gap-6 sm:px-6 lg:px-8">
           {/* mobile menu btn */}
           <button
             onClick={() => setMobileOpen(true)}
@@ -58,16 +58,16 @@ export default function Header({ cartCount, cartTotal, wishlistCount, query, onQ
           </button>
 
           {/* logo */}
-          <a href="#" className="flex shrink-0 items-center gap-3" onClick={(e) => e.preventDefault()}>
+          <a href="#" className="flex shrink-0 items-center gap-2 sm:gap-3" onClick={(e) => e.preventDefault()}>
             <span className="relative grid h-12 w-12 place-items-center overflow-hidden rounded-2xl bg-gradient-to-br from-gold-300 via-gold-500 to-gold-700 text-ink-950 shadow-lg shadow-gold-500/30">
               <Gem className="h-6 w-6" strokeWidth={1.8} />
               <span className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/30 to-transparent" />
             </span>
             <span className="leading-tight">
-              <span className="block text-xl font-black tracking-tight text-ink-900 sm:text-2xl">
+              <span className="block text-lg font-black tracking-tight text-ink-900 sm:text-2xl">
                 طلای <span className="text-gold-gradient">زرّین</span>
               </span>
-              <span className="block font-display text-[10px] tracking-[0.42em] text-ink-500">ZARIN GOLD GALLERY</span>
+              <span className="hidden font-display text-[10px] tracking-[0.42em] text-ink-500 sm:block">ZARIN GOLD GALLERY</span>
             </span>
           </a>
 

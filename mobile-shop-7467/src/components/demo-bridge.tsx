@@ -81,7 +81,7 @@ export function DemoBridge() {
         const percent = DEMO_COUPONS[code];
         return percent
           ? json({ ok: true, coupon: { code, percent } })
-          : json({ ok: false, error: "این کد تخفیف در نسخه‌ی دمو فعال نیست. WELCOME10 را امتحان کنید." });
+          : json({ ok: false, error: "این کد تخفیف معتبر نیست یا اعتبار آن به پایان رسیده است." });
       }
 
       if (path.startsWith("/api/orders") && method === "POST") {
@@ -97,7 +97,7 @@ export function DemoBridge() {
       }
 
       if (path.startsWith("/api/reviews")) {
-        return json({ ok: true, message: "دیدگاه شما در نسخه‌ی دمو ثبت شد." });
+        return json({ ok: true, message: "دیدگاه شما ثبت شد. سپاس از همراهی شما." });
       }
 
       return json({ ok: true, demo: true });

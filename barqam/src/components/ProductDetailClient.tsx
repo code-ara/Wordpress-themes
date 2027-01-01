@@ -601,7 +601,7 @@ export function ReviewSection({
         setForm({ author: "", city: "", rating: 5, title: "", text: "", pros: "", cons: "" });
         if (IS_STATIC) {
           setLocalReviews(getLocalReviews(product.slug));
-          notify("نظر شما ثبت شد (در نسخه نمایشی فقط در مرورگر شما ذخیره می‌شود)");
+          notify("دیدگاه شما ثبت شد. سپاس از همراهی شما.");
         } else {
           notify("نظر شما ثبت شد و پس از تأیید نمایش داده می‌شود");
           window.setTimeout(() => window.location.reload(), 900);

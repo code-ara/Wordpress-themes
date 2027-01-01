@@ -50,7 +50,7 @@ export function DemoBridge() {
         const coupon = DEMO_COUPONS[code];
         return coupon
           ? json({ ok: true, coupon: { code, ...coupon } })
-          : json({ ok: false, message: "این کد در نسخه‌ی دمو فعال نیست. ROJAN10 را امتحان کنید." });
+          : json({ ok: false, message: "این کد تخفیف معتبر نیست یا اعتبار آن به پایان رسیده است." });
       }
 
       if (path.startsWith("/api/orders")) {

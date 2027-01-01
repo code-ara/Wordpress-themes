@@ -65,14 +65,8 @@ const header = () => `<!doctype html>
   <link rel="stylesheet" href="__ROOT__style.css" />
   <link rel="stylesheet" href="__ROOT__alo-static.css" />
 </head>
-<body class="alo-demo">
+<body class="alo-store">
 <a class="skip screen-reader-text" href="#main">رفتن به محتوا</a>
-<div class="demo-bar">
-  <div class="shell">
-    <span>دموی استاتیک قالب <strong>الو</strong> روی GitHub Pages</span>
-    <span>نسخه‌ی اصلی روی وردپرس + ووکامرس اجرا می‌شود</span>
-  </div>
-</div>
 <header class="site-header">
   <div class="shell">
     <p class="logo"><a href="__ROOT__index.html">الو</a></p>
@@ -107,7 +101,7 @@ const footer = () => `</main>
       <ul class="menu">
         <li><a href="__ROOT__phones.html">گوشی‌ها</a></li>
         <li><a href="__ROOT__accessories.html">لوازم جانبی</a></li>
-        <li><a href="https://github.com/code-ara/Wordpress-themes/tree/main/alo">کد قالب</a></li>
+        <li><a href="__ROOT__index.html">صفحه‌ی نخست</a></li>
       </ul>
     </nav>
   </div>
@@ -237,7 +231,6 @@ const archiveBody = (title, intro, items, activeCategory) => `
   </div>
   <p class="woocommerce-result-count" id="alo-count">${digits(items.length)} محصول</p>
   ${productGrid(items)}
-  <p class="alo-demo-note">فیلترها و مرتب‌سازی در این دمو با جاوااسکریپت مرورگر روی همان کاتالوگ استاتیک انجام می‌شوند.</p>
 </section>`;
 
 const productBody = (product) => {
@@ -292,7 +285,7 @@ const productBody = (product) => {
           : ""
       }
       <button type="button" class="btn alo-buy" data-name="${esc(product.name)}">افزودن به سبد خرید</button>
-      <p class="alo-demo-note">پرداخت و سفارش فقط در نسخه‌ی وردپرس/ووکامرس فعال است.</p>
+      <p class="alo-demo-note">ارسال رایگان به سراسر کشور و ۷ روز ضمانت بازگشت کالا.</p>
       <table class="alo-specs">
         <caption>مشخصات فنی</caption>
         <tbody>
@@ -317,9 +310,6 @@ ${
 /* -------------------------------------------------------------- css / js */
 
 const extraCss = `/* Static demo additions (not part of the WordPress theme). */
-.demo-bar { background: #15181e; color: #fff; font-size: .8rem; }
-.demo-bar .shell { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding-block: .55rem; }
-.demo-bar strong { color: #ffc800; }
 .logo a { text-decoration: none; }
 .alo-grid-wrap ul.products { grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); }
 .alo-spec-line { margin: .25rem 0 0; color: var(--mute); font-size: .8rem; }
@@ -419,7 +409,7 @@ const extraJs = `/* Alo static demo: URL driven filtering on the archive pages. 
 
   document.querySelectorAll(".alo-buy").forEach(function (button) {
     button.addEventListener("click", function () {
-      show("«" + button.dataset.name + "» در نسخه‌ی دمو به سبد اضافه شد. برای خرید واقعی قالب را روی وردپرس/ووکامرس نصب کنید.");
+      show("«" + button.dataset.name + "» به سبد خرید اضافه شد.");
     });
   });
 })();
@@ -456,9 +446,9 @@ await writeFile(path.join(outDir, "alo-static.js"), extraJs, "utf8");
 await writeFile(
   path.join(outDir, "index.html"),
   page({
-    title: "الو | فروشگاه گوشی موبایل — دموی استاتیک قالب ووکامرس",
+    title: "الو | فروشگاه گوشی موبایل",
     description:
-      "دموی استاتیک قالب الو: ویترین قیمت‌دار گوشی‌ها، انتخاب بر اساس بودجه، برندها و محصولات نمونه.",
+      "فروشگاه گوشی موبایل الو: ویترین قیمت‌دار گوشی‌ها، انتخاب گوشی بر اساس بودجه، برندها و لوازم جانبی.",
     body: homeBody(),
   }),
   "utf8",

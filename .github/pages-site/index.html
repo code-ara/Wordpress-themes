@@ -3,329 +3,281 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>فروشگاه‌های CodeAra — 19 سایت زنده روی GitHub Pages</title>
-  <meta name="description" content="همه‌ی 19 فروشگاه مخزن Wordpress-themes روی GitHub Pages: فروشگاه‌های Next.js، گالری‌های طلا، بوتیک‌ها و قالب‌های ووکامرس." />
+  <title>فروشگاه‌های CodeAra</title>
+  <meta name="description" content="فهرست فروشگاه‌های اینترنتی CodeAra: پوشاک، طلا و جواهر، دیجیتال، لوازم خانگی، آرایشی و بهداشتی و تجهیزات پزشکی." />
+  <meta name="theme-color" content="#171511" />
+  <link rel="stylesheet" href="./nohas/fonts/fonts.css" />
   <style>
-    :root { --paper:#f3ede2; --paper2:#eae2d3; --ink:#211e1a; --soft:#5e564b; --clay:#b45032; --night:#171511; --gold:#c99a45; }
+    :root { --paper:#f3ede2; --paper2:#eae2d3; --ink:#211e1a; --soft:#5e564b; --clay:#b45032; --gold:#c99a45; }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--paper); color:var(--ink); font-family:Vazirmatn, Tahoma, system-ui, sans-serif; line-height:1.85; }
-    .wrap { max-width:1240px; margin:0 auto; }
-    header.hero { background:var(--night); color:var(--paper); padding:72px 24px 60px; }
-    .eyebrow { color:var(--gold); font-size:12px; font-weight:700; letter-spacing:.2em; margin:0 0 14px; }
-    h1 { font-size:clamp(2rem, 5vw, 3.8rem); line-height:1.18; margin:0 0 18px; font-weight:800; }
-    header.hero p { color:rgba(243,237,226,.78); max-width:820px; font-size:15px; margin:0; }
-    .stats { display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
-    .stat { border:1px solid rgba(243,237,226,.28); padding:8px 14px; font-size:12px; }
-    .stat b { color:var(--gold); }
-    .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(290px, 1fr)); gap:26px; padding:52px 24px 40px; }
-    .card { background:var(--paper); border:1px solid var(--ink); box-shadow:6px 6px 0 0 var(--ink); display:flex; flex-direction:column; }
-    .card:hover { transform:translateY(-3px); transition:transform .2s; }
-    .thumb { display:flex; align-items:center; justify-content:center; aspect-ratio:16/9; border-bottom:1px solid var(--ink); font-size:3rem; text-decoration:none; }
-    .body { padding:20px 20px 22px; display:flex; flex-direction:column; flex:1; }
-    .tag { display:inline-block; font-size:10.5px; font-weight:700; padding:3px 9px; border:1px solid var(--ink); background:var(--paper2); margin-bottom:10px; width:max-content; }
-    h2 { margin:0 0 4px; font-size:1.45rem; font-weight:800; }
-    .en { font-size:11.5px; color:var(--soft); margin:0 0 6px; text-align:right; }
-    .kind { font-size:11px; font-weight:700; color:var(--clay); margin:0 0 10px; direction:ltr; text-align:right; }
+    .wrap { max-width:1240px; margin:0 auto; padding-inline:20px; }
+    header.hero { background:#171511; color:var(--paper); padding:clamp(40px,7vw,72px) 0 clamp(32px,5vw,56px); }
+    .eyebrow { color:var(--gold); font-size:11.5px; font-weight:700; letter-spacing:.18em; margin:0 0 12px; }
+    h1 { font-size:clamp(1.6rem, 4.6vw, 3.1rem); line-height:1.25; margin:0 0 16px; font-weight:800; }
+    header.hero p.lead { color:rgba(243,237,226,.78); max-width:60ch; font-size:clamp(13px,2.4vw,15px); margin:0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap:22px; padding:clamp(28px,5vw,52px) 0 40px; }
+    .card { background:var(--paper); border:1px solid var(--ink); box-shadow:5px 5px 0 0 var(--ink); display:flex; flex-direction:column; transition:transform .2s ease; }
+    .card:hover { transform:translateY(-3px); }
+    .thumb { display:flex; align-items:center; justify-content:center; aspect-ratio:16/9; border-bottom:1px solid var(--ink); font-size:clamp(2rem,7vw,3rem); text-decoration:none; }
+    .body { padding:18px 18px 20px; display:flex; flex-direction:column; flex:1; }
+    .tag { display:inline-block; font-size:10.5px; font-weight:700; padding:2px 9px; border:1px solid var(--ink); background:var(--paper2); margin-bottom:10px; width:max-content; }
+    h2 { margin:0 0 4px; font-size:clamp(1.15rem,3vw,1.4rem); font-weight:800; }
+    .en { font-size:11.5px; color:var(--soft); margin:0 0 10px; text-align:right; }
     .desc { font-size:12.5px; color:var(--soft); margin:0 0 16px; flex:1; }
-    .actions { display:flex; gap:8px; flex-wrap:wrap; }
-    .btn { display:inline-block; padding:10px 16px; border:1px solid var(--ink); font-size:12px; font-weight:700; text-decoration:none; color:var(--ink); background:var(--paper); }
-    .btn.primary { background:var(--clay); color:var(--paper); }
-    .btn.primary:hover { background:var(--ink); }
-    .btn:hover { background:var(--paper2); }
-    footer { border-top:1px solid var(--ink); padding:22px 24px; font-size:12px; color:var(--soft); text-align:center; }
-    footer a { color:var(--clay); }
-    .note { margin:0 24px 56px; border:1px dashed var(--soft); padding:16px 18px; font-size:12.5px; color:var(--soft); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:10px 18px; border:1px solid var(--ink); font-size:12.5px; font-weight:700; text-decoration:none; color:var(--paper); background:var(--clay); }
+    .btn:hover { background:var(--ink); }
+    footer { border-top:1px solid var(--ink); padding:20px 0; font-size:12px; color:var(--soft); text-align:center; }
+    @media (max-width:420px) {
+      .card { box-shadow:4px 4px 0 0 var(--ink); }
+      .body { padding:14px 14px 16px; }
+    }
   </style>
 </head>
 <body>
   <header class="hero">
     <div class="wrap">
-      <p class="eyebrow">CODEARA • WORDPRESS THEMES • GITHUB PAGES</p>
-      <h1>هر 19 فروشگاه این مخزن، زنده روی GitHub Pages</h1>
-      <p>هر پوشه‌ی فروشگاه با GitHub Actions به یک خروجی استاتیک تبدیل می‌شود و زیر دامنه‌ی خودش منتشر می‌شود. فروشگاه‌های Next.js در زمان ساخت از PostgreSQL داده می‌گیرند، اپ Vite به یک فایل تک‌صفحه‌ای تبدیل می‌شود و از قالب‌های وردپرس دموی استاتیک ساخته می‌شود؛ فایل‌های اصلی قالب‌های وردپرس دست‌نخورده می‌مانند.</p>
-      <div class="stats">
-        <span class="stat"><b>19</b> سایت منتشرشده</span>
-        <span class="stat">ماتریس ساخت موازی در <b>GitHub Actions</b></span>
-        <span class="stat">فهرست ماشین‌خوان: <a href="./shops.json" style="color:var(--gold)">shops.json</a></span>
-      </div>
+      <p class="eyebrow">CODEARA</p>
+      <h1>فروشگاه‌های اینترنتی ما</h1>
+      <p class="lead">از پوشاک و طلا و جواهر تا دیجیتال، لوازم خانگی و تجهیزات پزشکی؛ یکی از فروشگاه‌های زیر را انتخاب کنید و از ویترین، صفحه‌ی محصول و سبد خرید آن دیدن کنید.</p>
     </div>
   </header>
 
-  <main class="wrap grid">
+  <main class="wrap">
+    <div class="grid">
     <article class="card">
-      <a class="thumb" href="./nohas/" style="--accent:#b45032;background:linear-gradient(135deg,#b450321f,#b4503255)"><span aria-hidden="true">🥘</span></a>
+      <a class="thumb" href="./nohas/" style="background:linear-gradient(135deg,#b450321f,#b4503255)" aria-hidden="true" tabindex="-1"><span>🥘</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">فروشگاه</span>
         <h2>نُحاس</h2>
-        <p class="en" dir="ltr">nohas — kitchenware</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">ظروف مسی دست‌کوب، سرامیک لالجین، چاقوی دمشق و چوب گردو؛ سبد خرید و سفارش در مرورگر.</p>
+        <p class="en" dir="ltr">Nohas — Kitchenware</p>
+        <p class="desc">ظروف مسی دست‌کوب اصفهان، سرامیک لالجین، چاقوی دمشق زنجان و سرویس‌های چوب گردو.</p>
         <div class="actions">
-          <a class="btn primary" href="./nohas/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/nohas">کد منبع</a>
+          <a class="btn primary" href="./nohas/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./luna-boutique/" style="--accent:#566448;background:linear-gradient(135deg,#5664481f,#56644855)"><span aria-hidden="true">👗</span></a>
+      <a class="thumb" href="./luna-boutique/" style="background:linear-gradient(135deg,#5664481f,#56644855)" aria-hidden="true" tabindex="-1"><span>👗</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">پوشاک</span>
         <h2>لونا بوتیک</h2>
-        <p class="en" dir="ltr">luna-boutique — fashion</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">بوتیک پوشاک زنانه با کالکشن لینن، انتخاب سایز و رنگ و علاقه‌مندی‌ها.</p>
+        <p class="en" dir="ltr">Luna Boutique — Fashion</p>
+        <p class="desc">کالکشن لینن و پوشاک روزمره‌ی زنانه با انتخاب سایز و رنگ.</p>
         <div class="actions">
-          <a class="btn primary" href="./luna-boutique/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/luna-boutique">کد منبع</a>
+          <a class="btn primary" href="./luna-boutique/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./mobile-shop-7467/" style="--accent:#1d4e89;background:linear-gradient(135deg,#1d4e891f,#1d4e8955)"><span aria-hidden="true">📱</span></a>
+      <a class="thumb" href="./mobile-shop-7467/" style="background:linear-gradient(135deg,#1d4e891f,#1d4e8955)" aria-hidden="true" tabindex="-1"><span>📱</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">دیجیتال</span>
         <h2>موبایل‌شاپ</h2>
-        <p class="en" dir="ltr">mobile-shop-7467 — phones</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">فروشگاه گوشی و لوازم جانبی با مقایسه‌ی مشخصات و تسویه‌حساب.</p>
+        <p class="en" dir="ltr">Mobile Shop — Phones</p>
+        <p class="desc">گوشی موبایل و لوازم جانبی با مقایسه‌ی مشخصات و صفحه‌ی محصول کامل.</p>
         <div class="actions">
-          <a class="btn primary" href="./mobile-shop-7467/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/mobile-shop-7467">کد منبع</a>
+          <a class="btn primary" href="./mobile-shop-7467/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./rojan-beauty-6676/" style="--accent:#8e2f5d;background:linear-gradient(135deg,#8e2f5d1f,#8e2f5d55)"><span aria-hidden="true">💄</span></a>
+      <a class="thumb" href="./rojan-beauty-6676/" style="background:linear-gradient(135deg,#8e2f5d1f,#8e2f5d55)" aria-hidden="true" tabindex="-1"><span>💄</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">آرایشی و بهداشتی</span>
         <h2>رُژان بیوتی</h2>
-        <p class="en" dir="ltr">rojan-beauty-6676 — cosmetics</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">لوازم آرایشی و بهداشتی با مجله، انتخاب شید و تسویه‌حساب سه‌مرحله‌ای.</p>
+        <p class="en" dir="ltr">Rojan Beauty — Cosmetics</p>
+        <p class="desc">لوازم آرایشی و بهداشتی اصل با انتخاب شید، مجله و تسویه‌حساب.</p>
         <div class="actions">
-          <a class="btn primary" href="./rojan-beauty-6676/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/rojan-beauty-6676">کد منبع</a>
+          <a class="btn primary" href="./rojan-beauty-6676/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./barqam/" style="--accent:#0f766e;background:linear-gradient(135deg,#0f766e1f,#0f766e55)"><span aria-hidden="true">🔌</span></a>
+      <a class="thumb" href="./barqam/" style="background:linear-gradient(135deg,#0f766e1f,#0f766e55)" aria-hidden="true" tabindex="-1"><span>🔌</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">لوازم خانگی</span>
         <h2>بَرقام</h2>
-        <p class="en" dir="ltr">barqam — home appliances</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">فروشگاه اینترنتی لوازم خانگی و برقی با کاتالوگ کامل و سبد خرید.</p>
+        <p class="en" dir="ltr">Barqam — Home Appliances</p>
+        <p class="desc">لوازم خانگی و برقی با کاتالوگ کامل، مقایسه و صفحه‌ی محصول.</p>
         <div class="actions">
-          <a class="btn primary" href="./barqam/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/barqam">کد منبع</a>
+          <a class="btn primary" href="./barqam/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./arad-boutique/" style="--accent:#3f3f46;background:linear-gradient(135deg,#3f3f461f,#3f3f4655)"><span aria-hidden="true">🧥</span></a>
+      <a class="thumb" href="./arad-boutique/" style="background:linear-gradient(135deg,#3f3f461f,#3f3f4655)" aria-hidden="true" tabindex="-1"><span>🧥</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">پوشاک مردانه</span>
         <h2>بوتیک آراد</h2>
-        <p class="en" dir="ltr">arad-boutique — menswear</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">بوتیک مردانه با کالکشن رسمی و روزمره، صفحه‌ی محصول و تسویه‌حساب.</p>
+        <p class="en" dir="ltr">Arad Boutique — Menswear</p>
+        <p class="desc">بوتیک مردانه با کالکشن رسمی و روزمره.</p>
         <div class="actions">
-          <a class="btn primary" href="./arad-boutique/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/arad-boutique">کد منبع</a>
+          <a class="btn primary" href="./arad-boutique/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./rad-boutique-6372/" style="--accent:#7c2d12;background:linear-gradient(135deg,#7c2d121f,#7c2d1255)"><span aria-hidden="true">👔</span></a>
+      <a class="thumb" href="./rad-boutique-6372/" style="background:linear-gradient(135deg,#7c2d121f,#7c2d1255)" aria-hidden="true" tabindex="-1"><span>👔</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">پوشاک مردانه</span>
         <h2>راد بوتیک</h2>
-        <p class="en" dir="ltr">rad-boutique-6372 — menswear</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">بوتیک مردانه‌ی راد با ویترین محصولات، سبد خرید و سفارش نمایشی.</p>
+        <p class="en" dir="ltr">Rad Boutique — Menswear</p>
+        <p class="desc">بوتیک مردانه‌ی راد با ویترین، دسته‌بندی و صفحه‌ی محصول.</p>
         <div class="actions">
-          <a class="btn primary" href="./rad-boutique-6372/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/rad-boutique-6372">کد منبع</a>
+          <a class="btn primary" href="./rad-boutique-6372/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./aria-gold-gallery-9154/" style="--accent:#a16207;background:linear-gradient(135deg,#a162071f,#a1620755)"><span aria-hidden="true">💎</span></a>
+      <a class="thumb" href="./aria-gold-gallery-9154/" style="background:linear-gradient(135deg,#a162071f,#a1620755)" aria-hidden="true" tabindex="-1"><span>💎</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">طلا و جواهر</span>
         <h2>طلای آریا</h2>
-        <p class="en" dir="ltr">aria-gold-gallery-9154 — gold gallery</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">گالری طلا با قیمت‌گذاری لحظه‌ای بر پایه‌ی نرخ طلا، وزن و اجرت.</p>
+        <p class="en" dir="ltr">Aria Gold Gallery — Gold</p>
+        <p class="desc">گالری طلا با قیمت‌گذاری بر پایه‌ی نرخ روز، وزن و اجرت.</p>
         <div class="actions">
-          <a class="btn primary" href="./aria-gold-gallery-9154/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/aria-gold-gallery-9154">کد منبع</a>
+          <a class="btn primary" href="./aria-gold-gallery-9154/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./mobileshop-9771/" style="--accent:#0e7490;background:linear-gradient(135deg,#0e74901f,#0e749055)"><span aria-hidden="true">📲</span></a>
+      <a class="thumb" href="./mobileshop-9771/" style="background:linear-gradient(135deg,#0e74901f,#0e749055)" aria-hidden="true" tabindex="-1"><span>📲</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
-        <h2>موبایل‌شاپ ۹۷۷۱</h2>
-        <p class="en" dir="ltr">mobileshop-9771 — phones</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">فروشگاه موبایل با دسته‌بندی، جستجو، سبد خرید و سفارش نمایشی.</p>
+        <span class="tag">دیجیتال</span>
+        <h2>موبایل‌شاپ</h2>
+        <p class="en" dir="ltr">Mobileshop — Phones</p>
+        <p class="desc">فروشگاه موبایل با دسته‌بندی، جستجو و صفحه‌ی محصول.</p>
         <div class="actions">
-          <a class="btn primary" href="./mobileshop-9771/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/mobileshop-9771">کد منبع</a>
+          <a class="btn primary" href="./mobileshop-9771/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./mobileshop-fa-3952/" style="--accent:#1e40af;background:linear-gradient(135deg,#1e40af1f,#1e40af55)"><span aria-hidden="true">📞</span></a>
+      <a class="thumb" href="./mobileshop-fa-3952/" style="background:linear-gradient(135deg,#1e40af1f,#1e40af55)" aria-hidden="true" tabindex="-1"><span>📞</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
-        <h2>موبایل‌شاپ فارسی</h2>
-        <p class="en" dir="ltr">mobileshop-fa-3952 — phones</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">نسخه‌ی فارسی فروشگاه موبایل با فهرست محصولات و تسویه‌حساب.</p>
+        <span class="tag">دیجیتال</span>
+        <h2>موبایل‌شاپ</h2>
+        <p class="en" dir="ltr">Mobileshop — Phones</p>
+        <p class="desc">فروشگاه موبایل با فهرست کامل محصولات و سبد خرید.</p>
         <div class="actions">
-          <a class="btn primary" href="./mobileshop-fa-3952/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/mobileshop-fa-3952">کد منبع</a>
+          <a class="btn primary" href="./mobileshop-fa-3952/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./tebkala-medical-2837/" style="--accent:#047857;background:linear-gradient(135deg,#0478571f,#04785755)"><span aria-hidden="true">🩺</span></a>
+      <a class="thumb" href="./tebkala-medical-2837/" style="background:linear-gradient(135deg,#0478571f,#04785755)" aria-hidden="true" tabindex="-1"><span>🩺</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
-        <h2>طب‌کالا (تجهیزات پزشکی)</h2>
-        <p class="en" dir="ltr">tebkala-medical-2837 — medical supplies</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">تجهیزات و ملزومات پزشکی با دسته‌بندی، مجله و پیگیری سفارش.</p>
+        <span class="tag">تجهیزات پزشکی</span>
+        <h2>طب‌کالا</h2>
+        <p class="en" dir="ltr">Tebkala — Medical Equipment</p>
+        <p class="desc">تجهیزات و ملزومات پزشکی با دسته‌بندی، مجله و صفحه‌ی محصول.</p>
         <div class="actions">
-          <a class="btn primary" href="./tebkala-medical-2837/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/tebkala-medical-2837">کد منبع</a>
+          <a class="btn primary" href="./tebkala-medical-2837/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./tebkala-pazhkeshi-3813/" style="--accent:#0f766e;background:linear-gradient(135deg,#0f766e1f,#0f766e55)"><span aria-hidden="true">💉</span></a>
+      <a class="thumb" href="./tebkala-pazhkeshi-3813/" style="background:linear-gradient(135deg,#0f766e1f,#0f766e55)" aria-hidden="true" tabindex="-1"><span>💉</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
-        <h2>طب‌کالا (پزشکی)</h2>
-        <p class="en" dir="ltr">tebkala-pazhkeshi-3813 — medical store</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">فروشگاه تجهیزات پزشکی با گارانتی، مجله، پرسش‌های متداول و تماس.</p>
+        <span class="tag">تجهیزات پزشکی</span>
+        <h2>طب‌کالا</h2>
+        <p class="en" dir="ltr">Tebkala — Medical Store</p>
+        <p class="desc">فروشگاه تجهیزات پزشکی با گارانتی، مجله و پرسش‌های متداول.</p>
         <div class="actions">
-          <a class="btn primary" href="./tebkala-pazhkeshi-3813/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/tebkala-pazhkeshi-3813">کد منبع</a>
+          <a class="btn primary" href="./tebkala-pazhkeshi-3813/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./zhav-atelier-8729/" style="--accent:#4c1d95;background:linear-gradient(135deg,#4c1d951f,#4c1d9555)"><span aria-hidden="true">✂️</span></a>
+      <a class="thumb" href="./zhav-atelier-8729/" style="background:linear-gradient(135deg,#4c1d951f,#4c1d9555)" aria-hidden="true" tabindex="-1"><span>✂️</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">پوشاک</span>
         <h2>ژاو آتلیه</h2>
-        <p class="en" dir="ltr">zhav-atelier-8729 — atelier</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">آتلیه‌ی پوشاک با کالکشن منتخب، سبد خرید و فرم سفارش.</p>
+        <p class="en" dir="ltr">Zhav Atelier — Clothing</p>
+        <p class="desc">آتلیه‌ی پوشاک با کالکشن منتخب و صفحه‌ی محصول.</p>
         <div class="actions">
-          <a class="btn primary" href="./zhav-atelier-8729/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/zhav-atelier-8729">کد منبع</a>
+          <a class="btn primary" href="./zhav-atelier-8729/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./negineh-gold-atelier-8998/" style="--accent:#92400e;background:linear-gradient(135deg,#92400e1f,#92400e55)"><span aria-hidden="true">💍</span></a>
+      <a class="thumb" href="./negineh-gold-atelier-8998/" style="background:linear-gradient(135deg,#92400e1f,#92400e55)" aria-hidden="true" tabindex="-1"><span>💍</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">طلا و جواهر</span>
         <h2>نگینه گلد</h2>
-        <p class="en" dir="ltr">negineh-gold-atelier-8998 — jewelry</p>
-        <p class="kind">Next.js + PostgreSQL</p>
-        <p class="desc">گالری جواهرات نگینه با نرخ طلا، مجله و فرم تماس.</p>
+        <p class="en" dir="ltr">Negineh Gold Atelier — Jewelry</p>
+        <p class="desc">گالری جواهرات با نرخ طلا، مجله و صفحه‌ی محصول.</p>
         <div class="actions">
-          <a class="btn primary" href="./negineh-gold-atelier-8998/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/negineh-gold-atelier-8998">کد منبع</a>
+          <a class="btn primary" href="./negineh-gold-atelier-8998/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./zarin-gold-gallery-4757/" style="--accent:#b45309;background:linear-gradient(135deg,#b453091f,#b4530955)"><span aria-hidden="true">🏅</span></a>
+      <a class="thumb" href="./zarin-gold-gallery-4757/" style="background:linear-gradient(135deg,#b453091f,#b4530955)" aria-hidden="true" tabindex="-1"><span>🏅</span></a>
       <div class="body">
-        <span class="tag">دموی زنده</span>
+        <span class="tag">طلا و جواهر</span>
         <h2>گالری زرین</h2>
-        <p class="en" dir="ltr">zarin-gold-gallery-4757 — gold gallery</p>
-        <p class="kind">Vite + React</p>
-        <p class="desc">گالری طلا با ویترین محصولات، فیلتر دسته‌بندی و جزئیات کالا.</p>
+        <p class="en" dir="ltr">Zarin Gold Gallery — Gold</p>
+        <p class="desc">گالری طلا با ویترین، فیلتر دسته‌بندی و جزئیات کالا.</p>
         <div class="actions">
-          <a class="btn primary" href="./zarin-gold-gallery-4757/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/zarin-gold-gallery-4757">کد منبع</a>
+          <a class="btn primary" href="./zarin-gold-gallery-4757/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./alo/" style="--accent:#ffc800;background:linear-gradient(135deg,#ffc8001f,#ffc80055)"><span aria-hidden="true">📶</span></a>
+      <a class="thumb" href="./alo/" style="background:linear-gradient(135deg,#b8860b1f,#b8860b55)" aria-hidden="true" tabindex="-1"><span>📶</span></a>
       <div class="body">
-        <span class="tag">دموی استاتیک قالب وردپرس</span>
-        <h2>الو (Alo)</h2>
-        <p class="en" dir="ltr">alo — WooCommerce theme</p>
-        <p class="kind">WordPress / WooCommerce</p>
-        <p class="desc">قالب فروشگاهی موبایل با ویترین قیمت‌دار و انتخاب گوشی بر اساس بودجه.</p>
+        <span class="tag">دیجیتال</span>
+        <h2>الو</h2>
+        <p class="en" dir="ltr">Alo — Mobile Store</p>
+        <p class="desc">فروشگاه موبایل با ویترین قیمت‌دار و انتخاب گوشی بر اساس بودجه.</p>
         <div class="actions">
-          <a class="btn primary" href="./alo/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/alo">کد منبع</a>
+          <a class="btn primary" href="./alo/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./barghineh/" style="--accent:#0ea5e9;background:linear-gradient(135deg,#0ea5e91f,#0ea5e955)"><span aria-hidden="true">🔋</span></a>
+      <a class="thumb" href="./barghineh/" style="background:linear-gradient(135deg,#0ea5e91f,#0ea5e955)" aria-hidden="true" tabindex="-1"><span>🔋</span></a>
       <div class="body">
-        <span class="tag">دموی استاتیک قالب وردپرس</span>
+        <span class="tag">لوازم خانگی</span>
         <h2>برقینه</h2>
-        <p class="en" dir="ltr">barghineh — WooCommerce theme</p>
-        <p class="kind">WordPress / WooCommerce</p>
-        <p class="desc">قالب فروشگاه لوازم برقی خانگی؛ ویترین، دسته‌بندی و صفحه‌ی محصول.</p>
+        <p class="en" dir="ltr">Barghineh — Home Appliances</p>
+        <p class="desc">لوازم برقی سبک و سنگین خانه با ویترین، دسته‌بندی و صفحه‌ی محصول.</p>
         <div class="actions">
-          <a class="btn primary" href="./barghineh/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/barghineh">کد منبع</a>
+          <a class="btn primary" href="./barghineh/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./rad-menswear-8919/" style="--accent:#57534e;background:linear-gradient(135deg,#57534e1f,#57534e55)"><span aria-hidden="true">🧵</span></a>
+      <a class="thumb" href="./rad-menswear-8919/" style="background:linear-gradient(135deg,#57534e1f,#57534e55)" aria-hidden="true" tabindex="-1"><span>🧵</span></a>
       <div class="body">
-        <span class="tag">دموی استاتیک قالب وردپرس</span>
-        <h2>راد (قالب ووکامرس)</h2>
-        <p class="en" dir="ltr">rad-menswear-8919 — WooCommerce theme</p>
-        <p class="kind">WordPress / WooCommerce</p>
-        <p class="desc">قالب بوتیک مردانه‌ی راد برای ووکامرس با صفحه‌ی نخست و آرشیو محصولات.</p>
+        <span class="tag">پوشاک مردانه</span>
+        <h2>راد</h2>
+        <p class="en" dir="ltr">Rad — Menswear</p>
+        <p class="desc">بوتیک مردانه‌ی راد با صفحه‌ی نخست ویترینی و آرشیو محصولات.</p>
         <div class="actions">
-          <a class="btn primary" href="./rad-menswear-8919/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/rad-menswear-8919">کد منبع</a>
+          <a class="btn primary" href="./rad-menswear-8919/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
     <article class="card">
-      <a class="thumb" href="./rad-atelier-4441/" style="--accent:#44403c;background:linear-gradient(135deg,#44403c1f,#44403c55)"><span aria-hidden="true">🪡</span></a>
+      <a class="thumb" href="./rad-atelier-4441/" style="background:linear-gradient(135deg,#44403c1f,#44403c55)" aria-hidden="true" tabindex="-1"><span>🪡</span></a>
       <div class="body">
-        <span class="tag">دموی استاتیک قالب وردپرس</span>
+        <span class="tag">پوشاک مردانه</span>
         <h2>راد آتلیه</h2>
-        <p class="en" dir="ltr">rad-atelier-4441 — WooCommerce theme</p>
-        <p class="kind">WordPress / WooCommerce</p>
-        <p class="desc">قالب آتلیه‌ی مردانه‌ی راد با ویترین و صفحات محصول.</p>
+        <p class="en" dir="ltr">Rad Atelier — Menswear</p>
+        <p class="desc">آتلیه‌ی مردانه‌ی راد با ویترین و صفحه‌ی محصول.</p>
         <div class="actions">
-          <a class="btn primary" href="./rad-atelier-4441/">دیدن سایت</a>
-          <a class="btn" href="https://github.com/code-ara/Wordpress-themes/tree/main/rad-atelier-4441">کد منبع</a>
+          <a class="btn primary" href="./rad-atelier-4441/">ورود به فروشگاه</a>
         </div>
       </div>
     </article>
+    </div>
   </main>
 
-  <div class="wrap note">
-    <strong>نکته:</strong> GitHub Pages فقط فایل استاتیک سرو می‌کند. در این نسخه‌ها سبد خرید، کد تخفیف، ثبت سفارش و دیدگاه‌ها در مرورگر شبیه‌سازی می‌شوند و پنل مدیریت فقط در نسخه‌ی فول‌استک (Next.js + PostgreSQL روی Vercel یا VPS) فعال است.
-  </div>
-
   <footer>
-    مخزن <a href="https://github.com/code-ara/Wordpress-themes">code-ara/Wordpress-themes</a> — انتشار خودکار با GitHub Actions
+    <div class="wrap">© CodeAra — تمامی حقوق محفوظ است.</div>
   </footer>
 </body>
 </html>

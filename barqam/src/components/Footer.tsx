@@ -160,16 +160,6 @@ export function Footer({ categories }: { categories: CategoryData[] }) {
         </div>
       </div>
 
-      {IS_STATIC && (
-        <div className="border-t border-white/8 bg-accent-400/10">
-          <p className="container-x py-3 text-center text-[11.5px] leading-6 text-accent-200">
-            نسخه نمایشی استاتیک روی GitHub Pages — سبد خرید، سفارش‌ها و نظرها فقط در
-            مرورگر شما ذخیره می‌شوند. سورس کامل فروشگاه (Next.js + PostgreSQL) در همین
-            مخزن، پوشه <span dir="ltr">barqam</span> قرار دارد.
-          </p>
-        </div>
-      )}
-
       <div className="border-t border-white/8">
         <div className="container-x flex flex-col items-center justify-between gap-3 py-5 text-[11.5px] text-sand-400 md:flex-row">
           <p>

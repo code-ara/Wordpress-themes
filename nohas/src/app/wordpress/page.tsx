@@ -53,7 +53,7 @@ export default function WordPressGuidePage() {
               href="/shop"
               className="inline-flex items-center gap-2 border border-paper bg-clay px-6 py-3.5 text-xs font-bold text-paper"
             >
-              مشاهده دموی زنده فروشگاه
+              مشاهده فروشگاه
               <ArrowLeft className="h-4 w-4" />
             </Link>
             <a

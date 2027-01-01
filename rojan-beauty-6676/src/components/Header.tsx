@@ -117,7 +117,7 @@ export function Header({ categories }: { categories: NavCategory[] }) {
       </div>
 
       <div className="glass border-b border-plum-100/80 shadow-[0_1px_0_rgba(42,27,46,0.04)]">
-        <div className="container-x flex h-[68px] items-center gap-3 md:gap-6">
+        <div className="container-x flex h-[68px] items-center gap-2 sm:gap-3 md:gap-6">
           <button
             type="button"
             aria-label="منو"
@@ -213,7 +213,7 @@ export function Header({ categories }: { categories: NavCategory[] }) {
 
             <Link
               href="/admin"
-              className="btn size-10 border border-plum-200 bg-white/80 text-plum-700 hover:text-brand-600"
+              className="btn hidden size-10 border border-plum-200 bg-white/80 text-plum-700 hover:text-brand-600 sm:inline-flex"
               aria-label="پنل مدیریت"
             >
               <UserIcon className="size-5" />
@@ -222,7 +222,7 @@ export function Header({ categories }: { categories: NavCategory[] }) {
             <button
               type="button"
               onClick={openCart}
-              className="btn btn-primary relative h-10 px-4 text-[13px]"
+              className="btn btn-primary relative h-10 px-3 text-[13px] sm:px-4"
             >
               <CartIcon className="size-5" />
               <span className="hidden sm:inline">سبد خرید</span>

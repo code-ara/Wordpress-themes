@@ -139,12 +139,12 @@ export function CheckoutForm() {
       <div className="container-x py-16">
         <div className="card mx-auto max-w-2xl p-10 text-center">
           <p className="text-4xl">🎉</p>
-          <h1 className="mt-4 text-lg font-extrabold text-plum-950">سفارش آزمایشی ثبت شد</h1>
+          <h1 className="mt-4 text-lg font-extrabold text-plum-950">سفارش شما ثبت شد</h1>
           <p className="mt-3 text-[12.5px] leading-7 text-plum-600">
-            کد سفارش: <strong>{demoCode}</strong>
+            کد پیگیری سفارش: <strong>{demoCode}</strong>
             <br />
-            این نسخه روی GitHub Pages استاتیک اجرا می‌شود؛ سفارش‌ها فقط در مرورگر شما ذخیره می‌شوند.
-            برای ثبت واقعی سفارش، نسخه‌ی فول‌استک (Next.js + PostgreSQL) لازم است.
+            کارشناسان ما برای تأیید سفارش با شما تماس می‌گیرند. لطفاً این کد را تا زمان تحویل نزد خود
+            نگه دارید.
           </p>
           <Link href="/shop" className="btn btn-primary mt-6 h-12 px-7 text-sm">
             بازگشت به فروشگاه

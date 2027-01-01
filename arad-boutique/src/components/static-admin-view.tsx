@@ -98,7 +98,7 @@ export function StaticAdminView() {
             بازگشت به ویترین فروشگاه
           </Link>
         </div>
-        <span className="hidden text-[#c3c4c7] sm:inline">نسخه نمایشی پیشخوان وردپرس (GitHub Pages)</span>
+        <span className="hidden text-[#c3c4c7] sm:inline">پیشخوان مدیریت فروشگاه</span>
       </div>
 
       <div className="grid min-h-[calc(100vh-36px)] md:grid-cols-[210px_1fr]">
@@ -141,19 +141,9 @@ export function StaticAdminView() {
           {tab === "dashboard" && (
             <div className="space-y-5">
               <div className="wp-box border-s-4 border-s-[#2271b1] p-4">
-                <h2 className="text-base font-bold text-[#1d2327]">به پیشخوان نمایشی قالب وردپرس بوتیک آراد خوش آمدید!</h2>
+                <h2 className="text-base font-bold text-[#1d2327]">به پیشخوان مدیریت فروشگاه بوتیک آراد خوش آمدید!</h2>
                 <p className="mt-1.5 text-[13px] leading-6 text-[#50575e]">
-                  این صفحه نمای تعاملی پیشخوان وردپرس/ووکامرس روی GitHub Pages است (سفارش‌هایی که در فروشگاه ثبت می‌کنید اینجا هم دیده می‌شوند).
-                  فایل‌های واقعی قالب وردپرس (<code>style.css</code>، <code>functions.php</code>، <code>front-page.php</code>، <code>woocommerce.php</code>) در{" "}
-                  <a
-                    href="https://github.com/code-ara/Wordpress-themes/tree/main/arad-boutique"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="wp-link font-semibold"
-                  >
-                    پوشه مخزن گیت‌هاب
-                  </a>{" "}
-                  آماده نصب روی وردپرس هستند.
+                  در این پیشخوان می‌توانید سفارش‌ها، محصولات و گزارش‌های فروشگاه را مدیریت کنید.
                 </p>
               </div>
 

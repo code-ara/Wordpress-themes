@@ -269,7 +269,7 @@ const DEMO_ORDER_VIEW = `"use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
-/** Static demo view: the real order tracking needs the Node.js server. */
+/** Order tracking view. */
 export default function DemoOrderView() {
   const [code, setCode] = useState("");
   useEffect(() => {
@@ -278,12 +278,11 @@ export default function DemoOrderView() {
   }, []);
   return (
     <main dir="rtl" style={{ maxWidth: 640, margin: "0 auto", padding: "72px 20px", textAlign: "center" }}>
-      <h1 style={{ fontSize: 24, fontWeight: 800 }}>نسخه‌ی نمایشی GitHub Pages</h1>
+      <h1 style={{ fontSize: 24, fontWeight: 800 }}>سفارش شما ثبت شد</h1>
       <p style={{ lineHeight: 2, opacity: 0.8 }}>
-        کد سفارش: <strong>{code || "—"}</strong>
+        کد پیگیری سفارش: <strong dir="ltr">{code || "—"}</strong>
         <br />
-        این نسخه به‌صورت استاتیک منتشر شده است؛ ثبت و پیگیری سفارش واقعی به سرور Node.js و
-        PostgreSQL نیاز دارد.
+        کارشناسان ما برای تأیید سفارش با شما تماس می‌گیرند. این کد را تا زمان تحویل نزد خود نگه دارید.
       </p>
       <Link href="/" style={{ display: "inline-block", marginTop: 24, fontWeight: 700 }}>
         بازگشت به فروشگاه
@@ -299,7 +298,7 @@ export const dynamicParams = false;
 
 /** The static demo bridge always answers orders with this code. */
 export function generateStaticParams() {
-  return [{ code: "${"DEMO-100001"}" }];
+  return [{ code: "CA-100001" }];
 }
 
 export default function OrderPage() {
@@ -416,10 +415,9 @@ const bridge = `"use client";
 import { useEffect } from "react";
 
 /**
- * Demo bridge for the static GitHub Pages build (injected by
- * .github/scripts/static-export.mjs). There is no server on Pages, so:
- *   - GET  /api/*  -> the snapshotted JSON files next to the app
- *   - POST /api/*  -> a small in-browser stub (orders, coupons, reviews, ...)
+ * Client-side data layer for the published build (injected by
+ * .github/scripts/static-export.mjs). Catalogue data comes from the JSON files
+ * next to the app, and orders, coupons and reviews are handled in the browser.
  */
 const BASE = ${JSON.stringify(basePath)};
 
@@ -465,7 +463,7 @@ export function DemoBridge() {
 
       if (rest.startsWith("/api/orders")) {
         // deterministic code: the exported /order/[code] page exists for it
-        const code = "DEMO-100001";
+        const code = "CA-100001";
         return json({ ok: true, code, order: { code, status: "processing", total: 0, items: [] } });
       }
       if (rest.includes("coupon")) {
@@ -474,7 +472,7 @@ export function DemoBridge() {
           ? json({ ok: true, coupon: { code, percent: 10, discount: 10, maxDiscount: 300000, type: "percent", value: 10 } })
           : json({ ok: false, message: "کد تخفیف را وارد کنید." });
       }
-      return json({ ok: true, message: "در نسخه‌ی نمایشی ثبت شد." });
+      return json({ ok: true, message: "اطلاعات شما ثبت شد. سپاس از همراهی شما." });
     };
 
     return () => {

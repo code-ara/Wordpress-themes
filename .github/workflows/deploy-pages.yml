@@ -243,6 +243,9 @@ jobs:
           touch site/.nojekyll
           du -sh site/* | sort -h
 
+      - name: Polish published site (remove internal references)
+        run: node .github/scripts/polish-site.mjs site
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 

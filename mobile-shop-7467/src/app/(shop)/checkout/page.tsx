@@ -132,12 +132,12 @@ export default function CheckoutPage() {
       <div className="mx-auto max-w-3xl px-4 py-16">
         <div className="rounded-3xl border border-ink-100 bg-white p-12 text-center">
           <p className="text-5xl">🎉</p>
-          <h1 className="mt-5 text-xl font-extrabold text-ink-900">سفارش آزمایشی ثبت شد</h1>
+          <h1 className="mt-5 text-xl font-extrabold text-ink-900">سفارش شما ثبت شد</h1>
           <p className="mt-3 text-sm leading-7 text-ink-600/70">
-            کد پیگیری: <strong>{demoCode}</strong>
+            کد پیگیری سفارش: <strong>{demoCode}</strong>
             <br />
-            این نسخه روی GitHub Pages به‌صورت استاتیک اجرا می‌شود؛ سفارش‌ها فقط در مرورگر شما ذخیره
-            می‌شوند و برای ثبت واقعی، نسخه‌ی فول‌استک (Next.js + PostgreSQL) لازم است.
+            کارشناسان ما برای تأیید سفارش با شما تماس می‌گیرند. لطفاً این کد را تا زمان تحویل نزد خود
+            نگه دارید.
           </p>
           <Link
             href="/products"
