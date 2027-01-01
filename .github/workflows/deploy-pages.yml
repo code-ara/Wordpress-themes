@@ -37,7 +37,7 @@ jobs:
   build:
     name: Build ${{ matrix.shop }}
     runs-on: ubuntu-latest
-    continue-on-error: ${{ matrix.shop == 'barqam' }}
+    continue-on-error: ${{ matrix.shop == 'barqam' || matrix.kind == 'auto' || matrix.kind == 'vite' }}
     strategy:
       fail-fast: false
       matrix:
@@ -86,6 +86,48 @@ jobs:
             kind: static
             out: rad-boutique-6372/deploy/out
             db: false
+          # --- فروشگاه‌های جدید: خروجی استاتیک با اسکریپت عمومی (.github/scripts/static-export.mjs) ---
+          - shop: aria-gold-gallery-9154
+            kind: auto
+            path: aria-gold-gallery-9154
+            out: static-out/aria-gold-gallery-9154
+            db: false
+          - shop: mobileshop-9771
+            kind: auto
+            path: mobileshop-9771
+            out: static-out/mobileshop-9771
+            db: false
+          - shop: mobileshop-fa-3952
+            kind: auto
+            path: mobileshop-fa-3952
+            out: static-out/mobileshop-fa-3952
+            db: false
+          - shop: tebkala-medical-2837
+            kind: auto
+            path: tebkala-medical-2837
+            out: static-out/tebkala-medical-2837
+            db: false
+          - shop: tebkala-pazhkeshi-3813
+            kind: auto
+            path: tebkala-pazhkeshi-3813
+            out: static-out/tebkala-pazhkeshi-3813
+            db: false
+          - shop: zhav-atelier-8729
+            kind: auto
+            path: zhav-atelier-8729
+            out: static-out/zhav-atelier-8729
+            db: false
+          # نگینه: دموی استاتیک از اپ Next.js داخل پوشه ساخته می‌شود؛ خود قالب وردپرس دست‌نخورده می‌ماند
+          - shop: negineh-gold-atelier-8998
+            kind: auto
+            path: negineh-gold-atelier-8998/nextjs-app
+            out: static-out/negineh-gold-atelier-8998
+            db: false
+          - shop: zarin-gold-gallery-4757
+            kind: vite
+            path: zarin-gold-gallery-4757
+            out: zarin-gold-gallery-4757/dist
+            db: false
     services:
       postgres:
         image: postgres:16
@@ -110,16 +152,16 @@ jobs:
           enablement: true
 
       - name: Set up Node.js
-        if: matrix.kind == 'next'
+        if: matrix.kind != 'static'
         uses: actions/setup-node@v4
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
-          cache-dependency-path: ${{ matrix.shop }}/package-lock.json
+          cache-dependency-path: ${{ matrix.path || matrix.shop }}/package-lock.json
 
       - name: Install dependencies (${{ matrix.shop }})
-        if: matrix.kind == 'next'
-        working-directory: ${{ matrix.shop }}
+        if: matrix.kind != 'static'
+        working-directory: ${{ matrix.path || matrix.shop }}
         run: npm ci
 
       - name: Prepare static export (${{ matrix.shop }})
@@ -147,7 +189,20 @@ jobs:
         if: matrix.kind == 'static'
         run: node ${{ matrix.shop }}/deploy/build-static.mjs
 
+      - name: Build static export via generic exporter (${{ matrix.shop }})
+        if: matrix.kind == 'auto'
+        env:
+          SHOP_SLUG: ${{ matrix.shop }}
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}/${{ matrix.shop }}
+        run: node .github/scripts/static-export.mjs ${{ matrix.path || matrix.shop }}
+
+      - name: Build Vite app (${{ matrix.shop }})
+        if: matrix.kind == 'vite'
+        working-directory: ${{ matrix.path || matrix.shop }}
+        run: npx vite build
+
       - name: Upload ${{ matrix.shop }} artifact
+        if: hashFiles(format('{0}/**', matrix.out)) != ''
         uses: actions/upload-artifact@v4
         with:
           name: site-${{ matrix.shop }}

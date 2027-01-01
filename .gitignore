@@ -5,3 +5,6 @@ deploy/out/
 *.tsbuildinfo
 .env
 .env.local
+static-out/
+.static-out/
+dist/
