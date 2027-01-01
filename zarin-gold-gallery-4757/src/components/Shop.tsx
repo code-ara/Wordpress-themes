@@ -219,7 +219,7 @@ export default function Shop({ category, onCategoryChange, query, wishlist, onAd
           </aside>
 
           {/* content */}
-          <div>
+          <div className="min-w-0">
             {/* toolbar */}
             <div className="mb-6 flex flex-wrap items-center gap-3 rounded-3xl border border-ink-900/5 bg-white px-4 py-3 shadow-sm">
               <button
